@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c4e1cc0787e59f4ebae32a91baa3004, type: 3}
+  m_Name: StageData_04
+  m_EditorClassIdentifier: Assembly-CSharp::Bramblelume.Level.StageData
+  stageNumber: 4
+  displayName: Rootbone Cavern
+  sceneName: Stage_04
+  biome: Grasslands
+  lengthTiles: 192
+  checkpointCount: 0
+  gemCount: 3
+  parTimeSeconds: 210
+  previewSprite: {fileID: 21300000, guid: d14eda7bdbf19e348af8fe9180e2526d, type: 3}
+  musicId: music_cavern
+  introBannerText: 'STAGE 4: ROOTBONE CAVERN'
+  tips:
+  - Skeletons raise heavy shields. Complete your 3-hit combo to shatter their guard.
+  - Perfect Block an enemy strike just as it lands to stun them for 1.2s.
+  - Leap carefully across spike pits; dodge rolls grant invulnerability against traps.
+  - Collect all 3 hidden gems to earn maximum stage stars.
+  requireTorchToLightLantern: 1
+  firstKillTorchDropChance: 0.01
+  maxNonFinalTorchDropChance: 0.65
+  dropCurveExponent: 3.2

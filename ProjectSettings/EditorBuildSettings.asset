@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Game/Scenes/Menu.unity
+    guid: 8c691cdc33fef4148bb000f460f0b3a9
+  - enabled: 1
+    path: Assets/Game/Scenes/Stage_01.unity
+    guid: 4df1422d71e43754f9fc960ba4dd7b90
+  - enabled: 1
+    path: Assets/Game/Scenes/Stage_02.unity
+    guid: 9b642f4977c22444e84e4470e1126179
+  - enabled: 1
+    path: Assets/Game/Scenes/Stage_03.unity
+    guid: e3717f0b5758f494fbb9cc9cdd6b0513
+  - enabled: 1
+    path: Assets/Game/Scenes/Stage_04.unity
+    guid: 5df1422d71e43754f9fc960ba4dd7b90
+  - enabled: 1
+    path: Assets/Game/Scenes/Stage_05.unity
+    guid: 8da03490f81d8aa4e9a74ed4bd36f32f
+  - enabled: 1
+    path: Assets/Game/Scenes/Settings.unity
+    guid: 1a69ff47c9c966249b9c726e910c8933
+  - enabled: 1
+    path: Assets/Game/Scenes/HowToPlay.unity
+    guid: 983f44e552c092247b35b99bd3176461
+  - enabled: 1
+    path: Assets/Game/Scenes/HeroPlayground.unity
+    guid: 2766000ddda60944bab218090ba4c073
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

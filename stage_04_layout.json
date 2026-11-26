@@ -1,0 +1,477 @@
+{
+ "stage": 4,
+ "name": "Rootbone Cavern",
+ "tileSizePx": 16,
+ "chunkWidth": 24,
+ "floorSurfaceHeight": 3,
+ "width": 192,
+ "height": 20,
+ "chunks": [
+  {
+   "name": "START",
+   "x": 0,
+   "w": 24,
+   "base": 3
+  },
+  {
+   "name": "CAVE",
+   "x": 24,
+   "w": 24,
+   "base": 3
+  },
+  {
+   "name": "SHIELD",
+   "x": 48,
+   "w": 24,
+   "base": 3
+  },
+  {
+   "name": "SPIKE_PITS",
+   "x": 72,
+   "w": 24,
+   "base": 3
+  },
+  {
+   "name": "SHIELD",
+   "x": 96,
+   "w": 24,
+   "base": 3
+  },
+  {
+   "name": "CAVE",
+   "x": 120,
+   "w": 24,
+   "base": 3
+  },
+  {
+   "name": "SHIELD",
+   "x": 144,
+   "w": 24,
+   "base": 3
+  },
+  {
+   "name": "END",
+   "x": 168,
+   "w": 24,
+   "base": 3
+  }
+ ],
+ "solids": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 24,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "w": 24,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 24,
+   "y": 8,
+   "w": 24,
+   "h": 12,
+   "kind": "ceiling"
+  },
+  {
+   "x": 31,
+   "y": 6,
+   "w": 2,
+   "h": 2,
+   "kind": "ceiling"
+  },
+  {
+   "x": 40,
+   "y": 6,
+   "w": 2,
+   "h": 2,
+   "kind": "ceiling"
+  },
+  {
+   "x": 48,
+   "y": 0,
+   "w": 24,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 66,
+   "y": 3,
+   "w": 6,
+   "h": 2,
+   "kind": "ground"
+  },
+  {
+   "x": 72,
+   "y": 0,
+   "w": 6,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 78,
+   "y": 0,
+   "w": 3,
+   "h": 1,
+   "kind": "ground"
+  },
+  {
+   "x": 81,
+   "y": 0,
+   "w": 6,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 87,
+   "y": 0,
+   "w": 3,
+   "h": 1,
+   "kind": "ground"
+  },
+  {
+   "x": 90,
+   "y": 0,
+   "w": 6,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 96,
+   "y": 0,
+   "w": 24,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 114,
+   "y": 3,
+   "w": 6,
+   "h": 2,
+   "kind": "ground"
+  },
+  {
+   "x": 120,
+   "y": 0,
+   "w": 24,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 120,
+   "y": 8,
+   "w": 24,
+   "h": 12,
+   "kind": "ceiling"
+  },
+  {
+   "x": 127,
+   "y": 6,
+   "w": 2,
+   "h": 2,
+   "kind": "ceiling"
+  },
+  {
+   "x": 129,
+   "y": 3,
+   "w": 5,
+   "h": 2,
+   "kind": "ground"
+  },
+  {
+   "x": 136,
+   "y": 6,
+   "w": 2,
+   "h": 2,
+   "kind": "ceiling"
+  },
+  {
+   "x": 144,
+   "y": 0,
+   "w": 24,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 162,
+   "y": 3,
+   "w": 6,
+   "h": 2,
+   "kind": "ground"
+  },
+  {
+   "x": 168,
+   "y": 0,
+   "w": 24,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 176,
+   "y": 3,
+   "w": 4,
+   "h": 1,
+   "kind": "ground"
+  },
+  {
+   "x": 180,
+   "y": 3,
+   "w": 4,
+   "h": 2,
+   "kind": "ground"
+  },
+  {
+   "x": 184,
+   "y": 3,
+   "w": 8,
+   "h": 2,
+   "kind": "ground"
+  },
+  {
+   "x": 145,
+   "y": 3,
+   "w": 2,
+   "h": 1,
+   "kind": "ground"
+  },
+  {
+   "x": 148,
+   "y": 5,
+   "w": 3,
+   "h": 1,
+   "kind": "platform"
+  },
+  {
+   "x": 152,
+   "y": 7,
+   "w": 3,
+   "h": 1,
+   "kind": "platform"
+  },
+  {
+   "x": 67,
+   "y": 6,
+   "w": 4,
+   "h": 1,
+   "kind": "platform"
+  },
+  {
+   "x": 181,
+   "y": 7,
+   "w": 6,
+   "h": 1,
+   "kind": "platform"
+  },
+  {
+   "x": 156,
+   "y": 9,
+   "w": 5,
+   "h": 1,
+   "kind": "platform"
+  }
+ ],
+ "objects": [
+  {
+   "type": "start",
+   "x": 3.5,
+   "y": 3
+  },
+  {
+   "type": "decor_sign",
+   "x": 8.5,
+   "y": 3
+  },
+  {
+   "type": "coin",
+   "x": 10.5,
+   "y": 4.5
+  },
+  {
+   "type": "coin",
+   "x": 11.5,
+   "y": 4.5
+  },
+  {
+   "type": "coin",
+   "x": 12.5,
+   "y": 4.5
+  },
+  {
+   "type": "coin",
+   "x": 30.5,
+   "y": 4.5
+  },
+  {
+   "type": "coin",
+   "x": 31.5,
+   "y": 4.5
+  },
+  {
+   "type": "coin",
+   "x": 32.5,
+   "y": 4.5
+  },
+  {
+   "type": "enemy",
+   "x": 39.5,
+   "y": 3,
+   "kind": "mush"
+  },
+  {
+   "type": "coin",
+   "x": 67.5,
+   "y": 6.5
+  },
+  {
+   "type": "coin",
+   "x": 68.5,
+   "y": 6.5
+  },
+  {
+   "type": "enemy",
+   "x": 60.5,
+   "y": 3,
+   "kind": "skel"
+  },
+  {
+   "type": "gem",
+   "x": 67.5,
+   "y": 6.5
+  },
+  {
+   "type": "spike",
+   "x": 78,
+   "y": 1
+  },
+  {
+   "type": "spike",
+   "x": 79,
+   "y": 1
+  },
+  {
+   "type": "spike",
+   "x": 80,
+   "y": 1
+  },
+  {
+   "type": "spike",
+   "x": 87,
+   "y": 1
+  },
+  {
+   "type": "spike",
+   "x": 88,
+   "y": 1
+  },
+  {
+   "type": "spike",
+   "x": 89,
+   "y": 1
+  },
+  {
+   "type": "coin",
+   "x": 79.5,
+   "y": 5.5
+  },
+  {
+   "type": "coin",
+   "x": 88.5,
+   "y": 5.5
+  },
+  {
+   "type": "apple",
+   "x": 83.5,
+   "y": 3.8
+  },
+  {
+   "type": "coin",
+   "x": 115.5,
+   "y": 6.5
+  },
+  {
+   "type": "coin",
+   "x": 116.5,
+   "y": 6.5
+  },
+  {
+   "type": "enemy",
+   "x": 106.5,
+   "y": 3,
+   "kind": "skel"
+  },
+  {
+   "type": "enemy",
+   "x": 112.5,
+   "y": 3,
+   "kind": "skel"
+  },
+  {
+   "type": "coin",
+   "x": 126.5,
+   "y": 4.5
+  },
+  {
+   "type": "coin",
+   "x": 127.5,
+   "y": 4.5
+  },
+  {
+   "type": "coin",
+   "x": 128.5,
+   "y": 4.5
+  },
+  {
+   "type": "enemy",
+   "x": 134.5,
+   "y": 3,
+   "kind": "skel"
+  },
+  {
+   "type": "enemy",
+   "x": 140.5,
+   "y": 3,
+   "kind": "mush"
+  },
+  {
+   "type": "gem",
+   "x": 131.5,
+   "y": 6.5
+  },
+  {
+   "type": "coin",
+   "x": 163.5,
+   "y": 6.5
+  },
+  {
+   "type": "coin",
+   "x": 164.5,
+   "y": 6.5
+  },
+  {
+   "type": "enemy",
+   "x": 156.5,
+   "y": 3,
+   "kind": "skel"
+  },
+  {
+   "type": "potion",
+   "x": 164.5,
+   "y": 6.5
+  },
+  {
+   "type": "lantern",
+   "x": 188.5,
+   "y": 5
+  },
+  {
+   "type": "decor_stump",
+   "x": 187.5,
+   "y": 5
+  }
+ ]
+}

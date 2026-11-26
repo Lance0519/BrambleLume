@@ -1,0 +1,485 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f476a0360f745eb43a6db00f393617b8, type: 3}
+  m_Name: BramblelumeAudioCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Bramblelume.Audio.BramblelumeAudioCatalog
+  musicTracks:
+  - trackId: BGM00hero
+    displayName: Last Lantern (Hero Theme)
+    category: Heroic
+    clip: {fileID: 8300000, guid: b3e7e068f61b05b43b8defa9dcbbe5ed, type: 3}
+    volumeScale: 0.85
+  - trackId: BGM01hero
+    displayName: Heroic Determination
+    category: Heroic
+    clip: {fileID: 8300000, guid: ed0c0c828c2c4ba478d82c99bc97b04c, type: 3}
+    volumeScale: 0.85
+  - trackId: BGM02evil
+    displayName: Shadow of Bramblelume
+    category: Dark
+    clip: {fileID: 8300000, guid: 532daca5960c6eb429376d646f93e9f5, type: 3}
+    volumeScale: 0.85
+  - trackId: BGM03prairie
+    displayName: Mossy Trailhead (Prairie)
+    category: Nature
+    clip: {fileID: 8300000, guid: 4f692dca7018be645a24a54d3c8689f7, type: 3}
+    volumeScale: 0.85
+  - trackId: BGM04town0
+    displayName: Sanctuary Hearth (Town 0)
+    category: Town
+    clip: {fileID: 8300000, guid: 8e57c40f7980f674aa0191429ce1352d, type: 3}
+    volumeScale: 0.82
+  - trackId: BGM04Town1
+    displayName: Sunrise Hamlet (Town 1)
+    category: Town
+    clip: {fileID: 8300000, guid: 26c2ff7d3aa63c447885ce833d4e2fb6, type: 3}
+    volumeScale: 0.82
+  - trackId: BGM04town2
+    displayName: Lantern Village (Town 2)
+    category: Town
+    clip: {fileID: 8300000, guid: c94cf4c03aae0b74d95281615b5011d2, type: 3}
+    volumeScale: 0.82
+  - trackId: BGM04town3
+    displayName: Wandering Minstrel (Town 3)
+    category: Town
+    clip: {fileID: 8300000, guid: ac596879c2a33fb4f90d7caee30d0510, type: 3}
+    volumeScale: 0.82
+  - trackId: BGM04town4
+    displayName: Amber Market (Town 4)
+    category: Town
+    clip: {fileID: 8300000, guid: 23e8faf69e5eb5748818b5db878e3186, type: 3}
+    volumeScale: 0.82
+  - trackId: BGM04towngypsy5
+    displayName: Caravan Waltz (Town 5)
+    category: Town
+    clip: {fileID: 8300000, guid: bf97400365f904344b4cf3bfa1beeb0c, type: 3}
+    volumeScale: 0.82
+  - trackId: BGM05castle1
+    displayName: Stone Bastion (Castle)
+    category: Citadel
+    clip: {fileID: 8300000, guid: 7f0b0878750742e4fb9edde53f091d32, type: 3}
+    volumeScale: 0.85
+  - trackId: BGM06adventure1
+    displayName: Goblin Meadow (Adventure)
+    category: Adventure
+    clip: {fileID: 8300000, guid: f08f484b59f51e14880e1b253556907b, type: 3}
+    volumeScale: 0.85
+  - trackId: BGM07battle1
+    displayName: Hollow Clash (Battle 1)
+    category: Combat
+    clip: {fileID: 8300000, guid: 031bbb98a7e1a3c4684afe0c45789da8, type: 3}
+    volumeScale: 0.88
+  - trackId: BGM07battle2
+    displayName: Skirmish at Dusk (Battle 2)
+    category: Combat
+    clip: {fileID: 8300000, guid: d4574d65a4f31f54e997ecccc7ffb44f, type: 3}
+    volumeScale: 0.88
+  - trackId: BGM07battle3
+    displayName: Steel & Briars (Battle 3)
+    category: Combat
+    clip: {fileID: 8300000, guid: 7ea7a3636bba6c847831a5e6b95ca193, type: 3}
+    volumeScale: 0.88
+  - trackId: BGM07battle4
+    displayName: Vanguard March (Battle 4)
+    category: Combat
+    clip: {fileID: 8300000, guid: c091f82a317088547b1e89353eb32e51, type: 3}
+    volumeScale: 0.88
+  - trackId: BGM08boss1
+    displayName: Sovereign Arena (Boss 1)
+    category: Boss
+    clip: {fileID: 8300000, guid: 5de51a8b81ff4524685def47929a124a, type: 3}
+    volumeScale: 0.9
+  - trackId: BGM08boss2
+    displayName: Abyssal Titan (Boss 2)
+    category: Boss
+    clip: {fileID: 8300000, guid: 0b8e5bc1987eeb54896c6b398776db0c, type: 3}
+    volumeScale: 0.9
+  - trackId: BGM09credits
+    displayName: Lantern Bearer (Credits)
+    category: Credits
+    clip: {fileID: 8300000, guid: 236a7490ad4cd0c4a9400dde877d5016, type: 3}
+    volumeScale: 0.85
+  - trackId: BGM10desert1
+    displayName: Sunbaked Dunes (Desert)
+    category: World
+    clip: {fileID: 8300000, guid: aad1eabe8fbce1e45acc860aa1dc2a23, type: 3}
+    volumeScale: 0.85
+  - trackId: BGM11bazaar
+    displayName: Spice Bazaar
+    category: Town
+    clip: {fileID: 8300000, guid: 4ca2072c5e4abf54c8db75703111377d, type: 3}
+    volumeScale: 0.82
+  - trackId: BGM12dungeon1
+    displayName: Crypt Echoes (Dungeon 1)
+    category: Cavern
+    clip: {fileID: 8300000, guid: 6e00323df0ce1ee4e8279032835ba3e8, type: 3}
+    volumeScale: 0.85
+  - trackId: BGM13dungeon2
+    displayName: Rootbone Cavern (Dungeon 2)
+    category: Cavern
+    clip: {fileID: 8300000, guid: d971a2d173b1d324199cc4b621e3ae3c, type: 3}
+    volumeScale: 0.85
+  - trackId: BGM14chase
+    displayName: Urgent Pursuit (Chase)
+    category: Combat
+    clip: {fileID: 8300000, guid: bebb0c0f89b825545a43564714dc000d, type: 3}
+    volumeScale: 0.88
+  - trackId: BGM15shrine
+    displayName: Hollow Canopy (Shrine)
+    category: Mystic
+    clip: {fileID: 8300000, guid: dd62a65a0095e754d9d20ad36f323224, type: 3}
+    volumeScale: 0.85
+  - trackId: BGM16jungle
+    displayName: Emerald Thicket (Jungle)
+    category: Nature
+    clip: {fileID: 8300000, guid: 9ba1b2d2ed84b154b97acbae04d65e34, type: 3}
+    volumeScale: 0.85
+  - trackId: BGM18bar1
+    displayName: Fireside Tavern (Inn)
+    category: Town
+    clip: {fileID: 8300000, guid: a63c91aebef4d6c44988e319979defb1, type: 3}
+    volumeScale: 0.82
+  - trackId: BGM18potionstore
+    displayName: Alchemist Atelier (Shop)
+    category: Town
+    clip: {fileID: 8300000, guid: 28a2003190a562e4fb0396186606026d, type: 3}
+    volumeScale: 0.82
+  - trackId: OLDBGM04town7
+    displayName: 'Classic: Town7'
+    category: Classic
+    clip: {fileID: 8300000, guid: 8b7b8afc87c17634dace89d67e3b7369, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM04town8
+    displayName: 'Classic: Town8'
+    category: Classic
+    clip: {fileID: 8300000, guid: 07543cbd75a979c4c86c5c53da4b4235, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM04townandean6
+    displayName: 'Classic: Townandean6'
+    category: Classic
+    clip: {fileID: 8300000, guid: 8b4402e65a67b464888becf67baa2c56, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM05castle2
+    displayName: 'Classic: Castle2'
+    category: Classic
+    clip: {fileID: 8300000, guid: 275eb75c93a2ce240936604da5f46039, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM05castle3
+    displayName: 'Classic: Castle3'
+    category: Classic
+    clip: {fileID: 8300000, guid: 36362f3110bca1a42ba6cf3dc23effc7, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM06adventure2
+    displayName: 'Classic: Adventure2'
+    category: Classic
+    clip: {fileID: 8300000, guid: d2ce5310591fac8488e99673aa757581, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM06adventure3
+    displayName: 'Classic: Adventure3'
+    category: Classic
+    clip: {fileID: 8300000, guid: ac5ec6b570bc837498f03e21495f72a5, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM06sail1
+    displayName: 'Classic: Sail1'
+    category: Classic
+    clip: {fileID: 8300000, guid: e14d6af9478116741bad926ef353bcd4, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM07battle6
+    displayName: 'Classic: Battle6'
+    category: Classic
+    clip: {fileID: 8300000, guid: 83b88b00d73f54346864926389de4216, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM10desert2
+    displayName: 'Classic: Desert2'
+    category: Classic
+    clip: {fileID: 8300000, guid: 2d9ab0f8c884ded4c8a00bdc1d7a4d0b, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM16forest1
+    displayName: 'Classic: Forest1'
+    category: Classic
+    clip: {fileID: 8300000, guid: 4ee446310c2f4b5459af0790d49635b7, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM16forest2
+    displayName: 'Classic: Forest2'
+    category: Classic
+    clip: {fileID: 8300000, guid: 310ae1320b45f42479858e0e28a795f1, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM16forest3
+    displayName: 'Classic: Forest3'
+    category: Classic
+    clip: {fileID: 8300000, guid: 68d07e3b0e41d134fb2f96cb6ea62cbd, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM16forest5
+    displayName: 'Classic: Forest5'
+    category: Classic
+    clip: {fileID: 8300000, guid: 7afac8788fdea814390940ebaaa7ccf5, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM16forest6
+    displayName: 'Classic: Forest6'
+    category: Classic
+    clip: {fileID: 8300000, guid: da433ff66fcd4c049b3ad19c4638142a, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM17cave1
+    displayName: 'Classic: Cave1'
+    category: Classic
+    clip: {fileID: 8300000, guid: d14822718eb9c0340b06b692f3dcb324, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM17cave3
+    displayName: 'Classic: Cave3'
+    category: Classic
+    clip: {fileID: 8300000, guid: f080fbadd4862b943913a324dc430c6b, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM17island1v1
+    displayName: 'Classic: Island1v1'
+    category: Classic
+    clip: {fileID: 8300000, guid: 2df868c9f8e76e247965ae0fd30a9ff9, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM17island1v2
+    displayName: 'Classic: Island1v2'
+    category: Classic
+    clip: {fileID: 8300000, guid: a27a9e1c8f043fe499cbeb5969b7e862, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM17island2
+    displayName: 'Classic: Island2'
+    category: Classic
+    clip: {fileID: 8300000, guid: 40dc93286e0d2b24a908159ad80fa28c, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM18store1
+    displayName: 'Classic: Store1'
+    category: Classic
+    clip: {fileID: 8300000, guid: e48927cb673bdbd4f8a28105ba61c0d6, type: 3}
+    volumeScale: 0.85
+  - trackId: OLDBGM19minigame1
+    displayName: 'Classic: Minigame1'
+    category: Classic
+    clip: {fileID: 8300000, guid: dfb34ca920004fc4ab5a8ae8a21de671, type: 3}
+    volumeScale: 0.85
+  menuTrackId: BGM00hero
+  creditsTrackId: BGM09credits
+  howToPlayTrackId: BGM04town0
+  stage1TrackId: BGM03prairie
+  stage2TrackId: BGM06adventure1
+  stage3TrackId: BGM15shrine
+  stage4TrackId: BGM13dungeon2
+  stage5TrackId: BGM07battle1
+  stage5BossTrackId: BGM08boss1
+  grassFootsteps:
+  - {fileID: 8300000, guid: 18f1ff003e8fbdb44aba8266f6e1d168, type: 3}
+  - {fileID: 8300000, guid: e85ebefcaa228bc42adb2554e5a428d4, type: 3}
+  - {fileID: 8300000, guid: 363fb6bde7237674c9ab1b4ea4db05a3, type: 3}
+  - {fileID: 8300000, guid: bd2e21727b290c94586e70231e309cbd, type: 3}
+  - {fileID: 8300000, guid: 7e30146df5f9bb84d9d63ed8211311b9, type: 3}
+  - {fileID: 8300000, guid: dc51086bc85dc5448b059b6487ce0e0b, type: 3}
+  - {fileID: 8300000, guid: bf247942e61355f4d9d1804c09c647ee, type: 3}
+  - {fileID: 8300000, guid: 50d72a013f13ce0488147b799a838890, type: 3}
+  - {fileID: 8300000, guid: a829296e83128554cba9da342d83d361, type: 3}
+  - {fileID: 8300000, guid: 5a7bf85c9d703074db7e82ff2ce16e6a, type: 3}
+  - {fileID: 8300000, guid: 5d8455fb534849442ad490965ff71279, type: 3}
+  - {fileID: 8300000, guid: 59cd085e234f32e4daddd2e589174a96, type: 3}
+  - {fileID: 8300000, guid: f4eb0a209807fbb40bd0759085f6f882, type: 3}
+  - {fileID: 8300000, guid: c88f941f0652e8048be78e94b6879648, type: 3}
+  - {fileID: 8300000, guid: 3a9cd2eed86bb634c9da9b5864798f87, type: 3}
+  - {fileID: 8300000, guid: 80239785e252f734a942b4bd5c1b91e1, type: 3}
+  stoneCavernFootsteps:
+  - {fileID: 8300000, guid: 06c956466747e764aa6d69fbee1b0935, type: 3}
+  - {fileID: 8300000, guid: 071e5d5bdeb478746927080a2b18c5cd, type: 3}
+  - {fileID: 8300000, guid: 9fbc8e15df2ca7842affcbcfde0ab937, type: 3}
+  - {fileID: 8300000, guid: 30d86af66b44dea418980eaeec35dcf2, type: 3}
+  - {fileID: 8300000, guid: 214703d4bec78a34f980ea6353c598f0, type: 3}
+  - {fileID: 8300000, guid: d42e78e130487f347b81e8233d4072a2, type: 3}
+  - {fileID: 8300000, guid: 16b97fcb6c0d1e44aa05eb14bfd08c95, type: 3}
+  - {fileID: 8300000, guid: b6ffe1fb51eac3e419f6a7f43694cb6b, type: 3}
+  - {fileID: 8300000, guid: 9418997ac6c37094e8a0076e4fb92864, type: 3}
+  - {fileID: 8300000, guid: 4acc9d4b8ecfa8d4e9fdb67c95d93ca7, type: 3}
+  - {fileID: 8300000, guid: 5c59b22cb633543429b5029c416d4a3d, type: 3}
+  - {fileID: 8300000, guid: 23eec9c94cd24a54087125f67f12f5a5, type: 3}
+  - {fileID: 8300000, guid: 0910c40703d2dcc4c842236bd4401aeb, type: 3}
+  - {fileID: 8300000, guid: 793ce870ec4e6d84fbd6662d8b662c94, type: 3}
+  - {fileID: 8300000, guid: d0da27383b628e04799479cdd77eda95, type: 3}
+  - {fileID: 8300000, guid: 64b1dbeff75967b4bb6a10aa2bd3a1be, type: 3}
+  landThuds:
+  - {fileID: 8300000, guid: 9441aac338d9a2e4fb8af849b5fc0fe0, type: 3}
+  - {fileID: 8300000, guid: d982ed62eb524e042814e3f5e6c45365, type: 3}
+  - {fileID: 8300000, guid: 485d5d916988a1849ab14a7d44a79cf6, type: 3}
+  - {fileID: 8300000, guid: 2ebec63f97bff5b4297dfca4f605c672, type: 3}
+  - {fileID: 8300000, guid: 3e64e1c9f6856814c9beeedddba28085, type: 3}
+  - {fileID: 8300000, guid: 176389e2310462040be2f30f80316207, type: 3}
+  swordSwingCombo1:
+  - {fileID: 8300000, guid: c5955b1ca51d47245ae5e5e10395d910, type: 3}
+  - {fileID: 8300000, guid: a7736c1763bd76c4eb0d52aaad581deb, type: 3}
+  - {fileID: 8300000, guid: ef18a5a7071e4a54ba749b93057e0864, type: 3}
+  - {fileID: 8300000, guid: 180f35aef2ea2654086bcbb52d58ec0b, type: 3}
+  - {fileID: 8300000, guid: 80502e18f68bb734b9dded7bb8d2e750, type: 3}
+  - {fileID: 8300000, guid: 62e48d51911a9294aab8284e2a117204, type: 3}
+  swordSwingCombo2:
+  - {fileID: 8300000, guid: e32e3bde5559afb4cad3ef963cc96446, type: 3}
+  - {fileID: 8300000, guid: d8bf57a57cb4a7e4a97d06ab4b136fca, type: 3}
+  - {fileID: 8300000, guid: 2b8c207613cd58b4889b0cc6bf739f2c, type: 3}
+  - {fileID: 8300000, guid: ce9a41258643d7a458646b4721cfae36, type: 3}
+  - {fileID: 8300000, guid: ecb642c8078cb814fb9efb6b2b223cf6, type: 3}
+  - {fileID: 8300000, guid: 2829a5212f9da134e88443a1f91d0e48, type: 3}
+  swordSwingCombo3:
+  - {fileID: 8300000, guid: 80dbcb231e1605542bba4f6ba7269548, type: 3}
+  - {fileID: 8300000, guid: bf685e2b67465c64c8f5efdc5b241fd1, type: 3}
+  - {fileID: 8300000, guid: fc2e32796ec46dc49a895cd03564a3e3, type: 3}
+  - {fileID: 8300000, guid: 3005c2aee967e624ea1e0101b4b37f32, type: 3}
+  - {fileID: 8300000, guid: e82bbf25f546510468b7945834cf6b6f, type: 3}
+  blockStartClanks:
+  - {fileID: 8300000, guid: 7d176df610ca34c4c878590f3dc014a1, type: 3}
+  - {fileID: 8300000, guid: 2a5bf70b094053e44af3b5184d8af8e2, type: 3}
+  - {fileID: 8300000, guid: 6eb72c75e0fcdc04b905b225912096e7, type: 3}
+  blockSuccessClangs:
+  - {fileID: 8300000, guid: ed27823a6a2e08f49bfcdfd8132e5993, type: 3}
+  - {fileID: 8300000, guid: c37e5156ffcc4b345ad763ce9d2c4824, type: 3}
+  - {fileID: 8300000, guid: 06c01e93845ff044aa3af701271d630e, type: 3}
+  perfectBlockParries:
+  - {fileID: 8300000, guid: c067c247a5a92db49b855dd284a21369, type: 3}
+  - {fileID: 8300000, guid: 2e3cfd8a4cd1afe40b6ddda869151d13, type: 3}
+  guardBreaks:
+  - {fileID: 8300000, guid: c2dade153431323449798d5d5fd92ee4, type: 3}
+  enemyShieldBlocks:
+  - {fileID: 8300000, guid: ed27823a6a2e08f49bfcdfd8132e5993, type: 3}
+  - {fileID: 8300000, guid: c37e5156ffcc4b345ad763ce9d2c4824, type: 3}
+  - {fileID: 8300000, guid: 06c01e93845ff044aa3af701271d630e, type: 3}
+  enemyAttackSwings:
+  - {fileID: 8300000, guid: edb6eaaf36222f9429a9b2214ec69ad0, type: 3}
+  - {fileID: 8300000, guid: c5dea467677cdd449a7f8190f8453783, type: 3}
+  - {fileID: 8300000, guid: 180f35aef2ea2654086bcbb52d58ec0b, type: 3}
+  - {fileID: 8300000, guid: ce9a41258643d7a458646b4721cfae36, type: 3}
+  meleeImpactHits:
+  - {fileID: 8300000, guid: 64f1f61b03e044b818a9de42b07694bf, type: 3}
+  - {fileID: 8300000, guid: 34d3ada67fb15472b92010a725464969, type: 3}
+  - {fileID: 8300000, guid: ab00e96314bcd4b55b14e31ccadeb476, type: 3}
+  - {fileID: 8300000, guid: 5eec874995d1c43718bc54378910e531, type: 3}
+  - {fileID: 8300000, guid: ca1c83df451474835bb8c9396f6b5117, type: 3}
+  - {fileID: 8300000, guid: 9b45ce816d1a242929de46fd8d59377d, type: 3}
+  - {fileID: 8300000, guid: e8f89aecf16804bcb8d8677d354fc990, type: 3}
+  - {fileID: 8300000, guid: 83ed39cba46604b7f99ebc0c0867e076, type: 3}
+  playerHurtHits:
+  - {fileID: 8300000, guid: 1f67896fb265c43ed83235bd98cc469a, type: 3}
+  - {fileID: 8300000, guid: a385c70d216064017a30e2de9ceb4eb9, type: 3}
+  - {fileID: 8300000, guid: 2441a8073e119431bbbc0e998ee8428b, type: 3}
+  - {fileID: 8300000, guid: 1d265c47c70604d6986119a746ea0900, type: 3}
+  - {fileID: 8300000, guid: aba9adabf851e4e28a9681d9b2de17b4, type: 3}
+  - {fileID: 8300000, guid: 792be152b215a48fdb3d086593b0111b, type: 3}
+  - {fileID: 8300000, guid: 0982b13e9f2444fec9de01a51371759e, type: 3}
+  - {fileID: 8300000, guid: c3663c462a9654b5b9aca5857d7c5f13, type: 3}
+  playerHeavyDamage:
+  - {fileID: 8300000, guid: f391ee65ba8fb443a96358e93c760c46, type: 3}
+  - {fileID: 8300000, guid: f2eb3e6af7bd24b8ca850af37226037b, type: 3}
+  - {fileID: 8300000, guid: df22c0d88104b4882936289f3d040134, type: 3}
+  - {fileID: 8300000, guid: f6138e05f6b0746a88b3a0bc98cd8a21, type: 3}
+  - {fileID: 8300000, guid: 89808380c247649d48585a154c75e6ae, type: 3}
+  - {fileID: 8300000, guid: b47def99f8f01488a9df3a9b4e30f6e9, type: 3}
+  - {fileID: 8300000, guid: 8b735966d1aff452c95425551476d49b, type: 3}
+  - {fileID: 8300000, guid: e4fd63a576d0f468087e071e9ed6f04f, type: 3}
+  enemyHurtHits:
+  - {fileID: 8300000, guid: e567d4549e60f430aad885cfc6b45e60, type: 3}
+  - {fileID: 8300000, guid: 72d8200eb15874c629435731bbb929c0, type: 3}
+  - {fileID: 8300000, guid: 8efd4a726f8b3490bbee00b31df3d28b, type: 3}
+  - {fileID: 8300000, guid: a6a92fd4d756f4fb48f026a6fa2967b5, type: 3}
+  - {fileID: 8300000, guid: ed26e06e0d3e446098e8ad0920027b4d, type: 3}
+  - {fileID: 8300000, guid: 0743a5ae0222049a0a19dba4c3ddedac, type: 3}
+  - {fileID: 8300000, guid: b21290a47a1cd43c8a8d426443ee5dfb, type: 3}
+  enemyDefeatStingers:
+  - {fileID: 8300000, guid: 95e51d6850444444eab0fa1c555130fa, type: 3}
+  - {fileID: 8300000, guid: 2162e5688d31146729d86f5bd171867e, type: 3}
+  - {fileID: 8300000, guid: dcc11db673cbf4bd0a0bc889d37a37c2, type: 3}
+  - {fileID: 8300000, guid: 679b64e6d612b440ba875fe5a2d846be, type: 3}
+  - {fileID: 8300000, guid: 2c6d565b7a6bb4f5f98d639ef87e680a, type: 3}
+  - {fileID: 8300000, guid: 6e2d651ffc2704094bd0d5471d4fa1d2, type: 3}
+  - {fileID: 8300000, guid: 17710c1163f06478d84b26244300360b, type: 3}
+  - {fileID: 8300000, guid: 8ee249a537e1c4fac84b50379580dbbe, type: 3}
+  playerDeathCues:
+  - {fileID: 8300000, guid: fdfd32ca1db8c4fd4a36e1417c8bd013, type: 3}
+  - {fileID: 8300000, guid: 74261066d7ef747dca69555ed4aab4f3, type: 3}
+  - {fileID: 8300000, guid: bb7a857a473b840299534b10201882b3, type: 3}
+  - {fileID: 8300000, guid: 9d1b5bdbdcacd40efaa59e42d8a958ec, type: 3}
+  - {fileID: 8300000, guid: e284572cdaa994752b96b50a18a17df4, type: 3}
+  - {fileID: 8300000, guid: b642b9ca492aa4bb881eaf16810ab9bf, type: 3}
+  healRisers:
+  - {fileID: 8300000, guid: 9596c471f295348e2900a1a33670a1c2, type: 3}
+  - {fileID: 8300000, guid: 68bdf19a3da1647f5a75581818f4b45a, type: 3}
+  - {fileID: 8300000, guid: b2d40ee2c4cb64654b6ff51290e42981, type: 3}
+  - {fileID: 8300000, guid: 835c86db221454ec89363f402a237522, type: 3}
+  - {fileID: 8300000, guid: d861aa838d1894d20a077b067714372b, type: 3}
+  - {fileID: 8300000, guid: f8e494648f23d41dbad98e7dc96269bf, type: 3}
+  - {fileID: 8300000, guid: 39abf9795214848c387079b7189738d1, type: 3}
+  - {fileID: 8300000, guid: b7b0ef07e1dd34ff280a4577a83c1797, type: 3}
+  staminaOrbs:
+  - {fileID: 8300000, guid: 5f6028244f53d40718a33253a580463e, type: 3}
+  - {fileID: 8300000, guid: 80869ace11cc44ed58388f3c82a835dd, type: 3}
+  - {fileID: 8300000, guid: 46a1b878a5a024a1e98d656baad652a3, type: 3}
+  - {fileID: 8300000, guid: 108445f627ca348858edbb3e578045b4, type: 3}
+  - {fileID: 8300000, guid: 5ad4510a3311d423498107768aa7311d, type: 3}
+  - {fileID: 8300000, guid: f4bc9bed9baab41de9bf7ba23b883c7d, type: 3}
+  staminaDepletedAlerts:
+  - {fileID: 8300000, guid: f61bfeca2c7084415b6800fed64058b1, type: 3}
+  - {fileID: 8300000, guid: d75dfba9d34b84bf4b154b0bd9efaea0, type: 3}
+  - {fileID: 8300000, guid: b585f93185fa74e6284a596db7d9bf49, type: 3}
+  - {fileID: 8300000, guid: 35b0c999330474ad4bd2d555103a2032, type: 3}
+  - {fileID: 8300000, guid: c61b8293b0b12412a9814114b895bb14, type: 3}
+  - {fileID: 8300000, guid: 805f76405da4647ce93f49e7728cfbfc, type: 3}
+  lowHealthHeartbeats:
+  - {fileID: 8300000, guid: 25a4982b3bdf94e8ca483912886d491b, type: 3}
+  - {fileID: 8300000, guid: d10075dc0a183454bb7d201de9634e12, type: 3}
+  - {fileID: 8300000, guid: 82609b2d5a10546919af85db39df978f, type: 3}
+  - {fileID: 8300000, guid: 398f46744a27d4de28eadf62c488e54b, type: 3}
+  - {fileID: 8300000, guid: 8f283dadb46da4111b7b76141a17f176, type: 3}
+  - {fileID: 8300000, guid: c8ae9e4c7285b4d4e9ab299236b2027a, type: 3}
+  - {fileID: 8300000, guid: 5e4da77f584ec4b758f87dac32bfa2a4, type: 3}
+  - {fileID: 8300000, guid: 110dd8b6112d14ebf8ac308e6bbaffea, type: 3}
+  - {fileID: 8300000, guid: 1ef22ed15a06141dabcb45590a0b3953, type: 3}
+  - {fileID: 8300000, guid: bb60f3d4b5c3e4723baf7fb45a4c7447, type: 3}
+  - {fileID: 8300000, guid: f3573e054464f4f00b2be324e14a399d, type: 3}
+  coinPickups:
+  - {fileID: 8300000, guid: 4d24975329921423b9c49a8807c8f508, type: 3}
+  - {fileID: 8300000, guid: 02f98902d77f7431cb0c64b9fe4744fc, type: 3}
+  - {fileID: 8300000, guid: 3c392e6befcab436bae9c198f4ea422c, type: 3}
+  - {fileID: 8300000, guid: 11a7e71782ae6430390d783bc08409df, type: 3}
+  - {fileID: 8300000, guid: 76231034c16a346359288718672bbc0a, type: 3}
+  - {fileID: 8300000, guid: c027eab7fc31f4d11879290bc0d534df, type: 3}
+  - {fileID: 8300000, guid: 816c735cf64ef41b882500d16309d2f1, type: 3}
+  - {fileID: 8300000, guid: af1876eec56cd468896749c7c7b561f6, type: 3}
+  gemCollectSparkles:
+  - {fileID: 8300000, guid: 8280c530d69704332b5d64462ab86062, type: 3}
+  - {fileID: 8300000, guid: bb8939dccdaff43199f2bd9297c94cd1, type: 3}
+  - {fileID: 8300000, guid: 4186b8c528d78423eafd7024c1fdd97a, type: 3}
+  - {fileID: 8300000, guid: 1b2dbb410ecf449d78ca49abecb0056c, type: 3}
+  - {fileID: 8300000, guid: 3a93b826c795c4ec4a397e65abe509be, type: 3}
+  keyCollectChimes:
+  - {fileID: 8300000, guid: 7ea8332eb853b4e1699eef097670a6f1, type: 3}
+  - {fileID: 8300000, guid: 1d5bbda432c2345c19e277a086954ba9, type: 3}
+  - {fileID: 8300000, guid: 13080dc9f84824b65ad233427adf53a8, type: 3}
+  uiClickClips:
+  - {fileID: 8300000, guid: 52aa308a45cd944fe8df8a6232acaa84, type: 3}
+  - {fileID: 8300000, guid: d7ffcd8d38f7645a994b1a79626f2c9d, type: 3}
+  - {fileID: 8300000, guid: 089c838a6c08b419c948efea81c9a642, type: 3}
+  - {fileID: 8300000, guid: 47724dfe9840e426085fd02df1d0a145, type: 3}
+  - {fileID: 8300000, guid: 8e48e532fcc16482a9d297ae4f23f0ae, type: 3}
+  uiToggleClips:
+  - {fileID: 8300000, guid: 7bb8f910769dd4979b9331a465658d74, type: 3}
+  - {fileID: 8300000, guid: 178441881ad4c4bc1a996d5b79d65e7a, type: 3}
+  - {fileID: 8300000, guid: d7c0ba6a12ff0444db2e691c6b8480f5, type: 3}
+  victoryStageClear: {fileID: 8300000, guid: 192c872109c705046b9dda311afba027, type: 3}
+  victoryGameComplete: {fileID: 8300000, guid: 1593fb95f40f72c4688458bdf85d2cb4, type: 3}
+  defeatGameOver: {fileID: 8300000, guid: 4badc223bf553f54e92b22984efe9199, type: 3}
+  introDiscovery: {fileID: 8300000, guid: 4b412e6ace2488544be69140a00d14b6, type: 3}
+  lanternLitFanfare: {fileID: 8300000, guid: db6d136f2edd9a34b86e9894645fe7f3, type: 3}
+  gemSecretFanfare: {fileID: 8300000, guid: 51d59bd713de1214394e1925ff4b5fbf, type: 3}
+  chestKeyUnlock: {fileID: 8300000, guid: b9cc6bd3391b537418ea1ac0dc7c47d8, type: 3}
+  torchCollectFanfare: {fileID: 8300000, guid: 025760f0918b2234e88d2a723fca8505, type: 3}
+  bossEntranceFanfare: {fileID: 8300000, guid: ca6e7bc98f90e9346a0d7151c996637b, type: 3}
+  bossVictoryFanfare: {fileID: 8300000, guid: b938ce4dd1efd144ebf397ff9b3baf22, type: 3}
+  uiConfirmChime: {fileID: 8300000, guid: 7a0e3f923cdbaea4a8ffb21dd5fbfe52, type: 3}
+  uiCancelBuzz: {fileID: 8300000, guid: 59a44c0c36828417d84f751c53648eac, type: 3}
+  itemCollectChime: {fileID: 8300000, guid: a192671434915bf4daa926453cdebe6c, type: 3}

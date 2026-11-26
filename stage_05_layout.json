@@ -1,0 +1,399 @@
+{
+ "stage": 5,
+ "name": "Heartlantern Hollow",
+ "tileSizePx": 16,
+ "chunkWidth": 24,
+ "floorSurfaceHeight": 3,
+ "width": 168,
+ "height": 13,
+ "chunks": [
+  {
+   "name": "START",
+   "x": 0,
+   "w": 24,
+   "base": 3
+  },
+  {
+   "name": "GAP3",
+   "x": 24,
+   "w": 24,
+   "base": 3
+  },
+  {
+   "name": "CHAIN",
+   "x": 48,
+   "w": 24,
+   "base": 3
+  },
+  {
+   "name": "SPIKE_PITS",
+   "x": 72,
+   "w": 24,
+   "base": 3
+  },
+  {
+   "name": "ARENA",
+   "x": 96,
+   "w": 48,
+   "base": 3
+  },
+  {
+   "name": "END",
+   "x": 144,
+   "w": 24,
+   "base": 3
+  }
+ ],
+ "solids": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 24,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "w": 10,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 37,
+   "y": 0,
+   "w": 11,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 48,
+   "y": 0,
+   "w": 3,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 68,
+   "y": 0,
+   "w": 4,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 53,
+   "y": 3,
+   "w": 3,
+   "h": 1,
+   "kind": "platform"
+  },
+  {
+   "x": 58,
+   "y": 4,
+   "w": 3,
+   "h": 1,
+   "kind": "platform"
+  },
+  {
+   "x": 63,
+   "y": 3,
+   "w": 3,
+   "h": 1,
+   "kind": "platform"
+  },
+  {
+   "x": 72,
+   "y": 0,
+   "w": 6,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 81,
+   "y": 0,
+   "w": 6,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 90,
+   "y": 0,
+   "w": 6,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 78,
+   "y": 0,
+   "w": 3,
+   "h": 1,
+   "kind": "ground"
+  },
+  {
+   "x": 87,
+   "y": 0,
+   "w": 3,
+   "h": 1,
+   "kind": "ground"
+  },
+  {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 96,
+   "y": 3,
+   "w": 2,
+   "h": 10,
+   "kind": "wall"
+  },
+  {
+   "x": 142,
+   "y": 3,
+   "w": 2,
+   "h": 10,
+   "kind": "wall"
+  },
+  {
+   "x": 105,
+   "y": 5,
+   "w": 6,
+   "h": 1,
+   "kind": "platform"
+  },
+  {
+   "x": 129,
+   "y": 5,
+   "w": 6,
+   "h": 1,
+   "kind": "platform"
+  },
+  {
+   "x": 117,
+   "y": 8,
+   "w": 6,
+   "h": 1,
+   "kind": "platform"
+  },
+  {
+   "x": 144,
+   "y": 0,
+   "w": 24,
+   "h": 3,
+   "kind": "ground"
+  },
+  {
+   "x": 152,
+   "y": 3,
+   "w": 4,
+   "h": 1,
+   "kind": "ground"
+  },
+  {
+   "x": 156,
+   "y": 3,
+   "w": 4,
+   "h": 2,
+   "kind": "ground"
+  },
+  {
+   "x": 160,
+   "y": 3,
+   "w": 8,
+   "h": 2,
+   "kind": "ground"
+  }
+ ],
+ "objects": [
+  {
+   "type": "start",
+   "x": 3.5,
+   "y": 3
+  },
+  {
+   "type": "decor_sign",
+   "x": 8.5,
+   "y": 3
+  },
+  {
+   "type": "coin",
+   "x": 10.5,
+   "y": 4.5
+  },
+  {
+   "type": "coin",
+   "x": 11.5,
+   "y": 4.5
+  },
+  {
+   "type": "coin",
+   "x": 12.5,
+   "y": 4.5
+  },
+  {
+   "type": "coin",
+   "x": 33.5,
+   "y": 4.5
+  },
+  {
+   "type": "coin",
+   "x": 34.5,
+   "y": 5.5
+  },
+  {
+   "type": "coin",
+   "x": 35.5,
+   "y": 6.5
+  },
+  {
+   "type": "coin",
+   "x": 36.5,
+   "y": 5.5
+  },
+  {
+   "type": "coin",
+   "x": 37.5,
+   "y": 4.5
+  },
+  {
+   "type": "pit",
+   "x": 34,
+   "y": 2,
+   "w": 3
+  },
+  {
+   "type": "enemy",
+   "x": 42.5,
+   "y": 3,
+   "kind": "gob"
+  },
+  {
+   "type": "enemy",
+   "x": 45.5,
+   "y": 3,
+   "kind": "mush"
+  },
+  {
+   "type": "checkpoint",
+   "x": 26.5,
+   "y": 3.5
+  },
+  {
+   "type": "gem",
+   "x": 37.5,
+   "y": 6.5
+  },
+  {
+   "type": "coin",
+   "x": 54.5,
+   "y": 5.5
+  },
+  {
+   "type": "coin",
+   "x": 59.5,
+   "y": 6.5
+  },
+  {
+   "type": "coin",
+   "x": 64.5,
+   "y": 5.5
+  },
+  {
+   "type": "enemy",
+   "x": 60.5,
+   "y": 6.5,
+   "kind": "eye"
+  },
+  {
+   "type": "apple",
+   "x": 70.5,
+   "y": 3.5
+  },
+  {
+   "type": "spike",
+   "x": 78,
+   "y": 1
+  },
+  {
+   "type": "spike",
+   "x": 79,
+   "y": 1
+  },
+  {
+   "type": "spike",
+   "x": 80,
+   "y": 1
+  },
+  {
+   "type": "spike",
+   "x": 87,
+   "y": 1
+  },
+  {
+   "type": "spike",
+   "x": 88,
+   "y": 1
+  },
+  {
+   "type": "spike",
+   "x": 89,
+   "y": 1
+  },
+  {
+   "type": "coin",
+   "x": 79.5,
+   "y": 5.5
+  },
+  {
+   "type": "coin",
+   "x": 88.5,
+   "y": 5.5
+  },
+  {
+   "type": "enemy",
+   "x": 92.5,
+   "y": 3,
+   "kind": "skel"
+  },
+  {
+   "type": "checkpoint",
+   "x": 74.5,
+   "y": 3.5
+  },
+  {
+   "type": "gem",
+   "x": 83.5,
+   "y": 6.5
+  },
+  {
+   "type": "arena",
+   "x": 98,
+   "y": 3,
+   "w": 44
+  },
+  {
+   "type": "enemy",
+   "x": 126.5,
+   "y": 3,
+   "kind": "warden"
+  },
+  {
+   "type": "gem",
+   "x": 120.5,
+   "y": 9.5
+  },
+  {
+   "type": "lantern",
+   "x": 164.5,
+   "y": 5
+  },
+  {
+   "type": "decor_stump",
+   "x": 163.5,
+   "y": 5
+  }
+ ]
+}

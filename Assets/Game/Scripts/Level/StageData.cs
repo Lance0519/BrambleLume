@@ -1,0 +1,91 @@
+using UnityEngine;
+
+namespace Bramblelume.Level
+{
+    /// <summary>
+    /// Configuration asset for a stage according to Concept 5.
+    /// Stores stage metadata, par times, biome, and stage tips.
+    /// </summary>
+    [CreateAssetMenu(fileName = "StageData_01", menuName = "Bramblelume/Stage Data", order = 1)]
+    public class StageData : ScriptableObject
+    {
+        [Header("Stage Identification")]
+        [Tooltip("Stage number (1 to 5).")]
+        [SerializeField] private int stageNumber = 1;
+
+        [Tooltip("Display name shown on UI and banners (e.g. 'Mossy Trailhead').")]
+        [SerializeField] private string displayName = "Mossy Trailhead";
+
+        [Tooltip("Unity scene name (e.g. 'Stage_01').")]
+        [SerializeField] private string sceneName = "Stage_01";
+
+        [Tooltip("Biome style (e.g. 'Grasslands').")]
+        [SerializeField] private string biome = "Grasslands";
+
+        [Header("Metrics & Goals")]
+        [Tooltip("Estimated stage length in tiles (Concept: 150).")]
+        [SerializeField] private int lengthTiles = 150;
+
+        [Tooltip("Number of checkpoints in the stage (Concept: 2).")]
+        [SerializeField] private int checkpointCount = 2;
+
+        [Tooltip("Total hidden gems to collect for Star 2 (Concept: exactly 3).")]
+        [SerializeField] private int gemCount = 3;
+
+        [Tooltip("Target par completion time in seconds (Concept: 120s = 2 min).")]
+        [SerializeField] private float parTimeSeconds = 120f;
+
+        [Header("Audio & Presentation")]
+        [Tooltip("Preview thumbnail displayed inside the stage select card.")]
+        [SerializeField] private Sprite previewSprite;
+
+        [Tooltip("Background music ID (Concept 9: 'music_forest').")]
+        [SerializeField] private string musicId = "music_forest";
+
+        [Tooltip("Text displayed on the 2s stage intro banner.")]
+        [SerializeField] private string introBannerText = "STAGE 1: MOSSY TRAILHEAD";
+
+        [Tooltip("Rotating tips pool specific to this stage.")]
+        [SerializeField] private string[] tips = new string[]
+        {
+            "Tap Attack three times for a strong finishing blow.",
+            "Press Block just before an enemy hit to trigger a Perfect Block.",
+            "Defeat enemies to find a Torch, then light the Lantern atop the peak.",
+            "Find all 3 hidden gems to earn the second stage star."
+        };
+
+        [Header("Lantern Quest & Escalating Torch Drop (TUNE)")]
+        [Tooltip("If true, the player must carry a Torch to ignite the Lantern Post.")]
+        [SerializeField] private bool requireTorchToLightLantern = true;
+
+        [Tooltip("Slim Torch drop chance on the very first enemy defeat in the stage.")]
+        [Range(0f, 1f)]
+        [SerializeField] private float firstKillTorchDropChance = 0.05f;
+
+        [Tooltip("Maximum Torch drop chance prior to the final remaining enemy.")]
+        [Range(0f, 1f)]
+        [SerializeField] private float maxNonFinalTorchDropChance = 0.75f;
+
+        [Tooltip("Curve exponent (>1 keeps early drop odds low and ramps rapidly near the end; last enemy is always 100%).")]
+        [Min(0.1f)]
+        [SerializeField] private float dropCurveExponent = 2.0f;
+
+        // Accessors
+        public int StageNumber => stageNumber;
+        public string DisplayName => displayName;
+        public string SceneName => sceneName;
+        public string Biome => biome;
+        public int LengthTiles => lengthTiles;
+        public int CheckpointCount => checkpointCount;
+        public int GemCount => gemCount;
+        public float ParTimeSeconds => parTimeSeconds;
+        public string MusicId => musicId;
+        public Sprite PreviewSprite => previewSprite;
+        public string IntroBannerText => introBannerText;
+        public string[] Tips => tips;
+        public bool RequireTorchToLightLantern => requireTorchToLightLantern;
+        public float FirstKillTorchDropChance => firstKillTorchDropChance;
+        public float MaxNonFinalTorchDropChance => maxNonFinalTorchDropChance;
+        public float DropCurveExponent => dropCurveExponent;
+    }
+}

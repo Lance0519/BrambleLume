@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 419e13e31a51561458937064ee35f08a, type: 3}
+  m_Name: EnemyData_Mimic
+  m_EditorClassIdentifier: Assembly-CSharp::Bramblelume.Enemies.EnemyData
+  displayName: Mimic
+  movement: 0
+  maxHealth: 4
+  knockbackResistance: 0
+  hitInvulnerability: 0.15
+  patrolSpeed: 1.2
+  chaseSpeed: 2
+  patrolDistance: 3
+  detectRange: 4.5
+  loseRange: 7
+  verticalDetect: 2.5
+  attackDamage: 1
+  attackRange: 1.2
+  attackCooldown: 1.6
+  attackWindup: 0.4
+  attackTimeout: 1.2
+  attackKnockback: 3.5
+  hoverAmplitude: 0.4
+  hoverFrequency: 1.5
+  swoopSpeed: 7
+  swoopDuration: 0.5
+  recoverTime: 0.6
+  swoopHeight: 2.5
+  hasShield: 1
+  shieldRange: 2.5
+  shieldBrokenSeconds: 1.2
+  staggerTime: 0.33
+  flashDuration: 0.1
+  knockbackUp: 2
+  hitStop: 0.05
+  hitStopFinisher: 0.08
+  hitStopKill: 0.1
+  shakeAmplitude: 0.04
+  shakeSeconds: 0.08
+  shakeKillAmplitude: 0.1
+  shakeKillSeconds: 0.14
+  deathFadeDelay: 0.4
+  deathFadeTime: 0.35
+  scoreValue: 20
+  coinDrop: {x: 2, y: 4}
+  appleChance: 0.15
+  potionChance: 0.02
+  isBoss: 0
+  dropPrefab: {fileID: 574947343035912114, guid: 2693e4c79ca28854980434038c6622e5, type: 3}
+  secondaryDropPrefab: {fileID: 0}
+  secondaryDropChance: 0

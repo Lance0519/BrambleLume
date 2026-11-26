@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c4e1cc0787e59f4ebae32a91baa3004, type: 3}
+  m_Name: StageData_03
+  m_EditorClassIdentifier: Assembly-CSharp::Bramblelume.Level.StageData
+  stageNumber: 3
+  displayName: Hollow Canopy
+  sceneName: Stage_03
+  biome: American Forest
+  lengthTiles: 200
+  checkpointCount: 0
+  gemCount: 3
+  parTimeSeconds: 180
+  previewSprite: {fileID: 21300000, guid: a289135d74f7c0545b9621ccef92a7b5, type: 3}
+  musicId: music_canopy
+  introBannerText: 'STAGE 3: HOLLOW CANOPY'
+  tips:
+  - Hold toward wooden walls to slide down, then press Jump to leap between walls.
+  - Time your shield block or swing upward when flying bats swoop down from the canopy.
+  - Drink glowing stamina potions inside vertical shafts to refill all orbs.
+  - Reach the high sanctuary terrace and light the Lantern Post to clear the stage.
+  requireTorchToLightLantern: 1
+  firstKillTorchDropChance: 0.01
+  maxNonFinalTorchDropChance: 0.65
+  dropCurveExponent: 3
