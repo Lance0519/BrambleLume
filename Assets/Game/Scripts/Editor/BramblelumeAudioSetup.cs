@@ -19,7 +19,6 @@ namespace Bramblelume.Editor
         public const string CatalogAssetPath = "Assets/Resources/Audio/BramblelumeAudioCatalog.asset";
 
         private const string ActionRpgMusicRoot = "Assets/Action RPG Music 1.6";
-        private const string OutdatedMusicRoot = "Assets/Action RPG Music 1.6/Outdated tracks";
         private const string FootstepGrassDir = "Assets/Footstep(Snow and Grass)/Stepssingle sound/grass";
         private const string FootstepSnowDir = "Assets/Footstep(Snow and Grass)/Stepssingle sound/snow";
         private const string SwordPackRoot = "Assets/SwordSoundPack";
@@ -45,7 +44,7 @@ namespace Bramblelume.Editor
             ("BGM07battle3", "Steel & Briars (Battle 3)", "Combat", 0.88f),
             ("BGM07battle4", "Vanguard March (Battle 4)", "Combat", 0.88f),
             ("BGM08boss1", "Sovereign Arena (Boss 1)", "Boss", 0.90f),
-            ("BGM08boss2", "abyssal Titan (Boss 2)", "Boss", 0.90f),
+            ("BGM08boss2", "Abyssal Titan (Boss 2)", "Boss", 0.90f),
             ("BGM09credits", "Lantern Bearer (Credits)", "Credits", 0.85f),
             ("BGM10desert1", "Sunbaked Dunes (Desert)", "World", 0.85f),
             ("BGM11bazaar", "Spice Bazaar", "Town", 0.82f),
@@ -89,7 +88,8 @@ namespace Bramblelume.Editor
             {
                 AssetDatabase.StartAssetEditing();
 
-                // 1. Action RPG Music: Streaming Vorbis Stereo for looping BGM; CompressedInMemory Vorbis Stereo for MS*NL stingers
+                // 1. Action RPG Music: Streaming Vorbis Stereo for looping BGM (Android 32% + OptimizeSampleRate + no preload);
+                // CompressedInMemory Vorbis Stereo for MS*NL stingers (v1.0.3 slim build optimization)
                 ConfigureFolderAudio(ActionRpgMusicRoot, "*.wav", path =>
                 {
                     string fileName = Path.GetFileNameWithoutExtension(path);
@@ -97,26 +97,28 @@ namespace Bramblelume.Editor
                     return (
                         forceMono: false,
                         loadType: isNonLooping ? AudioClipLoadType.CompressedInMemory : AudioClipLoadType.Streaming,
-                        quality: isNonLooping ? 0.70f : 0.65f
+                        desktopQuality: isNonLooping ? 0.70f : 0.65f,
+                        androidQuality: isNonLooping ? 0.45f : 0.32f,
+                        preloadAudioData: false
                     );
                 });
 
                 // 2. Footsteps (single clips): Mono + DecompressOnLoad per Concept 9
-                ConfigureFolderAudio(FootstepGrassDir, "*.wav", _ => (true, AudioClipLoadType.DecompressOnLoad, 0.75f));
-                ConfigureFolderAudio(FootstepSnowDir, "*.wav", _ => (true, AudioClipLoadType.DecompressOnLoad, 0.75f));
+                ConfigureFolderAudio(FootstepGrassDir, "*.wav", _ => (true, AudioClipLoadType.DecompressOnLoad, 0.75f, 0.45f, true));
+                ConfigureFolderAudio(FootstepSnowDir, "*.wav", _ => (true, AudioClipLoadType.DecompressOnLoad, 0.75f, 0.45f, true));
 
                 // 3. SwordSoundPack: Mono + DecompressOnLoad
-                ConfigureFolderAudio(SwordPackRoot, "*.wav", _ => (true, AudioClipLoadType.DecompressOnLoad, 0.75f));
+                ConfigureFolderAudio(SwordPackRoot, "*.wav", _ => (true, AudioClipLoadType.DecompressOnLoad, 0.75f, 0.45f, true));
 
                 // 4. Health & Damage System SFX: Mono; long Death stingers CompressedInMemory, short cues DecompressOnLoad
                 ConfigureFolderAudio(HealthPackRoot, "*.wav", path =>
                 {
                     bool isLongCue = path.IndexOf("/Death/", StringComparison.OrdinalIgnoreCase) >= 0;
-                    return (true, isLongCue ? AudioClipLoadType.CompressedInMemory : AudioClipLoadType.DecompressOnLoad, 0.75f);
+                    return (true, isLongCue ? AudioClipLoadType.CompressedInMemory : AudioClipLoadType.DecompressOnLoad, 0.75f, 0.45f, !isLongCue);
                 });
 
                 // 5. Collectables Sound Pack: Mono + DecompressOnLoad per Concept 9
-                ConfigureFolderAudio(CollectablesPackRoot, "*.wav", _ => (true, AudioClipLoadType.DecompressOnLoad, 0.75f));
+                ConfigureFolderAudio(CollectablesPackRoot, "*.wav", _ => (true, AudioClipLoadType.DecompressOnLoad, 0.75f, 0.45f, true));
             }
             finally
             {
@@ -127,7 +129,7 @@ namespace Bramblelume.Editor
         private static void ConfigureFolderAudio(
             string folder,
             string pattern,
-            Func<string, (bool forceMono, AudioClipLoadType loadType, float quality)> selector)
+            Func<string, (bool forceMono, AudioClipLoadType loadType, float desktopQuality, float androidQuality, bool preloadAudioData)> selector)
         {
             if (!Directory.Exists(folder)) return;
 
@@ -138,8 +140,8 @@ namespace Bramblelume.Editor
                 AudioImporter importer = AssetImporter.GetAtPath(assetPath) as AudioImporter;
                 if (importer == null) continue;
 
-                var (forceMono, loadType, quality) = selector(assetPath);
-                AudioImporterSampleSettings settings = importer.defaultSampleSettings;
+                var (forceMono, loadType, desktopQuality, androidQuality, preloadAudioData) = selector(assetPath);
+                AudioImporterSampleSettings defaultSettings = importer.defaultSampleSettings;
                 bool changed = false;
 
                 if (importer.forceToMono != forceMono)
@@ -148,20 +150,40 @@ namespace Bramblelume.Editor
                     changed = true;
                 }
 
-                if (settings.loadType != loadType ||
-                    settings.compressionFormat != AudioCompressionFormat.Vorbis ||
-                    Mathf.Abs(settings.quality - quality) > 0.01f)
+                if (defaultSettings.loadType != loadType ||
+                    defaultSettings.compressionFormat != AudioCompressionFormat.Vorbis ||
+                    Mathf.Abs(defaultSettings.quality - desktopQuality) > 0.01f ||
+                    defaultSettings.preloadAudioData != preloadAudioData)
                 {
-                    settings.loadType = loadType;
-                    settings.compressionFormat = AudioCompressionFormat.Vorbis;
-                    settings.quality = quality;
-                    importer.defaultSampleSettings = settings;
+                    defaultSettings.loadType = loadType;
+                    defaultSettings.compressionFormat = AudioCompressionFormat.Vorbis;
+                    defaultSettings.quality = desktopQuality;
+                    defaultSettings.preloadAudioData = preloadAudioData;
+                    importer.defaultSampleSettings = defaultSettings;
                     changed = true;
                 }
 
-                if (importer.ContainsSampleSettingsOverride("Android"))
+                // Android-specific slim Vorbis + OptimizeSampleRate override (keeps original .wav untouched!)
+                AudioImporterSampleSettings androidSettings = importer.ContainsSampleSettingsOverride("Android")
+                    ? importer.GetOverrideSampleSettings("Android")
+                    : defaultSettings;
+
+                bool androidChanged =
+                    !importer.ContainsSampleSettingsOverride("Android") ||
+                    androidSettings.loadType != loadType ||
+                    androidSettings.compressionFormat != AudioCompressionFormat.Vorbis ||
+                    Mathf.Abs(androidSettings.quality - androidQuality) > 0.01f ||
+                    androidSettings.sampleRateSetting != AudioSampleRateSetting.OptimizeSampleRate ||
+                    androidSettings.preloadAudioData != preloadAudioData;
+
+                if (androidChanged)
                 {
-                    importer.ClearSampleSettingOverride("Android");
+                    androidSettings.loadType = loadType;
+                    androidSettings.compressionFormat = AudioCompressionFormat.Vorbis;
+                    androidSettings.quality = androidQuality;
+                    androidSettings.sampleRateSetting = AudioSampleRateSetting.OptimizeSampleRate;
+                    androidSettings.preloadAudioData = preloadAudioData;
+                    importer.SetOverrideSampleSettings("Android", androidSettings);
                     changed = true;
                 }
 
@@ -197,35 +219,9 @@ namespace Bramblelume.Editor
                 }
             }
 
-            // 2. Classic / Legacy looping tracks from Outdated tracks folder (exclude non-looping *NL stingers)
-            if (Directory.Exists(OutdatedMusicRoot))
-            {
-                string[] files = Directory.GetFiles(OutdatedMusicRoot, "*.wav", SearchOption.TopDirectoryOnly);
-                Array.Sort(files, StringComparer.OrdinalIgnoreCase);
-
-                foreach (string rawPath in files)
-                {
-                    string assetPath = rawPath.Replace('\\', '/');
-                    string stem = Path.GetFileNameWithoutExtension(assetPath);
-                    if (!stem.StartsWith("OLDBGM", StringComparison.OrdinalIgnoreCase) ||
-                        stem.EndsWith("NL", StringComparison.OrdinalIgnoreCase))
-                    {
-                        continue;
-                    }
-
-                    AudioClip clip = AssetDatabase.LoadAssetAtPath<AudioClip>(assetPath);
-                    if (clip == null || !addedIds.Add(stem)) continue;
-
-                    catalog.musicTracks.Add(new BramblelumeAudioCatalog.MusicTrackEntry
-                    {
-                        trackId = stem,
-                        displayName = FormatLegacyTrackDisplayName(stem),
-                        category = "Classic",
-                        clip = clip,
-                        volumeScale = 0.85f
-                    });
-                }
-            }
+            // 2. v1.0.3 Slim Build (Option B): Exclude legacy Outdated tracks/OLDBGM* duplicates (~35-40 MB saved).
+            // All 28 curated primary Action RPG Music 1.6 tracks remain selectable in Settings Jukebox,
+            // and AudioManager automatically falls back to Auto (Stage Theme) if an old save references a removed OLDBGM ID.
 
             // Keep Concept/Stage auto defaults verified
             catalog.menuTrackId = "BGM00hero";
@@ -237,17 +233,6 @@ namespace Bramblelume.Editor
             catalog.stage4TrackId = "BGM13dungeon2";
             catalog.stage5TrackId = "BGM07battle1";
             catalog.stage5BossTrackId = "BGM08boss1";
-        }
-
-        private static string FormatLegacyTrackDisplayName(string stem)
-        {
-            // e.g., OLDBGM16forest1 -> Classic: Forest 1
-            string stripped = stem.Replace("OLDBGM", "");
-            int idx = 0;
-            while (idx < stripped.Length && char.IsDigit(stripped[idx])) idx++;
-            string body = idx < stripped.Length ? stripped.Substring(idx) : stripped;
-            if (string.IsNullOrEmpty(body)) return $"Classic ({stem})";
-            return $"Classic: {char.ToUpperInvariant(body[0]) + body.Substring(1)}";
         }
 
         private static void PopulateSfxClips(BramblelumeAudioCatalog catalog)

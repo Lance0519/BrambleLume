@@ -1,0 +1,411 @@
+fileFormatVersion: 2
+guid: c6e0bf78c5ca2d24eafaef9e155859bd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6777677814631274740
+    second: Icons_Cosmetics_Sheet_0
+  - first:
+      213: -8169376920079402797
+    second: Icons_Cosmetics_Sheet_1
+  - first:
+      213: -4524574309540955985
+    second: Icons_Cosmetics_Sheet_2
+  - first:
+      213: 301083805654122152
+    second: Icons_Cosmetics_Sheet_3
+  - first:
+      213: -5327592449747211777
+    second: Icons_Cosmetics_Sheet_4
+  - first:
+      213: -4208275777023154286
+    second: Icons_Cosmetics_Sheet_5
+  - first:
+      213: 5813487323092792015
+    second: Icons_Cosmetics_Sheet_6
+  - first:
+      213: -8192375595242001856
+    second: Icons_Cosmetics_Sheet_7
+  - first:
+      213: 7856231378106675292
+    second: Icons_Cosmetics_Sheet_8
+  - first:
+      213: -109670785692498137
+    second: Icons_Cosmetics_Sheet_9
+  - first:
+      213: 411401989629757943
+    second: Icons_Cosmetics_Sheet_10
+  - first:
+      213: -6642509735192804253
+    second: Icons_Cosmetics_Sheet_11
+  - first:
+      213: 8436689961218989335
+    second: Icons_Cosmetics_Sheet_12
+  - first:
+      213: 3079332370072123402
+    second: Icons_Cosmetics_Sheet_13
+  - first:
+      213: -6752347485568868095
+    second: Icons_Cosmetics_Sheet_14
+  - first:
+      213: 6785636341874561427
+    second: Icons_Cosmetics_Sheet_15
+  - first:
+      213: -4596683697971231737
+    second: Icons_Cosmetics_Sheet_16
+  - first:
+      213: 8738995170899458150
+    second: Icons_Cosmetics_Sheet_17
+  - first:
+      213: 624043334924933602
+    second: Icons_Cosmetics_Sheet_18
+  - first:
+      213: -1329258511620944571
+    second: Icons_Cosmetics_Sheet_19
+  - first:
+      213: -2579529463788708919
+    second: Icons_Cosmetics_Sheet_20
+  - first:
+      213: -6019083039411195163
+    second: Icons_Cosmetics_Sheet_21
+  - first:
+      213: 8731894805120819359
+    second: Icons_Cosmetics_Sheet_22
+  - first:
+      213: 5534948441962216999
+    second: Icons_Cosmetics_Sheet_23
+  - first:
+      213: -6233769310613622657
+    second: Icons_Cosmetics_Sheet_24
+  - first:
+      213: 7259767065874383563
+    second: Icons_Cosmetics_Sheet_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 600
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Item_Flame_Emerald
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 906
+        width: 370
+        height: 552
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5aa411a474ddbe8418bbe602e937109d
+      internalID: 2093949757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item_Flame_Crimson
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 906
+        width: 368
+        height: 552
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09aa3abfecee48b40814a14aefb9643c
+      internalID: 1199460144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item_Armor_AshenSilver
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 206
+        width: 396
+        height: 550
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8df20db478e29fa48b992b2d42dff5b8
+      internalID: -2019190933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item_Armor_GildedPaladin
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 206
+        width: 448
+        height: 550
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d09cbd0bebd8f340be82779de6dc90f
+      internalID: 1654455130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item_Armor_MossWarden
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 206
+        width: 382
+        height: 550
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a5be3466dd339c4c9dc238f3861973a
+      internalID: 1858411716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item_Armor_EclipseObsidian
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 206
+        width: 394
+        height: 550
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 152341323be0cb44e911bfc2a2ae290b
+      internalID: -2054482686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item_Flame_Azure
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 906
+        width: 370
+        height: 552
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 719a4f48b7a7624428f8fb83fc4d3ccc
+      internalID: 1932150309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9261f947e3fb7454887b9410edfea3d2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Icon_1_3: 2015710063
+      Icons_Cosmetics_Sheet_0: -6777677814631274740
+      Icons_Cosmetics_Sheet_1: -8169376920079402797
+      Icons_Cosmetics_Sheet_10: 411401989629757943
+      Icons_Cosmetics_Sheet_11: -6642509735192804253
+      Icons_Cosmetics_Sheet_12: 8436689961218989335
+      Icons_Cosmetics_Sheet_13: 3079332370072123402
+      Icons_Cosmetics_Sheet_14: -6752347485568868095
+      Icons_Cosmetics_Sheet_15: 6785636341874561427
+      Icons_Cosmetics_Sheet_16: -4596683697971231737
+      Icons_Cosmetics_Sheet_17: 8738995170899458150
+      Icons_Cosmetics_Sheet_18: 624043334924933602
+      Icons_Cosmetics_Sheet_19: -1329258511620944571
+      Icons_Cosmetics_Sheet_2: -4524574309540955985
+      Icons_Cosmetics_Sheet_20: -2579529463788708919
+      Icons_Cosmetics_Sheet_21: -6019083039411195163
+      Icons_Cosmetics_Sheet_22: 8731894805120819359
+      Icons_Cosmetics_Sheet_23: 5534948441962216999
+      Icons_Cosmetics_Sheet_24: -6233769310613622657
+      Icons_Cosmetics_Sheet_25: 7259767065874383563
+      Icons_Cosmetics_Sheet_3: 301083805654122152
+      Icons_Cosmetics_Sheet_4: -5327592449747211777
+      Icons_Cosmetics_Sheet_5: -4208275777023154286
+      Icons_Cosmetics_Sheet_6: 5813487323092792015
+      Icons_Cosmetics_Sheet_7: -8192375595242001856
+      Icons_Cosmetics_Sheet_8: 7856231378106675292
+      Icons_Cosmetics_Sheet_9: -109670785692498137
+      Item_Armor_AshenSilver: -2019190933
+      Item_Armor_EclipseObsidian: -2054482686
+      Item_Armor_GildedPaladin: 1654455130
+      Item_Armor_MossWarden: 1858411716
+      Item_Flame_Azure: 1932150309
+      Item_Flame_Crimson: 1199460144
+      Item_Flame_Emerald: 2093949757
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

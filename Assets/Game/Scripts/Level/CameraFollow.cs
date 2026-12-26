@@ -187,6 +187,33 @@ namespace Bramblelume.Level
         }
 
         /// <summary>
+        /// Immediately snaps the camera's smoothed position to the current target without lag.
+        /// Used after long teleports (e.g. pit recovery or checkpoint respawn) so the camera never drags across empty space.
+        /// </summary>
+        public void SnapToTarget()
+        {
+            if (target == null) return;
+            currentLookaheadX = 0f;
+            lookaheadVelocityX = 0f;
+            currentVelocity = Vector2.zero;
+            smoothedPosition = (Vector2)target.position + baseOffset;
+            float camZ = transform.position.z < -1f ? transform.position.z : -10f;
+            transform.position = new Vector3(smoothedPosition.x, smoothedPosition.y, camZ);
+        }
+
+        /// <summary>
+        /// Cancels any active hit-stop coroutine so Pause/Defeated modals never get unpaused by a finishing hit-stop.
+        /// </summary>
+        public void CancelHitStop()
+        {
+            if (hitStopCoroutine != null)
+            {
+                StopCoroutine(hitStopCoroutine);
+                hitStopCoroutine = null;
+            }
+        }
+
+        /// <summary>
         /// Centralized hit-stop that briefly pauses Time.timeScale for impact feel.
         /// Hosted on the persistent CameraRig so it is never aborted when an enemy deactivates.
         /// </summary>

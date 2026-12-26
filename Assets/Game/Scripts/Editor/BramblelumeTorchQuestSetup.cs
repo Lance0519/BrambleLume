@@ -273,7 +273,7 @@ namespace Bramblelume.Editor
             };
 
             GameObject roadLampPrefab = AssetDatabase.LoadAssetAtPath<GameObject>(roadLampPath);
-            TMP_FontAsset font = AssetDatabase.LoadAssetAtPath<TMP_FontAsset>(FontPath);
+            TMP_FontAsset font = BramblelumeUITheme.LoadHearthFont();
 
             string spriteLitPath = AssetDatabase.GUIDToAssetPath("a97c105638bdf8b4a8650670310a4cd3");
             Material spriteLitMat = !string.IsNullOrEmpty(spriteLitPath) ? AssetDatabase.LoadAssetAtPath<Material>(spriteLitPath) : null;
@@ -410,17 +410,20 @@ namespace Bramblelume.Editor
 
                 TextMeshPro tmp = promptGO.AddComponent<TextMeshPro>();
                 if (font != null) tmp.font = font;
-                tmp.fontSize = 3.2f;
+                tmp.fontSize = 3.8f;
+                tmp.fontStyle = FontStyles.Bold;
                 tmp.alignment = TextAlignmentOptions.Center;
-                tmp.color = new Color(1f, 0.9f, 0.35f, 1f);
-                tmp.text = "TAP LIGHT";
-                tmp.rectTransform.sizeDelta = new Vector2(5.5f, 1.5f);
+                tmp.color = new Color(1f, 0.95f, 0.48f, 1f);
+                tmp.outlineWidth = 0.24f;
+                tmp.outlineColor = new Color32(10, 12, 18, 255);
+                tmp.text = "TAP LIGHT TO IGNITE";
+                tmp.rectTransform.sizeDelta = new Vector2(7.5f, 1.8f);
 
                 MeshRenderer mr = promptGO.GetComponent<MeshRenderer>();
                 if (mr != null)
                 {
                     mr.sortingLayerName = "UI";
-                    mr.sortingOrder = 25;
+                    mr.sortingOrder = 28;
                 }
 
                 LanternPost lp = root.GetComponent<LanternPost>();
@@ -441,7 +444,7 @@ namespace Bramblelume.Editor
                 SerializedProperty pt = so.FindProperty("promptText");
                 if (pt != null) pt.objectReferenceValue = tmp;
                 SerializedProperty cdel = so.FindProperty("completionDelay");
-                if (cdel != null) cdel.floatValue = 0.85f;
+                if (cdel != null) cdel.floatValue = 1.65f;
                 so.ApplyModifiedPropertiesWithoutUndo();
 
                 PrefabUtility.SaveAsPrefabAsset(root, path);

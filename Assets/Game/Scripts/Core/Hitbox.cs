@@ -123,17 +123,22 @@ namespace Bramblelume.Core
                 hitHurtboxes.Add(hurtbox);
             }
 
-            // Compute directional hit info
+            // Compute directional hit info away from the attacker's root (not the offset weapon trigger)
             Vector2 hitPoint = other.ClosestPoint(transform.position);
             float facingDir = attackSource != null ? Mathf.Sign(attackSource.transform.localScale.x) : 1f;
-            Vector2 dir = ((Vector2)other.transform.position - (Vector2)transform.position).normalized;
-            if (dir.sqrMagnitude < 0.001f) dir = new Vector2(facingDir, 0f);
+            if (Mathf.Approximately(facingDir, 0f)) facingDir = 1f;
+
+            Vector2 originPos = attackSource != null ? (Vector2)attackSource.transform.position : (Vector2)transform.position;
+            Vector2 targetPos = other.transform.root != null ? (Vector2)other.transform.root.position : (Vector2)other.transform.position;
+            float dx = targetPos.x - originPos.x;
+            float dirX = Mathf.Abs(dx) > 0.08f ? Mathf.Sign(dx) : facingDir;
+            Vector2 dir = new Vector2(dirX, 0f);
 
             DamageInfo info = new DamageInfo(
                 amount: damage,
                 hitPoint: hitPoint,
                 direction: dir,
-                knockback: knockbackVelocity.x,
+                knockback: Mathf.Abs(knockbackVelocity.x),
                 isFinisher: breaksShield,
                 source: attackSource
             );

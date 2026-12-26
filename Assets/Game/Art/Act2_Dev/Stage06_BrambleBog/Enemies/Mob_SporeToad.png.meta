@@ -1,0 +1,1630 @@
+fileFormatVersion: 2
+guid: 9d44a05c8c506c14087e9b6e323316bf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7652298146132080844
+    second: Mob_SporeToad_0
+  - first:
+      213: 578213835277592635
+    second: Mob_SporeToad_1
+  - first:
+      213: -8552203660229234493
+    second: Mob_SporeToad_2
+  - first:
+      213: -4140258080746899959
+    second: Mob_SporeToad_3
+  - first:
+      213: 1311804505676385704
+    second: Mob_SporeToad_4
+  - first:
+      213: -1613769242377742256
+    second: Mob_SporeToad_5
+  - first:
+      213: -8021585603935345267
+    second: Mob_SporeToad_6
+  - first:
+      213: 2717164510511265659
+    second: Mob_SporeToad_7
+  - first:
+      213: -1206408688817215040
+    second: Mob_SporeToad_8
+  - first:
+      213: -5563303778126923308
+    second: Mob_SporeToad_9
+  - first:
+      213: -8344008271459348886
+    second: Mob_SporeToad_10
+  - first:
+      213: 2512681669274099428
+    second: Mob_SporeToad_11
+  - first:
+      213: -8008982433438217123
+    second: Mob_SporeToad_12
+  - first:
+      213: 4272853327978412716
+    second: Mob_SporeToad_13
+  - first:
+      213: -3348337680957831624
+    second: Mob_SporeToad_14
+  - first:
+      213: -5487047758868727711
+    second: Mob_SporeToad_15
+  - first:
+      213: 8238810290036979576
+    second: Mob_SporeToad_16
+  - first:
+      213: -7934072380661491467
+    second: Mob_SporeToad_17
+  - first:
+      213: -1288116662304452845
+    second: Mob_SporeToad_18
+  - first:
+      213: 5300257730677399027
+    second: Mob_SporeToad_19
+  - first:
+      213: 3903745064931791854
+    second: Mob_SporeToad_20
+  - first:
+      213: 4872131306033769662
+    second: Mob_SporeToad_21
+  - first:
+      213: 202015851951703327
+    second: Mob_SporeToad_22
+  - first:
+      213: -5487400915967052510
+    second: Mob_SporeToad_23
+  - first:
+      213: 6773460353673407418
+    second: Mob_SporeToad_24
+  - first:
+      213: 4143474247417815944
+    second: Mob_SporeToad_25
+  - first:
+      213: -6191685623480160014
+    second: Mob_SporeToad_26
+  - first:
+      213: -7379485798505842239
+    second: Mob_SporeToad_27
+  - first:
+      213: 2450415624099438093
+    second: Mob_SporeToad_28
+  - first:
+      213: -6103674225224646295
+    second: Mob_SporeToad_29
+  - first:
+      213: -6408342317231138727
+    second: Mob_SporeToad_30
+  - first:
+      213: -440959947642314392
+    second: Mob_SporeToad_31
+  - first:
+      213: 3550097075645912519
+    second: Mob_SporeToad_32
+  - first:
+      213: 4001093593524007146
+    second: Mob_SporeToad_33
+  - first:
+      213: -5184580455137385631
+    second: Mob_SporeToad_34
+  - first:
+      213: -627023493562142171
+    second: Mob_SporeToad_35
+  - first:
+      213: 6379025112216304171
+    second: Mob_SporeToad_36
+  - first:
+      213: 207506198554052787
+    second: Mob_SporeToad_37
+  - first:
+      213: -3945892712945050039
+    second: Mob_SporeToad_38
+  - first:
+      213: 8965947846413780174
+    second: Mob_SporeToad_39
+  - first:
+      213: -1600046206368211933
+    second: Mob_SporeToad_40
+  - first:
+      213: -5503353251374323050
+    second: Mob_SporeToad_41
+  - first:
+      213: 4149718638309224549
+    second: Mob_SporeToad_42
+  - first:
+      213: -982246393861667667
+    second: Mob_SporeToad_43
+  - first:
+      213: -3324357151304778093
+    second: Mob_SporeToad_44
+  - first:
+      213: -9129077713814187851
+    second: Mob_SporeToad_45
+  - first:
+      213: -2791919193983831293
+    second: Mob_SporeToad_46
+  - first:
+      213: 4952969553692944802
+    second: Mob_SporeToad_47
+  - first:
+      213: -2837219461603536949
+    second: Mob_SporeToad_48
+  - first:
+      213: 2534339218655722456
+    second: Mob_SporeToad_49
+  - first:
+      213: -8388929325019763819
+    second: Mob_SporeToad_50
+  - first:
+      213: 3750794332754926060
+    second: Mob_SporeToad_51
+  - first:
+      213: -2595523898267019121
+    second: Mob_SporeToad_52
+  - first:
+      213: -5637670867417143503
+    second: Mob_SporeToad_53
+  - first:
+      213: -8513426749155192771
+    second: Mob_SporeToad_54
+  - first:
+      213: -1297850302114099408
+    second: Mob_SporeToad_55
+  - first:
+      213: 3921277146856107744
+    second: Mob_SporeToad_56
+  - first:
+      213: 4937191078586917123
+    second: Mob_SporeToad_57
+  - first:
+      213: -8908616364389055901
+    second: Mob_SporeToad_58
+  - first:
+      213: -3622476439842714691
+    second: Mob_SporeToad_59
+  - first:
+      213: 8077420390132611772
+    second: Mob_SporeToad_60
+  - first:
+      213: 6542606785235285947
+    second: Mob_SporeToad_61
+  - first:
+      213: -3118891783084803927
+    second: Mob_SporeToad_62
+  - first:
+      213: 5927168005118919137
+    second: Mob_SporeToad_63
+  - first:
+      213: 6311873827164942712
+    second: Mob_SporeToad_64
+  - first:
+      213: 556599476169794720
+    second: Mob_SporeToad_65
+  - first:
+      213: 7045050615297046639
+    second: Mob_SporeToad_66
+  - first:
+      213: -1879940047210034706
+    second: Mob_SporeToad_67
+  - first:
+      213: -3959153351920598131
+    second: Mob_SporeToad_68
+  - first:
+      213: -3274758053946662491
+    second: Mob_SporeToad_69
+  - first:
+      213: 4935973811526393036
+    second: Mob_SporeToad_70
+  - first:
+      213: -380393772391599961
+    second: Mob_SporeToad_71
+  - first:
+      213: 8854855984430458269
+    second: Mob_SporeToad_72
+  - first:
+      213: -7934325675408506709
+    second: Mob_SporeToad_73
+  - first:
+      213: -3835058539385520861
+    second: Mob_SporeToad_74
+  - first:
+      213: -2786315084027454519
+    second: Mob_SporeToad_75
+  - first:
+      213: 4392747797528465584
+    second: Mob_SporeToad_76
+  - first:
+      213: 7055792541107285079
+    second: Mob_SporeToad_77
+  - first:
+      213: 3947176578111695852
+    second: Mob_SporeToad_78
+  - first:
+      213: 1661909708193832241
+    second: Mob_SporeToad_79
+  - first:
+      213: -1818335339295137187
+    second: Mob_SporeToad_80
+  - first:
+      213: -263336078664649456
+    second: Mob_SporeToad_81
+  - first:
+      213: 5151992444642335369
+    second: Mob_SporeToad_82
+  - first:
+      213: 5314642589137313995
+    second: Mob_SporeToad_83
+  - first:
+      213: 4809689656520332516
+    second: Mob_SporeToad_84
+  - first:
+      213: 4007274901120725500
+    second: Mob_SporeToad_85
+  - first:
+      213: -6676886533501776387
+    second: Mob_SporeToad_86
+  - first:
+      213: 3849961510991066492
+    second: Mob_SporeToad_87
+  - first:
+      213: 5307906870434947457
+    second: Mob_SporeToad_88
+  - first:
+      213: 4319461169779609150
+    second: Mob_SporeToad_89
+  - first:
+      213: 5844000965049392875
+    second: Mob_SporeToad_90
+  - first:
+      213: -6118962021233662113
+    second: Mob_SporeToad_91
+  - first:
+      213: -5426768939874471834
+    second: Mob_SporeToad_92
+  - first:
+      213: -7914450624690218511
+    second: Mob_SporeToad_93
+  - first:
+      213: 7010814476696662102
+    second: Mob_SporeToad_94
+  - first:
+      213: 2818374085627475785
+    second: Mob_SporeToad_95
+  - first:
+      213: -8993496554310056022
+    second: Mob_SporeToad_96
+  - first:
+      213: 5226121751161875404
+    second: Mob_SporeToad_97
+  - first:
+      213: -1129437822574071599
+    second: Mob_SporeToad_98
+  - first:
+      213: -1329747558991790061
+    second: Mob_SporeToad_99
+  - first:
+      213: -4650659059493777034
+    second: Mob_SporeToad_100
+  - first:
+      213: 1754769074640014905
+    second: Mob_SporeToad_101
+  - first:
+      213: -5216241760141885534
+    second: Mob_SporeToad_102
+  - first:
+      213: -1648946038930311947
+    second: Mob_SporeToad_103
+  - first:
+      213: -2796112450018998741
+    second: Mob_SporeToad_104
+  - first:
+      213: -276299287862818923
+    second: Mob_SporeToad_105
+  - first:
+      213: 5416952894166293587
+    second: Mob_SporeToad_106
+  - first:
+      213: 7121770943502377702
+    second: Mob_SporeToad_107
+  - first:
+      213: 556318399607213002
+    second: Mob_SporeToad_108
+  - first:
+      213: 3746781010665923955
+    second: Mob_SporeToad_109
+  - first:
+      213: 7404957590490639396
+    second: Mob_SporeToad_110
+  - first:
+      213: -7159416428390911320
+    second: Mob_SporeToad_111
+  - first:
+      213: -4130528926861912544
+    second: Mob_SporeToad_112
+  - first:
+      213: 5831902619008069614
+    second: Mob_SporeToad_113
+  - first:
+      213: 8627039618111972975
+    second: Mob_SporeToad_114
+  - first:
+      213: -6442496397733539493
+    second: Mob_SporeToad_115
+  - first:
+      213: -5534967123422944505
+    second: Mob_SporeToad_116
+  - first:
+      213: -957423214726374507
+    second: Mob_SporeToad_117
+  - first:
+      213: -4901865421372493012
+    second: Mob_SporeToad_118
+  - first:
+      213: 4050777160335916791
+    second: Mob_SporeToad_119
+  - first:
+      213: 2649529479212379839
+    second: Mob_SporeToad_120
+  - first:
+      213: 3320949904461549274
+    second: Mob_SporeToad_121
+  - first:
+      213: 3570054239335608602
+    second: Mob_SporeToad_122
+  - first:
+      213: -2681789678370554057
+    second: Mob_SporeToad_123
+  - first:
+      213: -1729003314814602676
+    second: Mob_SporeToad_124
+  - first:
+      213: 1657211317669731988
+    second: Mob_SporeToad_125
+  - first:
+      213: 3783660015120077250
+    second: Mob_SporeToad_126
+  - first:
+      213: 5832127326784085814
+    second: Mob_SporeToad_127
+  - first:
+      213: -667777051562831360
+    second: Mob_SporeToad_128
+  - first:
+      213: -8538187420961878111
+    second: Mob_SporeToad_129
+  - first:
+      213: -2566234167562344029
+    second: Mob_SporeToad_130
+  - first:
+      213: -7417269826835091570
+    second: Mob_SporeToad_131
+  - first:
+      213: 8318888669652960593
+    second: Mob_SporeToad_132
+  - first:
+      213: 6743550475279880013
+    second: Mob_SporeToad_133
+  - first:
+      213: -5354051981649138134
+    second: Mob_SporeToad_134
+  - first:
+      213: 391647796922254516
+    second: Mob_SporeToad_135
+  - first:
+      213: -7554257156268479260
+    second: Mob_SporeToad_136
+  - first:
+      213: -1506507298971980273
+    second: Mob_SporeToad_137
+  - first:
+      213: -269648119185106351
+    second: Mob_SporeToad_138
+  - first:
+      213: -923355459433716119
+    second: Mob_SporeToad_139
+  - first:
+      213: -5276366589581929040
+    second: Mob_SporeToad_140
+  - first:
+      213: 47024302891659149
+    second: Mob_SporeToad_141
+  - first:
+      213: 7884703426828958323
+    second: Mob_SporeToad_142
+  - first:
+      213: 7461230777242967480
+    second: Mob_SporeToad_143
+  - first:
+      213: 5438389502974426256
+    second: Mob_SporeToad_144
+  - first:
+      213: 2266896038432018992
+    second: Mob_SporeToad_145
+  - first:
+      213: -8467162318373877572
+    second: Mob_SporeToad_146
+  - first:
+      213: -2583866439948798345
+    second: Mob_SporeToad_147
+  - first:
+      213: 4211384579059984078
+    second: Mob_SporeToad_148
+  - first:
+      213: -8959358230466855425
+    second: Mob_SporeToad_149
+  - first:
+      213: -1855063254705621992
+    second: Mob_SporeToad_150
+  - first:
+      213: 1445337696095602353
+    second: Mob_SporeToad_151
+  - first:
+      213: 2033528898134052917
+    second: Mob_SporeToad_152
+  - first:
+      213: -5837036323606884381
+    second: Mob_SporeToad_153
+  - first:
+      213: 517381483744245263
+    second: Mob_SporeToad_154
+  - first:
+      213: -2451453644784058591
+    second: Mob_SporeToad_155
+  - first:
+      213: 7417409698523963115
+    second: Mob_SporeToad_156
+  - first:
+      213: 6108991177077851895
+    second: Mob_SporeToad_157
+  - first:
+      213: -4258059707527253873
+    second: Mob_SporeToad_158
+  - first:
+      213: 91821900475850728
+    second: Mob_SporeToad_159
+  - first:
+      213: -7691824737213340520
+    second: Mob_SporeToad_160
+  - first:
+      213: -6255078351544471556
+    second: Mob_SporeToad_161
+  - first:
+      213: -7005406022211693157
+    second: Mob_SporeToad_162
+  - first:
+      213: 8714437624027680537
+    second: Mob_SporeToad_163
+  - first:
+      213: 551286537673837156
+    second: Mob_SporeToad_164
+  - first:
+      213: -5458178437208855013
+    second: Mob_SporeToad_165
+  - first:
+      213: -7079265498573339694
+    second: Mob_SporeToad_166
+  - first:
+      213: -6177944109940433224
+    second: Mob_SporeToad_167
+  - first:
+      213: -7289165341110956956
+    second: Mob_SporeToad_168
+  - first:
+      213: 2861119083704570874
+    second: Mob_SporeToad_169
+  - first:
+      213: 2287796187637744986
+    second: Mob_SporeToad_170
+  - first:
+      213: 8815930670130517884
+    second: Mob_SporeToad_171
+  - first:
+      213: -595402696385299301
+    second: Mob_SporeToad_172
+  - first:
+      213: -7693688290347058110
+    second: Mob_SporeToad_173
+  - first:
+      213: -475937577950865475
+    second: Mob_SporeToad_174
+  - first:
+      213: 4911189486287665871
+    second: Mob_SporeToad_175
+  - first:
+      213: -5486802759794083000
+    second: Mob_SporeToad_176
+  - first:
+      213: 5900463695014433482
+    second: Mob_SporeToad_177
+  - first:
+      213: 3753973366272761537
+    second: Mob_SporeToad_178
+  - first:
+      213: -9100301541885067261
+    second: Mob_SporeToad_179
+  - first:
+      213: 139773771740762971
+    second: Mob_SporeToad_180
+  - first:
+      213: -7171614357446988155
+    second: Mob_SporeToad_181
+  - first:
+      213: -16708056255279640
+    second: Mob_SporeToad_182
+  - first:
+      213: -3548001089847499789
+    second: Mob_SporeToad_183
+  - first:
+      213: 2215714304194827822
+    second: Mob_SporeToad_184
+  - first:
+      213: -1788849966244199221
+    second: Mob_SporeToad_185
+  - first:
+      213: 2588186845538521628
+    second: Mob_SporeToad_186
+  - first:
+      213: 3094469502184239504
+    second: Mob_SporeToad_187
+  - first:
+      213: -305284363583366219
+    second: Mob_SporeToad_188
+  - first:
+      213: 7218932606247961848
+    second: Mob_SporeToad_189
+  - first:
+      213: 783728752671866484
+    second: Mob_SporeToad_190
+  - first:
+      213: 213033107075787776
+    second: Mob_SporeToad_191
+  - first:
+      213: 986274287923392699
+    second: Mob_SporeToad_192
+  - first:
+      213: 8226373151066692681
+    second: Mob_SporeToad_193
+  - first:
+      213: -1355046959742800482
+    second: Mob_SporeToad_194
+  - first:
+      213: 5516105009768548643
+    second: Mob_SporeToad_195
+  - first:
+      213: 2568251336759004734
+    second: Mob_SporeToad_196
+  - first:
+      213: -6633914188216030202
+    second: Mob_SporeToad_197
+  - first:
+      213: -6138614166470829875
+    second: Mob_SporeToad_198
+  - first:
+      213: 6417375804934415614
+    second: Mob_SporeToad_199
+  - first:
+      213: -4729811616897497373
+    second: Mob_SporeToad_200
+  - first:
+      213: 3393789404648452856
+    second: Mob_SporeToad_201
+  - first:
+      213: 3385187062396112281
+    second: Mob_SporeToad_202
+  - first:
+      213: -3745677383619525325
+    second: Mob_SporeToad_203
+  - first:
+      213: 8255896754871184425
+    second: Mob_SporeToad_204
+  - first:
+      213: 7342127374121725869
+    second: Mob_SporeToad_205
+  - first:
+      213: 7152607582178028738
+    second: Mob_SporeToad_206
+  - first:
+      213: -6781943484834279027
+    second: Mob_SporeToad_207
+  - first:
+      213: -6210093392247424498
+    second: Mob_SporeToad_208
+  - first:
+      213: 2863213279713382381
+    second: Mob_SporeToad_209
+  - first:
+      213: -5314216073878273225
+    second: Mob_SporeToad_210
+  - first:
+      213: -4603800656650109780
+    second: Mob_SporeToad_211
+  - first:
+      213: 3767931885025707118
+    second: Mob_SporeToad_212
+  - first:
+      213: -5735004872822595978
+    second: Mob_SporeToad_213
+  - first:
+      213: 3697693904366224037
+    second: Mob_SporeToad_214
+  - first:
+      213: 2242976148249133907
+    second: Mob_SporeToad_215
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 260
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SporeToad_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1332
+        width: 312
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.072289154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82fb38863e4af9942b7592bb6709a130
+      internalID: 279750863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1332
+        width: 312
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.072289154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dab27f71d9dd5b458358f95d2201566
+      internalID: -1106317438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1332
+        width: 312
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.072289154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8485909d43c15748af7ce073668df7a
+      internalID: 1373772901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 1332
+        width: 312
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.072289154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edbd231c2e2d5da47b53b5588cc7d72b
+      internalID: -101531953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Hop_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 999
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.075075075}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2ba7e63def8b02488f7f9ffe97e4601
+      internalID: 190246328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Hop_1
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 999
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.075075075}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 202e029a392baab4c9f0e8f522bc1ed9
+      internalID: -809588105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Hop_2
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 999
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.075075075}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 074139bbb845a4b469f1162807c5b484
+      internalID: 897297445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Hop_3
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 999
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.075075075}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c01a65b6c3a73741ae2f8d4a9536147
+      internalID: 900725026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Hop_4
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 999
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.075075075}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cfe7d42761ed834a92c50fc0a3ab10b
+      internalID: -1948323586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Hop_5
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 999
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.075075075}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 512b9d29ef1e2e14183898b9daaa2b4d
+      internalID: 1097480599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Spit_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 666
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.072072074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25c92f287b37edf439228af943d54fb8
+      internalID: -8191274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Spit_1
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 666
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.072072074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77c43b407c4729c4cbe1f2e0d939d3bd
+      internalID: -1598689155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Spit_2
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 666
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.072072074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36995464539874a4f824a38c5d4c4574
+      internalID: -1798888556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Spit_3
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 666
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.072072074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccb053c6116f20043a86e417b62aaf0b
+      internalID: -1208519895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Spit_4
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 666
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.072072074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4a8f3c425b5ca7499450e38abd62500
+      internalID: -1504278823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Spit_5
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 666
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.072072074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6ec43d45d78c0945a7cfb983d4576ea
+      internalID: -313576123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Spit_6
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 666
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.072072074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 850cef797fddd3b4284d498f02d5b6e8
+      internalID: 2101677037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Spit_7
+      rect:
+        serializedVersion: 2
+        x: 2184
+        y: 666
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.072072074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c462c90f2f3ecfa4f8d77972ee214913
+      internalID: 1191170155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 333
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.075075075}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16ee263d34a18374bac15fa6ef1fc8d1
+      internalID: 1531853991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 333
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.075075075}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bf8e505f843e14498fa15fa6ac0ea78
+      internalID: 861913492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 333
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.075075075}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8352544867ec4e245b497173cd485ac3
+      internalID: 1030292315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 333
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.075075075}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66b11e257bb6a1f44961f0996909ab5c
+      internalID: -1934643829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06006006}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fac938d7e3383c4fb72939856e57fd0
+      internalID: -1064280355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Death_1
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 0
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06006006}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bd226337a78b674aaa283b92369f826
+      internalID: 1611970449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Death_2
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06006006}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08255e5d4f78ed74b8f6a3b6395cf604
+      internalID: 699436208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Death_3
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 0
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06006006}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd3043a7ef58cff4e9f9842aa5970221
+      internalID: 598665755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SporeToad_Death_4
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 0
+        width: 312
+        height: 333
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06006006}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3029bbd103f286643ac8f42f6a80977e
+      internalID: -1122739890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c12e043c313e7c04f823c68eff3c2c3a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mob_SporeToad_0: 7652298146132080844
+      Mob_SporeToad_1: 578213835277592635
+      Mob_SporeToad_10: -8344008271459348886
+      Mob_SporeToad_100: -4650659059493777034
+      Mob_SporeToad_101: 1754769074640014905
+      Mob_SporeToad_102: -5216241760141885534
+      Mob_SporeToad_103: -1648946038930311947
+      Mob_SporeToad_104: -2796112450018998741
+      Mob_SporeToad_105: -276299287862818923
+      Mob_SporeToad_106: 5416952894166293587
+      Mob_SporeToad_107: 7121770943502377702
+      Mob_SporeToad_108: 556318399607213002
+      Mob_SporeToad_109: 3746781010665923955
+      Mob_SporeToad_11: 2512681669274099428
+      Mob_SporeToad_110: 7404957590490639396
+      Mob_SporeToad_111: -7159416428390911320
+      Mob_SporeToad_112: -4130528926861912544
+      Mob_SporeToad_113: 5831902619008069614
+      Mob_SporeToad_114: 8627039618111972975
+      Mob_SporeToad_115: -6442496397733539493
+      Mob_SporeToad_116: -5534967123422944505
+      Mob_SporeToad_117: -957423214726374507
+      Mob_SporeToad_118: -4901865421372493012
+      Mob_SporeToad_119: 4050777160335916791
+      Mob_SporeToad_12: -8008982433438217123
+      Mob_SporeToad_120: 2649529479212379839
+      Mob_SporeToad_121: 3320949904461549274
+      Mob_SporeToad_122: 3570054239335608602
+      Mob_SporeToad_123: -2681789678370554057
+      Mob_SporeToad_124: -1729003314814602676
+      Mob_SporeToad_125: 1657211317669731988
+      Mob_SporeToad_126: 3783660015120077250
+      Mob_SporeToad_127: 5832127326784085814
+      Mob_SporeToad_128: -667777051562831360
+      Mob_SporeToad_129: -8538187420961878111
+      Mob_SporeToad_13: 4272853327978412716
+      Mob_SporeToad_130: -2566234167562344029
+      Mob_SporeToad_131: -7417269826835091570
+      Mob_SporeToad_132: 8318888669652960593
+      Mob_SporeToad_133: 6743550475279880013
+      Mob_SporeToad_134: -5354051981649138134
+      Mob_SporeToad_135: 391647796922254516
+      Mob_SporeToad_136: -7554257156268479260
+      Mob_SporeToad_137: -1506507298971980273
+      Mob_SporeToad_138: -269648119185106351
+      Mob_SporeToad_139: -923355459433716119
+      Mob_SporeToad_14: -3348337680957831624
+      Mob_SporeToad_140: -5276366589581929040
+      Mob_SporeToad_141: 47024302891659149
+      Mob_SporeToad_142: 7884703426828958323
+      Mob_SporeToad_143: 7461230777242967480
+      Mob_SporeToad_144: 5438389502974426256
+      Mob_SporeToad_145: 2266896038432018992
+      Mob_SporeToad_146: -8467162318373877572
+      Mob_SporeToad_147: -2583866439948798345
+      Mob_SporeToad_148: 4211384579059984078
+      Mob_SporeToad_149: -8959358230466855425
+      Mob_SporeToad_15: -5487047758868727711
+      Mob_SporeToad_150: -1855063254705621992
+      Mob_SporeToad_151: 1445337696095602353
+      Mob_SporeToad_152: 2033528898134052917
+      Mob_SporeToad_153: -5837036323606884381
+      Mob_SporeToad_154: 517381483744245263
+      Mob_SporeToad_155: -2451453644784058591
+      Mob_SporeToad_156: 7417409698523963115
+      Mob_SporeToad_157: 6108991177077851895
+      Mob_SporeToad_158: -4258059707527253873
+      Mob_SporeToad_159: 91821900475850728
+      Mob_SporeToad_16: 8238810290036979576
+      Mob_SporeToad_160: -7691824737213340520
+      Mob_SporeToad_161: -6255078351544471556
+      Mob_SporeToad_162: -7005406022211693157
+      Mob_SporeToad_163: 8714437624027680537
+      Mob_SporeToad_164: 551286537673837156
+      Mob_SporeToad_165: -5458178437208855013
+      Mob_SporeToad_166: -7079265498573339694
+      Mob_SporeToad_167: -6177944109940433224
+      Mob_SporeToad_168: -7289165341110956956
+      Mob_SporeToad_169: 2861119083704570874
+      Mob_SporeToad_17: -7934072380661491467
+      Mob_SporeToad_170: 2287796187637744986
+      Mob_SporeToad_171: 8815930670130517884
+      Mob_SporeToad_172: -595402696385299301
+      Mob_SporeToad_173: -7693688290347058110
+      Mob_SporeToad_174: -475937577950865475
+      Mob_SporeToad_175: 4911189486287665871
+      Mob_SporeToad_176: -5486802759794083000
+      Mob_SporeToad_177: 5900463695014433482
+      Mob_SporeToad_178: 3753973366272761537
+      Mob_SporeToad_179: -9100301541885067261
+      Mob_SporeToad_18: -1288116662304452845
+      Mob_SporeToad_180: 139773771740762971
+      Mob_SporeToad_181: -7171614357446988155
+      Mob_SporeToad_182: -16708056255279640
+      Mob_SporeToad_183: -3548001089847499789
+      Mob_SporeToad_184: 2215714304194827822
+      Mob_SporeToad_185: -1788849966244199221
+      Mob_SporeToad_186: 2588186845538521628
+      Mob_SporeToad_187: 3094469502184239504
+      Mob_SporeToad_188: -305284363583366219
+      Mob_SporeToad_189: 7218932606247961848
+      Mob_SporeToad_19: 5300257730677399027
+      Mob_SporeToad_190: 783728752671866484
+      Mob_SporeToad_191: 213033107075787776
+      Mob_SporeToad_192: 986274287923392699
+      Mob_SporeToad_193: 8226373151066692681
+      Mob_SporeToad_194: -1355046959742800482
+      Mob_SporeToad_195: 5516105009768548643
+      Mob_SporeToad_196: 2568251336759004734
+      Mob_SporeToad_197: -6633914188216030202
+      Mob_SporeToad_198: -6138614166470829875
+      Mob_SporeToad_199: 6417375804934415614
+      Mob_SporeToad_2: -8552203660229234493
+      Mob_SporeToad_20: 3903745064931791854
+      Mob_SporeToad_200: -4729811616897497373
+      Mob_SporeToad_201: 3393789404648452856
+      Mob_SporeToad_202: 3385187062396112281
+      Mob_SporeToad_203: -3745677383619525325
+      Mob_SporeToad_204: 8255896754871184425
+      Mob_SporeToad_205: 7342127374121725869
+      Mob_SporeToad_206: 7152607582178028738
+      Mob_SporeToad_207: -6781943484834279027
+      Mob_SporeToad_208: -6210093392247424498
+      Mob_SporeToad_209: 2863213279713382381
+      Mob_SporeToad_21: 4872131306033769662
+      Mob_SporeToad_210: -5314216073878273225
+      Mob_SporeToad_211: -4603800656650109780
+      Mob_SporeToad_212: 3767931885025707118
+      Mob_SporeToad_213: -5735004872822595978
+      Mob_SporeToad_214: 3697693904366224037
+      Mob_SporeToad_215: 2242976148249133907
+      Mob_SporeToad_22: 202015851951703327
+      Mob_SporeToad_23: -5487400915967052510
+      Mob_SporeToad_24: 6773460353673407418
+      Mob_SporeToad_25: 4143474247417815944
+      Mob_SporeToad_26: -6191685623480160014
+      Mob_SporeToad_27: -7379485798505842239
+      Mob_SporeToad_28: 2450415624099438093
+      Mob_SporeToad_29: -6103674225224646295
+      Mob_SporeToad_3: -4140258080746899959
+      Mob_SporeToad_30: -6408342317231138727
+      Mob_SporeToad_31: -440959947642314392
+      Mob_SporeToad_32: 3550097075645912519
+      Mob_SporeToad_33: 4001093593524007146
+      Mob_SporeToad_34: -5184580455137385631
+      Mob_SporeToad_35: -627023493562142171
+      Mob_SporeToad_36: 6379025112216304171
+      Mob_SporeToad_37: 207506198554052787
+      Mob_SporeToad_38: -3945892712945050039
+      Mob_SporeToad_39: 8965947846413780174
+      Mob_SporeToad_4: 1311804505676385704
+      Mob_SporeToad_40: -1600046206368211933
+      Mob_SporeToad_41: -5503353251374323050
+      Mob_SporeToad_42: 4149718638309224549
+      Mob_SporeToad_43: -982246393861667667
+      Mob_SporeToad_44: -3324357151304778093
+      Mob_SporeToad_45: -9129077713814187851
+      Mob_SporeToad_46: -2791919193983831293
+      Mob_SporeToad_47: 4952969553692944802
+      Mob_SporeToad_48: -2837219461603536949
+      Mob_SporeToad_49: 2534339218655722456
+      Mob_SporeToad_5: -1613769242377742256
+      Mob_SporeToad_50: -8388929325019763819
+      Mob_SporeToad_51: 3750794332754926060
+      Mob_SporeToad_52: -2595523898267019121
+      Mob_SporeToad_53: -5637670867417143503
+      Mob_SporeToad_54: -8513426749155192771
+      Mob_SporeToad_55: -1297850302114099408
+      Mob_SporeToad_56: 3921277146856107744
+      Mob_SporeToad_57: 4937191078586917123
+      Mob_SporeToad_58: -8908616364389055901
+      Mob_SporeToad_59: -3622476439842714691
+      Mob_SporeToad_6: -8021585603935345267
+      Mob_SporeToad_60: 8077420390132611772
+      Mob_SporeToad_61: 6542606785235285947
+      Mob_SporeToad_62: -3118891783084803927
+      Mob_SporeToad_63: 5927168005118919137
+      Mob_SporeToad_64: 6311873827164942712
+      Mob_SporeToad_65: 556599476169794720
+      Mob_SporeToad_66: 7045050615297046639
+      Mob_SporeToad_67: -1879940047210034706
+      Mob_SporeToad_68: -3959153351920598131
+      Mob_SporeToad_69: -3274758053946662491
+      Mob_SporeToad_7: 2717164510511265659
+      Mob_SporeToad_70: 4935973811526393036
+      Mob_SporeToad_71: -380393772391599961
+      Mob_SporeToad_72: 8854855984430458269
+      Mob_SporeToad_73: -7934325675408506709
+      Mob_SporeToad_74: -3835058539385520861
+      Mob_SporeToad_75: -2786315084027454519
+      Mob_SporeToad_76: 4392747797528465584
+      Mob_SporeToad_77: 7055792541107285079
+      Mob_SporeToad_78: 3947176578111695852
+      Mob_SporeToad_79: 1661909708193832241
+      Mob_SporeToad_8: -1206408688817215040
+      Mob_SporeToad_80: -1818335339295137187
+      Mob_SporeToad_81: -263336078664649456
+      Mob_SporeToad_82: 5151992444642335369
+      Mob_SporeToad_83: 5314642589137313995
+      Mob_SporeToad_84: 4809689656520332516
+      Mob_SporeToad_85: 4007274901120725500
+      Mob_SporeToad_86: -6676886533501776387
+      Mob_SporeToad_87: 3849961510991066492
+      Mob_SporeToad_88: 5307906870434947457
+      Mob_SporeToad_89: 4319461169779609150
+      Mob_SporeToad_9: -5563303778126923308
+      Mob_SporeToad_90: 5844000965049392875
+      Mob_SporeToad_91: -6118962021233662113
+      Mob_SporeToad_92: -5426768939874471834
+      Mob_SporeToad_93: -7914450624690218511
+      Mob_SporeToad_94: 7010814476696662102
+      Mob_SporeToad_95: 2818374085627475785
+      Mob_SporeToad_96: -8993496554310056022
+      Mob_SporeToad_97: 5226121751161875404
+      Mob_SporeToad_98: -1129437822574071599
+      Mob_SporeToad_99: -1329747558991790061
+      SporeToad_Death_0: -1064280355
+      SporeToad_Death_1: 1611970449
+      SporeToad_Death_2: 699436208
+      SporeToad_Death_3: 598665755
+      SporeToad_Death_4: -1122739890
+      SporeToad_Hop_0: 190246328
+      SporeToad_Hop_1: -809588105
+      SporeToad_Hop_2: 897297445
+      SporeToad_Hop_3: 900725026
+      SporeToad_Hop_4: -1948323586
+      SporeToad_Hop_5: 1097480599
+      SporeToad_Hurt_0: 1531853991
+      SporeToad_Hurt_1: 861913492
+      SporeToad_Hurt_2: 1030292315
+      SporeToad_Hurt_3: -1934643829
+      SporeToad_Idle_0: 279750863
+      SporeToad_Idle_1: -1106317438
+      SporeToad_Idle_2: 1373772901
+      SporeToad_Idle_3: -101531953
+      SporeToad_Spit_0: -8191274
+      SporeToad_Spit_1: -1598689155
+      SporeToad_Spit_2: -1798888556
+      SporeToad_Spit_3: -1208519895
+      SporeToad_Spit_4: -1504278823
+      SporeToad_Spit_5: -313576123
+      SporeToad_Spit_6: 2101677037
+      SporeToad_Spit_7: 1191170155
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

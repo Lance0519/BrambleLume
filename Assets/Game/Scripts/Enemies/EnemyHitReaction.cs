@@ -3,6 +3,7 @@ using Bramblelume.Audio;
 using Bramblelume.Core;
 using Bramblelume.Level;
 using Bramblelume.Save;
+using Bramblelume.UI;
 using UnityEngine;
 
 namespace Bramblelume.Enemies
@@ -24,12 +25,16 @@ namespace Bramblelume.Enemies
         private Coroutine flashRoutine;
         private Coroutine hitStopRoutine;
         private Color originalColor = Color.white;
+        private EnemyBase cachedEnemyBase;
+        private Collider2D cachedBodyCollider;
 
         private void Awake()
         {
             if (health == null) health = GetComponent<EnemyHealth>();
             if (rb == null) rb = GetComponent<Rigidbody2D>();
             if (spriteRenderer == null) spriteRenderer = GetComponentInChildren<SpriteRenderer>();
+            cachedEnemyBase = GetComponent<EnemyBase>();
+            cachedBodyCollider = GetComponent<Collider2D>();
 
             if (spriteRenderer != null)
             {
@@ -70,6 +75,19 @@ namespace Bramblelume.Enemies
             }
         }
 
+        private Vector3 GetPopupAnchorPosition()
+        {
+            if (cachedBodyCollider != null && cachedBodyCollider.enabled)
+            {
+                return new Vector3(cachedBodyCollider.bounds.center.x, cachedBodyCollider.bounds.max.y + 0.08f, 0f);
+            }
+            if (spriteRenderer != null)
+            {
+                return new Vector3(spriteRenderer.bounds.center.x, spriteRenderer.bounds.max.y + 0.06f, 0f);
+            }
+            return transform.position + Vector3.up * 0.65f;
+        }
+
         private void HandleDamaged(DamageInfo info, DamageResult result)
         {
             EnemyData data = health.Data;
@@ -79,11 +97,15 @@ namespace Bramblelume.Enemies
                 case DamageResult.Blocked:
                     TriggerFlash(new Color(0.6f, 0.8f, 1f), 0.08f);
                     AudioManager.Instance?.PlayEnemyShieldBlock();
+                    DamageNumberPopup.Spawn(GetPopupAnchorPosition(), "BLOCK", new Color(0.55f, 0.85f, 1f, 1f), yOffset: 0f);
+                    ApplyKnockback(info, data, strengthMultiplier: 0.45f, applyVerticalLift: false);
                     break;
 
                 case DamageResult.ShieldBroken:
                     TriggerFlash(new Color(1f, 0.6f, 0.1f), 0.18f);
                     AudioManager.Instance?.PlayEnemyShieldBreak();
+                    DamageNumberPopup.Spawn(GetPopupAnchorPosition(), "BREAK!", new Color(1f, 0.65f, 0.15f, 1f), emphasized: true, yOffset: 0f);
+                    ApplyKnockback(info, data, strengthMultiplier: 1.15f, applyVerticalLift: true);
                     if (data != null && CameraFollow.Instance != null)
                     {
                         CameraFollow.Instance.Shake(data.shakeAmplitude * 1.5f, data.shakeSeconds * 1.5f);
@@ -93,6 +115,12 @@ namespace Bramblelume.Enemies
                 case DamageResult.Hit:
                     AudioManager.Instance?.PlayMeleeHitImpact(info.isFinisher);
                     AudioManager.Instance?.PlayEnemyHurt();
+                    DamageNumberPopup.Spawn(
+                        GetPopupAnchorPosition(),
+                        $"-{Mathf.Max(1, info.amount)}",
+                        info.isFinisher ? new Color(1f, 0.85f, 0.2f, 1f) : Color.white,
+                        emphasized: info.isFinisher,
+                        yOffset: 0f);
                     // 1. White Hit Flash
                     float flashDur = data != null ? data.flashDuration : 0.10f;
                     TriggerFlash(Color.white, flashDur);
@@ -114,6 +142,7 @@ namespace Bramblelume.Enemies
                 case DamageResult.Killed:
                     AudioManager.Instance?.PlayMeleeHitImpact(true);
                     AudioManager.Instance?.PlayEnemyDefeat();
+                    DamageNumberPopup.Spawn(GetPopupAnchorPosition(), $"-{Mathf.Max(1, info.amount)}!", new Color(1f, 0.85f, 0.2f, 1f), emphasized: true, yOffset: 0f);
                     TriggerFlash(Color.white, data != null ? data.flashDuration * 1.5f : 0.15f);
                     ApplyKnockback(info, data);
 
@@ -127,15 +156,33 @@ namespace Bramblelume.Enemies
             }
         }
 
-        private void ApplyKnockback(in DamageInfo info, EnemyData data)
+        private void ApplyKnockback(in DamageInfo info, EnemyData data, float strengthMultiplier = 1f, bool applyVerticalLift = true)
         {
+            // Never stall or rubber-band a boss mid-charge / mid-leap with knockback velocity overwrites
+            if (cachedEnemyBase != null && cachedEnemyBase.IsBossActionActive) return;
+
             float resistance = data != null ? Mathf.Clamp01(data.knockbackResistance) : 0f;
-            float kbStrength = info.knockback * (1f - resistance);
-            float dirX = info.direction.x != 0f ? Mathf.Sign(info.direction.x) : 1f;
+            float baseKb = Mathf.Max(2.5f, Mathf.Abs(info.knockback));
+            float kbStrength = baseKb * strengthMultiplier * (1f - resistance);
 
-            float upForce = data != null ? data.knockbackUp : 2f;
+            float dirX;
+            if (info.source != null && Mathf.Abs(transform.position.x - info.source.transform.position.x) > 0.06f)
+            {
+                dirX = Mathf.Sign(transform.position.x - info.source.transform.position.x);
+            }
+            else
+            {
+                dirX = Mathf.Abs(info.direction.x) > 0.01f ? Mathf.Sign(info.direction.x) : 1f;
+            }
+
+            float upForce = 0f;
+            if (applyVerticalLift)
+            {
+                float baseUp = data != null ? data.knockbackUp : 2.0f;
+                upForce = baseUp * (info.isFinisher ? 1.25f : 0.85f) * (1f - resistance);
+            }
+
             Vector2 kbVel = new Vector2(dirX * kbStrength, upForce);
-
             RbCompat.SetVelocity(rb, kbVel);
         }
 

@@ -1,5 +1,6 @@
 using System;
 using Bramblelume.Audio;
+using Bramblelume.Core;
 using Bramblelume.Save;
 using TMPro;
 using UnityEngine;
@@ -44,6 +45,8 @@ namespace Bramblelume.UI
         [SerializeField] private GameObject pageData;
 
         [Header("Tab 1: Controls UI")]
+        [SerializeField] private Button btnMovementMode;
+        [SerializeField] private TextMeshProUGUI txtMovementModeValue;
         [SerializeField] private Toggle toggleDynamicJoystick;
         [SerializeField] private Toggle toggleLeftHanded;
         [SerializeField] private Slider sliderButtonSize;
@@ -60,11 +63,15 @@ namespace Bramblelume.UI
         [Header("Tab 2: HUD & Display UI")]
         [SerializeField] private Slider sliderStatusHudOpacity;
         [SerializeField] private TextMeshProUGUI txtStatusHudOpacityValue;
+        [SerializeField] private Slider sliderBrightness;
+        [SerializeField] private TextMeshProUGUI txtBrightnessValue;
         [SerializeField] private Slider sliderHudScale;
         [SerializeField] private TextMeshProUGUI txtHudScaleValue;
         [SerializeField] private Toggle toggleShowHealth;
         [SerializeField] private Toggle toggleShowStamina;
         [SerializeField] private Toggle toggleShowCollectibles;
+        [SerializeField] private Toggle toggleShowDamageText;
+        [SerializeField] private Toggle toggleShowFps;
         [SerializeField] private TextMeshProUGUI txtDamageFeedbackNote;
 
         [Header("HUD Live Preview Box")]
@@ -82,6 +89,8 @@ namespace Bramblelume.UI
         [SerializeField] private Slider sliderSfx;
         [SerializeField] private TextMeshProUGUI txtSfxValue;
         [SerializeField] private Toggle toggleMuteAll;
+        [SerializeField] private Button btnHapticsStrength;
+        [SerializeField] private TextMeshProUGUI txtHapticsStrengthValue;
         [SerializeField] private Toggle toggleHaptics;
         [SerializeField] private Button btnMusicPrev;
         [SerializeField] private Button btnMusicNext;
@@ -97,6 +106,7 @@ namespace Bramblelume.UI
         [SerializeField] private Toggle toggleAdaptiveAssist;
         [SerializeField] private Toggle toggleReducedFlashing;
         [SerializeField] private Toggle toggleTutorialTips;
+        [SerializeField] private Toggle toggleAtmosphericLighting;
         [SerializeField] private Button btnResetGameplayDefaults;
 
         [Header("Tab 5: Data UI")]
@@ -105,6 +115,8 @@ namespace Bramblelume.UI
         [SerializeField] private TextMeshProUGUI txtProgressCoins;
         [SerializeField] private TextMeshProUGUI txtSaveStatus;
         [SerializeField] private TextMeshProUGUI txtAppVersion;
+        [SerializeField] private Button btnChangelogs;
+        [SerializeField] private ChangelogModal changelogModal;
         [SerializeField] private Button btnPrivacyPolicy;
         [SerializeField] private Button btnTermsOfService;
         [SerializeField] private Button btnResetProgress;
@@ -112,6 +124,7 @@ namespace Bramblelume.UI
 
         [Header("Confirmation Modal Dialog")]
         [SerializeField] private GameObject panelConfirmDialog;
+        [SerializeField] private TextMeshProUGUI txtConfirmTitle;
         [SerializeField] private TextMeshProUGUI txtConfirmMessage;
         [SerializeField] private Button btnConfirmAccept;
         [SerializeField] private Button btnConfirmCancel;
@@ -152,74 +165,42 @@ namespace Bramblelume.UI
 
             LoadValuesFromSettings();
 
-            if (isIngame)
+            // Standardized 5-tab layout across both Menu and In-Game entry points:
+            // All 5 tabs (CTRL, HUD, AUDIO, GAME, DATA) stay visible and aligned; only Difficulty locks during an active stage run.
+            if (btnTabControls != null)
             {
-                // In-Game simplified settings: 3 balanced tabs (CTRL, HUD, AUDIO) with live preview
-                if (btnTabControls != null)
-                {
-                    btnTabControls.gameObject.SetActive(true);
-                    var rt = btnTabControls.GetComponent<RectTransform>();
-                    if (rt != null) rt.anchoredPosition = new Vector2(-46f, 0f);
-                }
-                if (btnTabHud != null)
-                {
-                    btnTabHud.gameObject.SetActive(true);
-                    var rt = btnTabHud.GetComponent<RectTransform>();
-                    if (rt != null) rt.anchoredPosition = new Vector2(0f, 0f);
-                }
-                if (btnTabAudio != null)
-                {
-                    btnTabAudio.gameObject.SetActive(true);
-                    var rt = btnTabAudio.GetComponent<RectTransform>();
-                    if (rt != null) rt.anchoredPosition = new Vector2(46f, 0f);
-                }
-
-                // Gameplay (Difficulty) and Data (Progress Wipe) stay hidden/locked in-game
-                if (btnTabGameplay != null) btnTabGameplay.gameObject.SetActive(false);
-                if (btnTabData != null) btnTabData.gameObject.SetActive(false);
-
-                if (btnDifficulty != null) btnDifficulty.interactable = false;
-
-                // Open directly to HUD tab so player can tune scale/opacity immediately
-                SwitchTab(SettingsTab.HudDisplay);
+                btnTabControls.gameObject.SetActive(true);
+                var rt = btnTabControls.GetComponent<RectTransform>();
+                if (rt != null) rt.anchoredPosition = new Vector2(-68f, 0f);
             }
-            else
+            if (btnTabHud != null)
             {
-                if (btnTabControls != null)
-                {
-                    btnTabControls.gameObject.SetActive(true);
-                    var rt = btnTabControls.GetComponent<RectTransform>();
-                    if (rt != null) rt.anchoredPosition = new Vector2(-68f, 0f);
-                }
-                if (btnTabHud != null)
-                {
-                    btnTabHud.gameObject.SetActive(true);
-                    var rt = btnTabHud.GetComponent<RectTransform>();
-                    if (rt != null) rt.anchoredPosition = new Vector2(-34f, 0f);
-                }
-                if (btnTabAudio != null)
-                {
-                    btnTabAudio.gameObject.SetActive(true);
-                    var rt = btnTabAudio.GetComponent<RectTransform>();
-                    if (rt != null) rt.anchoredPosition = new Vector2(0f, 0f);
-                }
-                if (btnTabGameplay != null)
-                {
-                    btnTabGameplay.gameObject.SetActive(true);
-                    var rt = btnTabGameplay.GetComponent<RectTransform>();
-                    if (rt != null) rt.anchoredPosition = new Vector2(34f, 0f);
-                }
-                if (btnTabData != null)
-                {
-                    btnTabData.gameObject.SetActive(true);
-                    var rt = btnTabData.GetComponent<RectTransform>();
-                    if (rt != null) rt.anchoredPosition = new Vector2(68f, 0f);
-                }
-
-                if (btnDifficulty != null) btnDifficulty.interactable = true;
-
-                SwitchTab(SettingsTab.Controls);
+                btnTabHud.gameObject.SetActive(true);
+                var rt = btnTabHud.GetComponent<RectTransform>();
+                if (rt != null) rt.anchoredPosition = new Vector2(-34f, 0f);
             }
+            if (btnTabAudio != null)
+            {
+                btnTabAudio.gameObject.SetActive(true);
+                var rt = btnTabAudio.GetComponent<RectTransform>();
+                if (rt != null) rt.anchoredPosition = new Vector2(0f, 0f);
+            }
+            if (btnTabGameplay != null)
+            {
+                btnTabGameplay.gameObject.SetActive(true);
+                var rt = btnTabGameplay.GetComponent<RectTransform>();
+                if (rt != null) rt.anchoredPosition = new Vector2(34f, 0f);
+            }
+            if (btnTabData != null)
+            {
+                btnTabData.gameObject.SetActive(true);
+                var rt = btnTabData.GetComponent<RectTransform>();
+                if (rt != null) rt.anchoredPosition = new Vector2(68f, 0f);
+            }
+
+            if (btnDifficulty != null) btnDifficulty.interactable = !isIngame;
+
+            SwitchTab(SettingsTab.Controls);
         }
 
         private void Update()
@@ -230,6 +211,10 @@ namespace Bramblelume.UI
                 if (panelConfirmDialog != null && panelConfirmDialog.activeSelf)
                 {
                     CloseConfirmDialog();
+                }
+                else if (changelogModal != null && changelogModal.gameObject.activeSelf)
+                {
+                    changelogModal.CloseModal();
                 }
                 else if (editControlsMode != null && editControlsMode.gameObject.activeSelf)
                 {
@@ -259,10 +244,6 @@ namespace Bramblelume.UI
 
         public void SwitchTab(SettingsTab tab)
         {
-            if (isIngame && (tab == SettingsTab.Gameplay || tab == SettingsTab.Data))
-            {
-                tab = SettingsTab.HudDisplay;
-            }
             activeTab = tab;
 
             if (pageControls != null) pageControls.SetActive(tab == SettingsTab.Controls);
@@ -275,41 +256,46 @@ namespace Bramblelume.UI
             {
                 RefreshDataTabStats();
             }
+            else if (tab == SettingsTab.Audio)
+            {
+                RefreshMusicTrackUI();
+            }
 
             HighlightActiveTabButton(tab);
         }
 
         private void HighlightActiveTabButton(SettingsTab tab)
         {
-            Color activeColor = new Color(0.20f, 0.55f, 0.35f, 1f);
-            Color inactiveColor = new Color(0.18f, 0.20f, 0.26f, 0.95f);
-
-            SetButtonColor(btnTabControls, tab == SettingsTab.Controls ? activeColor : inactiveColor);
-            SetButtonColor(btnTabHud, tab == SettingsTab.HudDisplay ? activeColor : inactiveColor);
-            SetButtonColor(btnTabAudio, tab == SettingsTab.Audio ? activeColor : inactiveColor);
-            SetButtonColor(btnTabGameplay, tab == SettingsTab.Gameplay ? activeColor : inactiveColor);
-            SetButtonColor(btnTabData, tab == SettingsTab.Data ? activeColor : inactiveColor);
+            ApplyTabVariant(btnTabControls, tab == SettingsTab.Controls);
+            ApplyTabVariant(btnTabHud, tab == SettingsTab.HudDisplay);
+            ApplyTabVariant(btnTabAudio, tab == SettingsTab.Audio);
+            ApplyTabVariant(btnTabGameplay, tab == SettingsTab.Gameplay);
+            ApplyTabVariant(btnTabData, tab == SettingsTab.Data);
         }
 
-        private void SetButtonColor(Button btn, Color c)
+        private static void ApplyTabVariant(Button btn, bool isActive)
         {
-            if (btn == null) return;
-            Image img = btn.GetComponent<Image>();
-            if (img != null) img.color = c;
-            ColorBlock cb = btn.colors;
-            cb.normalColor = c;
-            cb.highlightedColor = c + new Color(0.12f, 0.12f, 0.15f, 0f);
-            cb.selectedColor = c;
-            btn.colors = cb;
+            BramblelumeButtonStyle.ApplyRuntimeVariant(
+                btn,
+                isActive ? ButtonStyleVariant.Primary : ButtonStyleVariant.Neutral,
+                isActiveLabel: isActive);
         }
 
         private void BindControlsTab()
         {
+            if (btnMovementMode != null)
+            {
+                btnMovementMode.onClick.RemoveAllListeners();
+                btnMovementMode.onClick.AddListener(ToggleMovementMode);
+            }
+
             if (toggleDynamicJoystick != null)
             {
                 toggleDynamicJoystick.onValueChanged.AddListener(val =>
                 {
                     if (SettingsManager.Instance != null) SettingsManager.Instance.SetDynamicJoystick(val);
+                    UpdateMovementModeUI(val);
+                    AudioManager.Instance?.PlayUiToggle();
                 });
             }
 
@@ -318,6 +304,7 @@ namespace Bramblelume.UI
                 toggleLeftHanded.onValueChanged.AddListener(val =>
                 {
                     if (SettingsManager.Instance != null) SettingsManager.Instance.SetLeftHanded(val);
+                    AudioManager.Instance?.PlayUiToggle();
                 });
             }
 
@@ -391,6 +378,8 @@ namespace Bramblelume.UI
 
         private void BindHudTab()
         {
+            EnsureBrightnessSliderExists();
+
             if (sliderStatusHudOpacity != null)
             {
                 sliderStatusHudOpacity.minValue = 40f;
@@ -400,6 +389,18 @@ namespace Bramblelume.UI
                     if (SettingsManager.Instance != null) SettingsManager.Instance.SetStatusHudOpacity(val);
                     if (txtStatusHudOpacityValue != null) txtStatusHudOpacityValue.text = $"{Mathf.RoundToInt(val)}%";
                     UpdateHudLivePreview();
+                });
+            }
+
+            if (sliderBrightness != null)
+            {
+                sliderBrightness.minValue = 70f;
+                sliderBrightness.maxValue = 160f;
+                sliderBrightness.onValueChanged.RemoveAllListeners();
+                sliderBrightness.onValueChanged.AddListener(val =>
+                {
+                    if (SettingsManager.Instance != null) SettingsManager.Instance.SetBrightness(val);
+                    if (txtBrightnessValue != null) txtBrightnessValue.text = $"{Mathf.RoundToInt(val)}%";
                 });
             }
 
@@ -438,6 +439,24 @@ namespace Bramblelume.UI
                 {
                     if (SettingsManager.Instance != null) SettingsManager.Instance.SetShowCollectiblesHud(val);
                     UpdateHudLivePreview();
+                });
+            }
+
+            if (toggleShowDamageText != null)
+            {
+                toggleShowDamageText.onValueChanged.AddListener(val =>
+                {
+                    if (SettingsManager.Instance != null) SettingsManager.Instance.SetShowDamageText(val);
+                    AudioManager.Instance?.PlayUiToggle();
+                });
+            }
+
+            if (toggleShowFps != null)
+            {
+                toggleShowFps.onValueChanged.AddListener(val =>
+                {
+                    if (SettingsManager.Instance != null) SettingsManager.Instance.SetShowFps(val);
+                    AudioManager.Instance?.PlayUiToggle();
                 });
             }
 
@@ -523,15 +542,18 @@ namespace Bramblelume.UI
                 });
             }
 
+            if (btnHapticsStrength != null)
+            {
+                btnHapticsStrength.onClick.RemoveAllListeners();
+                btnHapticsStrength.onClick.AddListener(CycleHapticsStrength);
+            }
+
             if (toggleHaptics != null)
             {
                 toggleHaptics.onValueChanged.AddListener(val =>
                 {
                     if (SettingsManager.Instance != null) SettingsManager.Instance.SetHaptics(val);
-                    if (val)
-                    {
-                        SettingsManager.TriggerHaptic(HapticType.LightImpact);
-                    }
+                    UpdateHapticsStrengthUI(SettingsManager.Instance != null ? SettingsManager.Instance.HapticsStrength : (val ? 2 : 0));
                 });
             }
 
@@ -648,6 +670,15 @@ namespace Bramblelume.UI
                 });
             }
 
+            if (toggleAtmosphericLighting != null)
+            {
+                toggleAtmosphericLighting.onValueChanged.AddListener(val =>
+                {
+                    if (SettingsManager.Instance != null) SettingsManager.Instance.SetAtmosphericLighting(val);
+                    AudioManager.Instance?.PlayUiToggle();
+                });
+            }
+
             if (btnResetGameplayDefaults != null)
             {
                 btnResetGameplayDefaults.onClick.AddListener(() =>
@@ -666,6 +697,12 @@ namespace Bramblelume.UI
 
         private void BindDataTab()
         {
+            if (btnChangelogs != null && changelogModal != null)
+            {
+                btnChangelogs.onClick.RemoveAllListeners();
+                btnChangelogs.onClick.AddListener(() => changelogModal.OpenModal());
+            }
+
             if (btnPrivacyPolicy != null)
             {
                 btnPrivacyPolicy.onClick.AddListener(() =>
@@ -686,14 +723,18 @@ namespace Bramblelume.UI
             {
                 btnResetProgress.onClick.AddListener(() =>
                 {
-                    ShowConfirmDialog("RESET ALL PROGRESS?\nThis deletes all stars, coins, and high scores.\nThis cannot be undone!", () =>
-                    {
-                        if (SaveManager.Instance != null)
+                    ShowConfirmDialog(
+                        "RESET ALL PROGRESSION?\nAll unlocked stages, stars, coins, and best times will be cleared.\nSettings will be kept. This cannot be undone!",
+                        () =>
                         {
-                            SaveManager.Instance.ResetProgress();
-                            RefreshDataTabStats();
-                        }
-                    });
+                            if (SaveManager.Instance != null)
+                            {
+                                SaveManager.Instance.ResetProgress();
+                            }
+                            SettingsManager.TriggerHaptic(HapticType.Selection);
+                            RefreshDataTabStats("SAVE STATUS: Progression reset to Stage 1.");
+                        },
+                        "RESET PROGRESSION");
                 });
             }
 
@@ -701,14 +742,17 @@ namespace Bramblelume.UI
             {
                 btnResetSettings.onClick.AddListener(() =>
                 {
-                    ShowConfirmDialog("RESTORE ALL DEFAULT SETTINGS?\nControls, HUD, audio, and gameplay will reset.", () =>
-                    {
-                        if (SettingsManager.Instance != null)
+                    ShowConfirmDialog(
+                        "RESTORE ALL DEFAULT SETTINGS?\nControls, HUD, audio, and gameplay will reset.",
+                        () =>
                         {
-                            SettingsManager.Instance.ResetSettings();
-                            LoadValuesFromSettings();
-                        }
-                    });
+                            if (SettingsManager.Instance != null)
+                            {
+                                SettingsManager.Instance.ResetSettings();
+                                LoadValuesFromSettings();
+                            }
+                        },
+                        "RESET SETTINGS");
                 });
             }
 
@@ -730,24 +774,122 @@ namespace Bramblelume.UI
             }
         }
 
-        public void RefreshDataTabStats()
+        private void EnsureBrightnessSliderExists()
+        {
+            if (sliderBrightness != null) return;
+            if (pageHud == null) return;
+
+            Transform existingRow = pageHud.transform.Find("Row_Brightness");
+            if (existingRow != null)
+            {
+                sliderBrightness = existingRow.GetComponentInChildren<Slider>(true);
+                TextMeshProUGUI[] existingTmps = existingRow.GetComponentsInChildren<TextMeshProUGUI>(true);
+                for (int i = 0; i < existingTmps.Length; i++)
+                {
+                    if (existingTmps[i] == null) continue;
+                    string n = existingTmps[i].gameObject.name;
+                    if (n.IndexOf("Val", StringComparison.OrdinalIgnoreCase) >= 0 ||
+                        (i == existingTmps.Length - 1 && txtBrightnessValue == null))
+                    {
+                        txtBrightnessValue = existingTmps[i];
+                    }
+                }
+                return;
+            }
+
+            if (sliderStatusHudOpacity == null || sliderStatusHudOpacity.transform.parent == null) return;
+
+            GameObject sourceRow = sliderStatusHudOpacity.transform.parent.gameObject;
+            GameObject brightnessRow = Instantiate(sourceRow, pageHud.transform);
+            brightnessRow.name = "Row_Brightness";
+
+            RectTransform sourceRt = sourceRow.GetComponent<RectTransform>();
+            float opacityY = sourceRt != null ? sourceRt.anchoredPosition.y : 47f;
+            if (sourceRt != null)
+            {
+                sourceRt.anchoredPosition = new Vector2(sourceRt.anchoredPosition.x, 49f);
+                opacityY = 49f;
+            }
+
+            RectTransform brRt = brightnessRow.GetComponent<RectTransform>();
+            if (brRt != null)
+            {
+                brRt.anchoredPosition = new Vector2(0f, opacityY - 15f);
+            }
+
+            sliderBrightness = brightnessRow.GetComponentInChildren<Slider>(true);
+            TextMeshProUGUI[] tmps = brightnessRow.GetComponentsInChildren<TextMeshProUGUI>(true);
+            for (int i = 0; i < tmps.Length; i++)
+            {
+                if (tmps[i] == null) continue;
+                string n = tmps[i].gameObject.name;
+                if (n.IndexOf("Lbl", StringComparison.OrdinalIgnoreCase) >= 0 ||
+                    n.IndexOf("Label", StringComparison.OrdinalIgnoreCase) >= 0 ||
+                    (i == 0 && tmps.Length >= 2))
+                {
+                    tmps[i].text = "BRIGHTNESS";
+                }
+                else
+                {
+                    txtBrightnessValue = tmps[i];
+                    txtBrightnessValue.text = "100%";
+                }
+            }
+
+            // Shift toggle rows and preview box down slightly so nothing overlaps
+            SetChildAnchoredY(pageHud.transform, "Toggle_ShowHealth", 17f);
+            SetChildAnchoredY(pageHud.transform, "Toggle_ShowStamina", 17f);
+            SetChildAnchoredY(pageHud.transform, "Toggle_ShowCoins", 17f);
+            SetChildAnchoredY(pageHud.transform, "Toggle_ShowCollectibles", 17f);
+            SetChildAnchoredY(pageHud.transform, "Toggle_DamageText", 1f);
+            SetChildAnchoredY(pageHud.transform, "Toggle_ShowFps", 1f);
+
+            Transform previewTr = pageHud.transform.Find("HUD_Live_Preview_Box");
+            if (previewTr != null)
+            {
+                RectTransform prt = previewTr.GetComponent<RectTransform>();
+                if (prt != null)
+                {
+                    prt.anchoredPosition = new Vector2(prt.anchoredPosition.x, -29f);
+                    prt.sizeDelta = new Vector2(prt.sizeDelta.x, 34f);
+                }
+                SetChildAnchoredY(previewTr, "Header", 10f);
+                SetChildAnchoredY(previewTr, "Preview_Container", -4f);
+            }
+        }
+
+        private static void SetChildAnchoredY(Transform parent, string childName, float y)
+        {
+            if (parent == null) return;
+            Transform child = parent.Find(childName);
+            if (child == null) return;
+            RectTransform rt = child.GetComponent<RectTransform>();
+            if (rt != null)
+            {
+                rt.anchoredPosition = new Vector2(rt.anchoredPosition.x, y);
+            }
+        }
+
+        public void RefreshDataTabStats(string statusOverride = null)
         {
             if (SaveManager.Instance != null)
             {
                 var sm = SaveManager.Instance;
                 if (txtProgressStages != null) txtProgressStages.text = $"STAGES UNLOCKED: {sm.UnlockedStages} / 5";
-                if (txtProgressStars != null) txtProgressStars.text = $"TOTAL STARS: ★ {sm.TotalStars} / 15";
-                if (txtProgressCoins != null) txtProgressCoins.text = $"TOTAL COINS: {sm.TotalCoins}";
+                if (txtProgressStars != null) txtProgressStars.text = $"TOTAL STARS: {sm.TotalStars} / 15";
+                if (txtProgressCoins != null) txtProgressCoins.text = $"COINS: {sm.TotalCoins}  |  DEATHS: {sm.TotalDeaths}";
             }
 
             if (txtSaveStatus != null)
             {
-                txtSaveStatus.text = "SAVE STATUS: Active (Local JSON)";
+                txtSaveStatus.text = string.IsNullOrEmpty(statusOverride)
+                    ? "SAVE STATUS: Active (Local JSON)"
+                    : statusOverride;
             }
 
             if (txtAppVersion != null)
             {
-                txtAppVersion.text = "VERSION: 1.0.0 (Build 1) | Justine & Jaron";
+                txtAppVersion.text = BramblelumeVersionInfo.VersionFooter;
             }
         }
 
@@ -757,46 +899,117 @@ namespace Bramblelume.UI
 
             var sm = SettingsManager.Instance;
 
-            // Controls
-            if (toggleDynamicJoystick != null) toggleDynamicJoystick.isOn = sm.UseDynamicJoystick;
-            if (toggleLeftHanded != null) toggleLeftHanded.isOn = sm.IsLeftHanded;
-            if (sliderButtonSize != null) sliderButtonSize.value = sm.ButtonSize;
+            // Controls (use *WithoutNotify to avoid firing spurious save/audio callbacks on load)
+            if (toggleDynamicJoystick != null) toggleDynamicJoystick.SetIsOnWithoutNotify(sm.UseDynamicJoystick);
+            UpdateMovementModeUI(sm.UseDynamicJoystick);
+            if (toggleLeftHanded != null) toggleLeftHanded.SetIsOnWithoutNotify(sm.IsLeftHanded);
+            if (sliderButtonSize != null) sliderButtonSize.SetValueWithoutNotify(sm.ButtonSize);
             if (txtButtonSizeValue != null) txtButtonSizeValue.text = $"{Mathf.RoundToInt(sm.ButtonSize)}%";
-            if (sliderTouchOpacity != null) sliderTouchOpacity.value = sm.TouchControlsOpacity;
+            if (sliderTouchOpacity != null) sliderTouchOpacity.SetValueWithoutNotify(sm.TouchControlsOpacity);
             if (txtTouchOpacityValue != null) txtTouchOpacityValue.text = $"{Mathf.RoundToInt(sm.TouchControlsOpacity)}%";
             UpdateAttackModeLabel(sm.AttackMode);
 
             // HUD & Display
-            if (sliderStatusHudOpacity != null) sliderStatusHudOpacity.value = sm.StatusHudOpacity;
+            if (sliderStatusHudOpacity != null) sliderStatusHudOpacity.SetValueWithoutNotify(sm.StatusHudOpacity);
             if (txtStatusHudOpacityValue != null) txtStatusHudOpacityValue.text = $"{Mathf.RoundToInt(sm.StatusHudOpacity)}%";
-            if (sliderHudScale != null) sliderHudScale.value = sm.HudScale;
+            if (sliderBrightness != null) sliderBrightness.SetValueWithoutNotify(sm.Brightness);
+            if (txtBrightnessValue != null) txtBrightnessValue.text = $"{Mathf.RoundToInt(sm.Brightness)}%";
+            if (sliderHudScale != null) sliderHudScale.SetValueWithoutNotify(sm.HudScale);
             if (txtHudScaleValue != null) txtHudScaleValue.text = $"{Mathf.RoundToInt(sm.HudScale)}%";
-            if (toggleShowHealth != null) toggleShowHealth.isOn = sm.ShowHealthHud;
-            if (toggleShowStamina != null) toggleShowStamina.isOn = sm.ShowStaminaHud;
-            if (toggleShowCollectibles != null) toggleShowCollectibles.isOn = sm.ShowCollectiblesHud;
+            if (toggleShowHealth != null) toggleShowHealth.SetIsOnWithoutNotify(sm.ShowHealthHud);
+            if (toggleShowStamina != null) toggleShowStamina.SetIsOnWithoutNotify(sm.ShowStaminaHud);
+            if (toggleShowCollectibles != null) toggleShowCollectibles.SetIsOnWithoutNotify(sm.ShowCollectiblesHud);
+            if (toggleShowDamageText != null) toggleShowDamageText.SetIsOnWithoutNotify(sm.ShowDamageText);
+            if (toggleShowFps != null) toggleShowFps.SetIsOnWithoutNotify(sm.ShowFps);
             UpdateHudLivePreview();
 
             // Audio
-            if (sliderMaster != null) sliderMaster.value = sm.MasterVolume;
+            if (sliderMaster != null) sliderMaster.SetValueWithoutNotify(sm.MasterVolume);
             if (txtMasterValue != null) txtMasterValue.text = $"{Mathf.RoundToInt(sm.MasterVolume)}%";
-            if (sliderMusic != null) sliderMusic.value = sm.MusicVolume;
+            if (sliderMusic != null) sliderMusic.SetValueWithoutNotify(sm.MusicVolume);
             if (txtMusicValue != null) txtMusicValue.text = $"{Mathf.RoundToInt(sm.MusicVolume)}%";
-            if (sliderSfx != null) sliderSfx.value = sm.SFXVolume;
+            if (sliderSfx != null) sliderSfx.SetValueWithoutNotify(sm.SFXVolume);
             if (txtSfxValue != null) txtSfxValue.text = $"{Mathf.RoundToInt(sm.SFXVolume)}%";
-            if (toggleMuteAll != null) toggleMuteAll.isOn = sm.MuteAllAudio;
-            if (toggleHaptics != null) toggleHaptics.isOn = sm.HapticsEnabled;
+            if (toggleMuteAll != null) toggleMuteAll.SetIsOnWithoutNotify(sm.MuteAllAudio);
+            if (toggleHaptics != null) toggleHaptics.SetIsOnWithoutNotify(sm.HapticsEnabled);
+            UpdateHapticsStrengthUI(sm.HapticsStrength);
             RefreshMusicTrackUI();
 
             // Gameplay
-            if (toggleScreenShake != null) toggleScreenShake.isOn = sm.ScreenShake;
-            if (toggleTarget60Fps != null) toggleTarget60Fps.isOn = sm.Target60Fps;
-            if (togglePixelPerfect != null) togglePixelPerfect.isOn = sm.PixelPerfect;
+            if (toggleScreenShake != null) toggleScreenShake.SetIsOnWithoutNotify(sm.ScreenShake);
+            if (toggleTarget60Fps != null) toggleTarget60Fps.SetIsOnWithoutNotify(sm.Target60Fps);
+            if (togglePixelPerfect != null) togglePixelPerfect.SetIsOnWithoutNotify(sm.PixelPerfect);
             UpdateDifficultyLabel(sm.Difficulty);
-            if (toggleAdaptiveAssist != null) toggleAdaptiveAssist.isOn = sm.AdaptiveAssist;
-            if (toggleReducedFlashing != null) toggleReducedFlashing.isOn = sm.ReducedFlashing;
-            if (toggleTutorialTips != null) toggleTutorialTips.isOn = sm.ShowTutorialTips;
+            if (toggleAdaptiveAssist != null) toggleAdaptiveAssist.SetIsOnWithoutNotify(sm.AdaptiveAssist);
+            if (toggleReducedFlashing != null) toggleReducedFlashing.SetIsOnWithoutNotify(sm.ReducedFlashing);
+            if (toggleTutorialTips != null) toggleTutorialTips.SetIsOnWithoutNotify(sm.ShowTutorialTips);
+            if (toggleAtmosphericLighting != null) toggleAtmosphericLighting.SetIsOnWithoutNotify(sm.AtmosphericLighting);
 
             RefreshDataTabStats();
+        }
+
+        private void ToggleMovementMode()
+        {
+            if (SettingsManager.Instance == null) return;
+            bool nextDynamic = !SettingsManager.Instance.UseDynamicJoystick;
+            SettingsManager.Instance.SetDynamicJoystick(nextDynamic);
+            if (toggleDynamicJoystick != null) toggleDynamicJoystick.SetIsOnWithoutNotify(nextDynamic);
+            UpdateMovementModeUI(nextDynamic);
+            AudioManager.Instance?.PlayUiToggle();
+        }
+
+        private void UpdateMovementModeUI(bool isDynamic)
+        {
+            string label = isDynamic ? "MOVE: DYNAMIC" : "MOVE: FIXED";
+            if (txtMovementModeValue != null)
+            {
+                txtMovementModeValue.text = label;
+            }
+            if (btnMovementMode != null)
+            {
+                BramblelumeButtonStyle.ApplyRuntimeVariant(
+                    btnMovementMode,
+                    isDynamic ? ButtonStyleVariant.Primary : ButtonStyleVariant.Secondary,
+                    isActiveLabel: true);
+            }
+            if (toggleDynamicJoystick != null)
+            {
+                TextMeshProUGUI toggleLbl = toggleDynamicJoystick.GetComponentInChildren<TextMeshProUGUI>(true);
+                if (toggleLbl != null) toggleLbl.text = label;
+            }
+        }
+
+        private void CycleHapticsStrength()
+        {
+            if (SettingsManager.Instance == null) return;
+            // Cycle: HIGH (2) -> OFF (0) -> LOW (1) -> HIGH (2)
+            int current = SettingsManager.Instance.HapticsStrength;
+            int next = current == 2 ? 0 : (current == 0 ? 1 : 2);
+            SettingsManager.Instance.SetHapticsStrength(next);
+            if (toggleHaptics != null) toggleHaptics.SetIsOnWithoutNotify(next > 0);
+            UpdateHapticsStrengthUI(next);
+            AudioManager.Instance?.PlayUiToggle();
+        }
+
+        private void UpdateHapticsStrengthUI(int strength)
+        {
+            string label = strength == 2 ? "HAPTICS: HIGH" : (strength == 1 ? "HAPTICS: LOW" : "HAPTICS: OFF");
+            if (txtHapticsStrengthValue != null)
+            {
+                txtHapticsStrengthValue.text = label;
+            }
+            if (btnHapticsStrength != null)
+            {
+                ButtonStyleVariant variant = strength == 2
+                    ? ButtonStyleVariant.Primary
+                    : (strength == 1 ? ButtonStyleVariant.Secondary : ButtonStyleVariant.Neutral);
+                BramblelumeButtonStyle.ApplyRuntimeVariant(btnHapticsStrength, variant, isActiveLabel: true);
+            }
+            if (toggleHaptics != null)
+            {
+                TextMeshProUGUI toggleLbl = toggleHaptics.GetComponentInChildren<TextMeshProUGUI>(true);
+                if (toggleLbl != null) toggleLbl.text = label;
+            }
         }
 
         private void CycleAttackMode()
@@ -811,7 +1024,7 @@ namespace Bramblelume.UI
         {
             if (txtAttackModeValue != null)
             {
-                txtAttackModeValue.text = (mode == 0) ? "TAP COMBO" : "HOLD AUTO-COMBO";
+                txtAttackModeValue.text = (mode == 0) ? "TAP ONLY" : "TAP & HOLD";
             }
         }
 
@@ -831,20 +1044,25 @@ namespace Bramblelume.UI
                 string suffix = isIngame ? " [LOCKED IN RUN]" : "";
                 switch (diff)
                 {
-                    case 0: txtDifficultyValue.text = $"STORY (+2 HP){suffix}"; break;
-                    case 1: txtDifficultyValue.text = $"NORMAL (Standard){suffix}"; break;
-                    case 2: txtDifficultyValue.text = $"HARD (-2 HP / +15% Speed){suffix}"; break;
+                    case 0: txtDifficultyValue.text = $"STORY (3 HP / Assist){suffix}"; break;
+                    case 1: txtDifficultyValue.text = $"NORMAL (3 HP){suffix}"; break;
+                    case 2: txtDifficultyValue.text = $"HARD (3 HP / +15% Speed){suffix}"; break;
                 }
             }
         }
 
-        private void ShowConfirmDialog(string message, Action onConfirm)
+        private void ShowConfirmDialog(string message, Action onConfirm, string title = "CONFIRMATION")
         {
             pendingConfirmAction = onConfirm;
+            if (txtConfirmTitle != null)
+            {
+                txtConfirmTitle.text = string.IsNullOrEmpty(title) ? "CONFIRMATION" : title;
+            }
             if (txtConfirmMessage != null)
             {
                 txtConfirmMessage.text = message;
                 txtConfirmMessage.textWrappingMode = TextWrappingModes.Normal;
+                txtConfirmMessage.alignment = TextAlignmentOptions.Center;
             }
             if (panelConfirmDialog != null)
             {

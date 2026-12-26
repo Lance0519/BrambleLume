@@ -30,12 +30,23 @@ namespace Bramblelume.Level
         [Tooltip("The exit barrier blocking the path forward until all chamber enemies are defeated.")]
         [SerializeField] private GameObject exitBarrier;
 
+        [Tooltip("Optional ceiling barrier spanning the top of the chamber while sealed so the player cannot jump out.")]
+        [SerializeField] private GameObject ceilingBarrier;
+
         [Header("Encounter References")]
         [Tooltip("Single boss enemy inside this chamber (Stage 5).")]
         [SerializeField] private EnemyHealth bossEnemy;
 
-        [Tooltip("Optional multi-enemy squad for locked mini-arenas (e.g. Stage 4 Shield Hall dual Mimics).")]
+        [Tooltip("Optional multi-enemy squad for locked mini-arenas (e.g. Stage 4 Shield Hall dual Mimics, Stage 6 Wave 1).")]
         [SerializeField] private EnemyHealth[] encounterEnemies;
+
+        [Header("Wave 2 Reinforcements (Optional)")]
+        [Tooltip("Optional Wave 2 enemies kept visible/editable in Edit Mode, hidden on Awake, and spawned after wave2TriggerKills defeats.")]
+        [SerializeField] private EnemyHealth[] wave2Enemies;
+
+        [Tooltip("Number of Wave 1 kills inside this arena that triggers Wave 2 reinforcements.")]
+        [Min(1)]
+        [SerializeField] private int wave2TriggerKills = 2;
 
         [Header("Victory Rewards")]
         [Tooltip("Optional: Healing Apple prefab or inactive scene object unlocked upon defeat.")]
@@ -53,24 +64,113 @@ namespace Bramblelume.Level
         [SerializeField] private AudioClip barrierSealSound;
 
         private readonly List<EnemyHealth> trackedEnemies = new List<EnemyHealth>();
+        private readonly List<EnemyHealth> wave1TrackedEnemies = new List<EnemyHealth>();
+        private readonly List<EnemyHealth> wave2TrackedEnemies = new List<EnemyHealth>();
+        private readonly HashSet<EnemyHealth> wave2Set = new HashSet<EnemyHealth>();
+        private readonly List<SpriteRenderer> sealGlowRenderers = new List<SpriteRenderer>();
+        private readonly List<Color> sealGlowBaseColors = new List<Color>();
         private int aliveEnemiesCount = 0;
         private bool encounterTriggered = false;
         private bool encounterCompleted = false;
+        private bool wave2Spawned = false;
+        private Coroutine entranceSlamCoroutine;
+        private Vector3 entranceBaseScale = Vector3.one;
+        private Vector3 exitBaseScale = Vector3.one;
 
         public bool IsCompleted => encounterCompleted;
         public bool IsBossChamber => isBossChamber;
         public int TrackedEnemyCount => trackedEnemies.Count;
+        public IReadOnlyList<EnemyHealth> TrackedEnemies => trackedEnemies;
 
         private void Awake()
         {
             var triggerCol = GetComponent<BoxCollider2D>();
             triggerCol.isTrigger = true;
 
-            // Initially entrance is open, exit is sealed
-            if (entranceBarrier != null) entranceBarrier.SetActive(false);
-            if (exitBarrier != null) exitBarrier.SetActive(true);
+            // Initially entrance & ceiling are open; exit is sealed so player cannot bypass the chamber
+            if (entranceBarrier != null)
+            {
+                entranceBaseScale = entranceBarrier.transform.localScale;
+                entranceBarrier.SetActive(false);
+            }
+            if (exitBarrier != null)
+            {
+                exitBaseScale = exitBarrier.transform.localScale;
+                exitBarrier.SetActive(true);
+            }
+            if (ceilingBarrier != null)
+            {
+                ceilingBarrier.SetActive(false);
+            }
 
+            CacheSealGlowRenderers();
             RegisterEncounterEnemies();
+            // Lock boss dormant on frame 0 (before any Update runs) so it never attacks before player enters the room
+            ApplyArenaContainmentToEnemies(dormantUntilActivated: isBossChamber);
+            HideWave2EnemiesUntilTriggered();
+        }
+
+        private void CacheSealGlowRenderers()
+        {
+            sealGlowRenderers.Clear();
+            sealGlowBaseColors.Clear();
+            CollectSealGlows(entranceBarrier);
+            CollectSealGlows(exitBarrier);
+        }
+
+        private void CollectSealGlows(GameObject barrier)
+        {
+            if (barrier == null) return;
+            SpriteRenderer[] renderers = barrier.GetComponentsInChildren<SpriteRenderer>(true);
+            for (int i = 0; i < renderers.Length; i++)
+            {
+                if (renderers[i] != null && renderers[i].gameObject.name.Contains("SealGlow"))
+                {
+                    sealGlowRenderers.Add(renderers[i]);
+                    sealGlowBaseColors.Add(renderers[i].color);
+                }
+            }
+        }
+
+        private void Update()
+        {
+            if (encounterCompleted) return;
+
+            // Gentle mystical pulse on sealed barrier glows so blockages read clearly in gameplay
+            if (sealGlowRenderers.Count > 0)
+            {
+                float pulse = 0.72f + 0.28f * Mathf.Sin(Time.time * 4.2f);
+                for (int i = 0; i < sealGlowRenderers.Count; i++)
+                {
+                    SpriteRenderer sr = sealGlowRenderers[i];
+                    if (sr == null || !sr.gameObject.activeInHierarchy) continue;
+                    Color baseCol = sealGlowBaseColors[i];
+                    baseCol.a *= pulse;
+                    sr.color = baseCol;
+                }
+            }
+
+            // Failsafe: trigger Wave 2 if needed, and unseal cleanly once all tracked enemies are defeated
+            if (encounterTriggered && trackedEnemies.Count > 0)
+            {
+                TryTriggerWave2IfReady();
+
+                int alive = 0;
+                for (int i = 0; i < trackedEnemies.Count; i++)
+                {
+                    if (trackedEnemies[i] != null && trackedEnemies[i].IsAlive)
+                    {
+                        alive++;
+                    }
+                }
+
+                if (alive <= 0)
+                {
+                    aliveEnemiesCount = 0;
+                    encounterCompleted = true;
+                    StartCoroutine(VictorySequenceRoutine());
+                }
+            }
         }
 
         private void Start()
@@ -154,9 +254,28 @@ namespace Bramblelume.Level
         private void ResetChamberToWaitingState()
         {
             encounterTriggered = false;
+            wave2Spawned = false;
 
-            if (entranceBarrier != null) entranceBarrier.SetActive(false);
-            if (exitBarrier != null) exitBarrier.SetActive(true);
+            if (entranceSlamCoroutine != null)
+            {
+                StopCoroutine(entranceSlamCoroutine);
+                entranceSlamCoroutine = null;
+            }
+
+            if (entranceBarrier != null)
+            {
+                entranceBarrier.transform.localScale = entranceBaseScale;
+                entranceBarrier.SetActive(false);
+            }
+            if (exitBarrier != null)
+            {
+                exitBarrier.transform.localScale = exitBaseScale;
+                exitBarrier.SetActive(true);
+            }
+            if (ceilingBarrier != null)
+            {
+                ceilingBarrier.SetActive(false);
+            }
 
             if (isBossChamber)
             {
@@ -190,16 +309,82 @@ namespace Bramblelume.Level
             }
 
             ApplyArenaContainmentToEnemies(dormantUntilActivated: isBossChamber);
+            HideWave2EnemiesUntilTriggered();
             Debug.Log($"[ArenaBarrier] {bossDisplayName} chamber reset & contained cleanly inside its room.");
+        }
+
+        private void HideWave2EnemiesUntilTriggered()
+        {
+            for (int i = 0; i < wave2TrackedEnemies.Count; i++)
+            {
+                EnemyHealth eh = wave2TrackedEnemies[i];
+                if (eh == null) continue;
+                eh.gameObject.SetActive(false);
+            }
+        }
+
+        private void TryTriggerWave2IfReady()
+        {
+            if (wave2Spawned || wave2TrackedEnemies.Count == 0 || !encounterTriggered || encounterCompleted) return;
+
+            int wave1Defeated = 0;
+            for (int i = 0; i < wave1TrackedEnemies.Count; i++)
+            {
+                EnemyHealth eh = wave1TrackedEnemies[i];
+                if (eh == null || !eh.IsAlive)
+                {
+                    wave1Defeated++;
+                }
+            }
+
+            int requiredKills = Mathf.Min(Mathf.Max(1, wave2TriggerKills), Mathf.Max(1, wave1TrackedEnemies.Count));
+            if (wave1Defeated >= requiredKills)
+            {
+                SpawnWave2Reinforcements();
+            }
+        }
+
+        private void SpawnWave2Reinforcements()
+        {
+            wave2Spawned = true;
+            if (CameraFollow.Instance != null)
+            {
+                CameraFollow.Instance.Shake(0.12f, 0.22f);
+            }
+            AudioManager.Instance?.PlayGuardBreak();
+
+            for (int i = 0; i < wave2TrackedEnemies.Count; i++)
+            {
+                EnemyHealth eh = wave2TrackedEnemies[i];
+                if (eh == null) continue;
+                eh.gameObject.SetActive(true);
+                EnemyBase eb = eh.GetComponent<EnemyBase>();
+                if (eb != null)
+                {
+                    eb.ResetForEncounter();
+                    eb.ActivateForArena();
+                }
+                else
+                {
+                    eh.ResetHealth();
+                }
+            }
+
+            ApplyArenaContainmentToEnemies(dormantUntilActivated: false);
+            Debug.Log($"<color=#FF9900>[ArenaBarrier] {bossDisplayName} Wave 2 reinforcements ({wave2TrackedEnemies.Count} foes) entered!</color>");
         }
 
         private void RegisterEncounterEnemies()
         {
             trackedEnemies.Clear();
+            wave1TrackedEnemies.Clear();
+            wave2TrackedEnemies.Clear();
+            wave2Set.Clear();
 
             if (bossEnemy != null)
             {
                 trackedEnemies.Add(bossEnemy);
+                wave1TrackedEnemies.Add(bossEnemy);
             }
 
             if (encounterEnemies != null)
@@ -210,6 +395,21 @@ namespace Bramblelume.Level
                     if (enemy != null && !trackedEnemies.Contains(enemy))
                     {
                         trackedEnemies.Add(enemy);
+                        wave1TrackedEnemies.Add(enemy);
+                    }
+                }
+            }
+
+            if (wave2Enemies != null)
+            {
+                for (int i = 0; i < wave2Enemies.Length; i++)
+                {
+                    EnemyHealth enemy = wave2Enemies[i];
+                    if (enemy != null && !trackedEnemies.Contains(enemy))
+                    {
+                        trackedEnemies.Add(enemy);
+                        wave2TrackedEnemies.Add(enemy);
+                        wave2Set.Add(enemy);
                     }
                 }
             }
@@ -234,11 +434,46 @@ namespace Bramblelume.Level
 
         private void OnTriggerEnter2D(Collider2D other)
         {
+            TryTriggerFromCollider(other);
+        }
+
+        private void OnTriggerStay2D(Collider2D other)
+        {
+            TryTriggerFromCollider(other);
+        }
+
+        private void TryTriggerFromCollider(Collider2D other)
+        {
             if (encounterTriggered || encounterCompleted) return;
+            if (other == null) return;
 
             if (other.CompareTag("Player") || other.transform.root.CompareTag("Player"))
             {
+                EnsurePlayerSafelyInsideEntrance(other.transform.root);
                 TriggerEncounter();
+            }
+        }
+
+        private void EnsurePlayerSafelyInsideEntrance(Transform playerTransform)
+        {
+            if (playerTransform == null || entranceBarrier == null || exitBarrier == null) return;
+
+            float entranceX = entranceBarrier.transform.position.x;
+            float exitX = exitBarrier.transform.position.x;
+            float insideDir = Mathf.Sign(exitX - entranceX);
+            if (Mathf.Approximately(insideDir, 0f)) insideDir = 1f;
+
+            // Guarantee the player is cleanly past the entrance wall before it slams shut
+            float minSafeX = entranceX + (insideDir * 1.45f);
+            bool needsNudge = insideDir > 0f
+                ? playerTransform.position.x < minSafeX
+                : playerTransform.position.x > minSafeX;
+
+            if (needsNudge)
+            {
+                Vector3 pos = playerTransform.position;
+                pos.x = minSafeX;
+                playerTransform.position = pos;
             }
         }
 
@@ -249,9 +484,22 @@ namespace Bramblelume.Level
         {
             encounterTriggered = true;
 
-            // 1. Seal both barriers
-            if (entranceBarrier != null) entranceBarrier.SetActive(true);
-            if (exitBarrier != null) exitBarrier.SetActive(true);
+            // 1. Seal entrance, exit, and ceiling barriers so the player must defeat the room enemies
+            if (entranceBarrier != null)
+            {
+                entranceBarrier.SetActive(true);
+                if (entranceSlamCoroutine != null) StopCoroutine(entranceSlamCoroutine);
+                entranceSlamCoroutine = StartCoroutine(AnimateBarrierSlamIn(entranceBarrier.transform, entranceBaseScale));
+            }
+            if (exitBarrier != null)
+            {
+                exitBarrier.transform.localScale = exitBaseScale;
+                exitBarrier.SetActive(true);
+            }
+            if (ceilingBarrier != null)
+            {
+                ceilingBarrier.SetActive(true);
+            }
 
             if (AudioManager.Instance != null)
             {
@@ -276,16 +524,17 @@ namespace Bramblelume.Level
                 CameraFollow.Instance.Shake(0.15f, 0.25f);
             }
 
-            // 3. Activate enemies & show Boss Health Bar if this is a boss chamber
+            // 3. Activate Wave 1 enemies & show Boss Health Bar if this is a boss chamber (Wave 2 stays hidden until wave2TriggerKills)
             ApplyArenaContainmentToEnemies(dormantUntilActivated: false);
             for (int i = 0; i < trackedEnemies.Count; i++)
             {
-                if (trackedEnemies[i] != null && trackedEnemies[i].IsAlive)
-                {
-                    trackedEnemies[i].gameObject.SetActive(true);
-                    EnemyBase eb = trackedEnemies[i].GetComponent<EnemyBase>();
-                    if (eb != null) eb.ActivateForArena();
-                }
+                EnemyHealth eh = trackedEnemies[i];
+                if (eh == null || !eh.IsAlive) continue;
+                if (!wave2Spawned && wave2Set.Contains(eh)) continue;
+
+                eh.gameObject.SetActive(true);
+                EnemyBase eb = eh.GetComponent<EnemyBase>();
+                if (eb != null) eb.ActivateForArena();
             }
 
             if (isBossChamber && bossEnemy != null && BossHealthBar.Instance != null)
@@ -299,6 +548,8 @@ namespace Bramblelume.Level
         private void HandleTrackedEnemyDefeated(DamageInfo info)
         {
             if (encounterCompleted) return;
+
+            TryTriggerWave2IfReady();
 
             aliveEnemiesCount = 0;
             for (int i = 0; i < trackedEnemies.Count; i++)
@@ -344,14 +595,22 @@ namespace Bramblelume.Level
                 }
             }
 
-            // 2. Shatter exit barrier & reopen entrance
+            // 2. Shatter exit, entrance, and ceiling barriers with a crisp dissolve-down animation
+            yield return StartCoroutine(AnimateBarriersShatter());
+
             if (exitBarrier != null)
             {
                 exitBarrier.SetActive(false);
+                exitBarrier.transform.localScale = exitBaseScale;
             }
             if (entranceBarrier != null)
             {
                 entranceBarrier.SetActive(false);
+                entranceBarrier.transform.localScale = entranceBaseScale;
+            }
+            if (ceilingBarrier != null)
+            {
+                ceilingBarrier.SetActive(false);
             }
 
             // 3. Reveal or spawn rewards at center of arena
@@ -360,6 +619,48 @@ namespace Bramblelume.Level
             RevealOrSpawnReward(rewardGemPrefab, spawnPos + new Vector3(0.8f, 0f, 0f));
 
             Debug.Log($"<color=#00FF00>[ArenaBarrier] {bossDisplayName} cleared! Chamber unsealed.</color>");
+        }
+
+        private IEnumerator AnimateBarrierSlamIn(Transform barrierTransform, Vector3 targetScale)
+        {
+            if (barrierTransform == null) yield break;
+
+            const float duration = 0.16f;
+            float elapsed = 0f;
+            while (elapsed < duration)
+            {
+                elapsed += Time.deltaTime;
+                float t = Mathf.Clamp01(elapsed / duration);
+                float easedY = Mathf.Lerp(0.05f, 1f, 1f - Mathf.Pow(1f - t, 3f));
+                barrierTransform.localScale = new Vector3(targetScale.x, targetScale.y * easedY, targetScale.z);
+                yield return null;
+            }
+
+            barrierTransform.localScale = targetScale;
+            entranceSlamCoroutine = null;
+        }
+
+        private IEnumerator AnimateBarriersShatter()
+        {
+            const float duration = 0.24f;
+            float elapsed = 0f;
+            while (elapsed < duration)
+            {
+                elapsed += Time.deltaTime;
+                float t = Mathf.Clamp01(elapsed / duration);
+                float scaleFactor = Mathf.Lerp(1f, 0.02f, t * t);
+
+                if (entranceBarrier != null && entranceBarrier.activeSelf)
+                {
+                    entranceBarrier.transform.localScale = new Vector3(entranceBaseScale.x * scaleFactor, entranceBaseScale.y * scaleFactor, entranceBaseScale.z);
+                }
+                if (exitBarrier != null && exitBarrier.activeSelf)
+                {
+                    exitBarrier.transform.localScale = new Vector3(exitBaseScale.x * scaleFactor, exitBaseScale.y * scaleFactor, exitBaseScale.z);
+                }
+
+                yield return null;
+            }
         }
 
         private static void RevealOrSpawnReward(GameObject rewardObj, Vector3 spawnPos)

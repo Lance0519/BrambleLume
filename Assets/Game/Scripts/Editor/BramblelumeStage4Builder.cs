@@ -438,7 +438,7 @@ namespace Bramblelume.Editor
             cam.nearClipPlane = 0.3f;
             cam.farClipPlane = 100f;
             cam.clearFlags = CameraClearFlags.SolidColor;
-            cam.backgroundColor = new Color(0.35f, 0.55f, 0.65f, 1f); // Consistent luminous ambient sky color
+            cam.backgroundColor = BramblelumeBackgroundHelper.SkyTopColor; // Seamless sky color matching upper background
             camRig.transform.position = new Vector3(3.5f, 4.5f, -10f);
 
             camRig.AddComponent<AudioListener>();
@@ -621,57 +621,7 @@ namespace Bramblelume.Editor
 
         private static void CreateParallaxBackgrounds(GameObject parent, int totalWidth = 192)
         {
-            Sprite bg1 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background1.png"); // Sky / Depth
-            Sprite bg2 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background2.png"); // Far Mountains / Cave silhouette
-            Sprite bg3 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background3.png"); // Mid Stems / Roots
-            Sprite bg4 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background4.png"); // Near Cavern Rock
-            Sprite bg5 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background5.png"); // Foreground Vault
-
-            // Calibrated luminous subterranean cavern color palette with lower yOffset to cleanly cover ground and pits
-            var layers = new (string name, Sprite sprite, string sortingLayer, int order, float yOffset, Color tint)[]
-            {
-                ("Layer_01_DeepSky", bg1, "BackgroundFar", 0, 9.0f, Color.white),
-                ("Layer_02_FarCaverns", bg2, "BackgroundFar", 1, 8.5f, Color.white),
-                ("Layer_03_MidRoots", bg3, "BackgroundMid", 0, 8.0f, Color.white),
-                ("Layer_04_NearStones", bg4, "BackgroundNear", 0, 7.5f, Color.white),
-                ("Layer_05_ForegroundVault", bg5, "BackgroundNear", 1, 7.5f, Color.white)
-            };
-
-            foreach (var layer in layers)
-            {
-                if (layer.sprite == null) continue;
-
-                GameObject layerObj = new GameObject(layer.name);
-                layerObj.transform.SetParent(parent.transform);
-
-                // Generous bounds: covers X from -80 to 280, far exceeding stage bounds
-                int startSeg = -2;
-                int endSeg = Mathf.CeilToInt((totalWidth + 80f) / 40f) + 2;
-                for (int i = startSeg; i <= endSeg; i++)
-                {
-                    float posX = (i * 40f) + 20f;
-
-                    // Upper main segment (covers Y = -2.25 to +20.25)
-                    GameObject segUpper = new GameObject($"{layer.name}_Seg_{i + 1}");
-                    segUpper.transform.SetParent(layerObj.transform);
-                    segUpper.transform.position = new Vector3(posX, layer.yOffset, 5f);
-                    SpriteRenderer srUpper = segUpper.AddComponent<SpriteRenderer>();
-                    srUpper.sprite = layer.sprite;
-                    srUpper.sortingLayerName = layer.sortingLayer;
-                    srUpper.sortingOrder = layer.order;
-                    srUpper.color = layer.tint;
-
-                    // Subterranean lower segment (covers Y = -23.25 to -0.75, eliminating pit & chasm void)
-                    GameObject segLower = new GameObject($"{layer.name}_Deep_{i + 1}");
-                    segLower.transform.SetParent(layerObj.transform);
-                    segLower.transform.position = new Vector3(posX, layer.yOffset - 21.0f, 5f);
-                    SpriteRenderer srLower = segLower.AddComponent<SpriteRenderer>();
-                    srLower.sprite = layer.sprite;
-                    srLower.sortingLayerName = layer.sortingLayer;
-                    srLower.sortingOrder = layer.order;
-                    srLower.color = layer.tint;
-                }
-            }
+            BramblelumeBackgroundHelper.BuildStageBackgrounds(parent, totalWidth, baseY: 9.0f, tintOverride: Color.white);
         }
 
         private static void CreateDecor(GameObject parent)
@@ -719,7 +669,7 @@ namespace Bramblelume.Editor
             PlaceProp(parent, plant1, "Plant_01", new Vector3(18.0f, 4.0f, 0f));
             PlaceProp(parent, plant2, "Plant_02", new Vector3(58.0f, 4.0f, 0f));
             PlaceProp(parent, plant3, "Plant_03", new Vector3(105.0f, 4.0f, 0f));
-            PlaceProp(parent, plant1, "Plant_04", new Vector3(146.0f, 4.0f, 0f));
+            PlaceProp(parent, plant1, "Plant_04", new Vector3(148.0f, 4.0f, 0f)); // Clear of x=145..146 base step
             PlaceProp(parent, plant2, "Plant_05", new Vector3(170.0f, 4.0f, 0f));
         }
 
@@ -1007,30 +957,16 @@ namespace Bramblelume.Editor
             }
             if (rewardApple != null) soAb.FindProperty("rewardApplePrefab").objectReferenceValue = rewardApple;
             soAb.ApplyModifiedProperties();
+
+            // Apply real brick/stone gate visuals, pulsing seal aura, solid ceiling cap, and full interior trigger
+            BramblelumeChamberBarrierSetup.UpgradeSingleChamber(ab, isBossTheme: false, groundLayer: groundLayer);
         }
 
         private static GameObject CreateCavernBarrierPillar(string name, Vector3 position, int groundLayer)
         {
             GameObject pillar = new GameObject(name);
             pillar.transform.position = position;
-            pillar.layer = groundLayer;
-
-            BoxCollider2D col = pillar.AddComponent<BoxCollider2D>();
-            col.size = new Vector2(1.2f, 6f);
-            col.offset = new Vector2(0f, 3f);
-
-            Sprite rockSprite = AssetDatabase.LoadAssetAtPath<Sprite>("Assets/2D Pixel Art Platformer Biome - American Forest/Decor/Stone1.png");
-            GameObject visual = new GameObject("Visual");
-            visual.transform.SetParent(pillar.transform);
-            visual.transform.localPosition = new Vector3(0f, 3f, 0f);
-            SpriteRenderer sr = visual.AddComponent<SpriteRenderer>();
-            sr.sprite = rockSprite;
-            sr.drawMode = SpriteDrawMode.Tiled;
-            sr.size = new Vector2(1.2f, 6f);
-            sr.color = new Color(0.55f, 0.25f, 0.72f, 0.95f);
-            sr.sortingLayerName = "Decor";
-            sr.sortingOrder = 5;
-
+            BramblelumeChamberBarrierSetup.ConfigureBarrierPillar(pillar, width: 1.4f, height: 12.0f, isBossTheme: false, groundLayer: groundLayer);
             return pillar;
         }
 

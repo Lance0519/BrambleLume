@@ -1,0 +1,1053 @@
+fileFormatVersion: 2
+guid: 6f2308a532aea0f47a19ffebe24215f1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4535748911313704815
+    second: Mob_CoinImp_0
+  - first:
+      213: 5540903256989671975
+    second: Mob_CoinImp_1
+  - first:
+      213: 9132557206615736967
+    second: Mob_CoinImp_2
+  - first:
+      213: -1368686704495190238
+    second: Mob_CoinImp_3
+  - first:
+      213: -1200245593649454987
+    second: Mob_CoinImp_4
+  - first:
+      213: -8876931461307959851
+    second: Mob_CoinImp_5
+  - first:
+      213: -5246975057347008210
+    second: Mob_CoinImp_6
+  - first:
+      213: -9163854603771096088
+    second: Mob_CoinImp_7
+  - first:
+      213: -9114036746735671194
+    second: Mob_CoinImp_8
+  - first:
+      213: -8519150226163017256
+    second: Mob_CoinImp_9
+  - first:
+      213: -4204970654112788526
+    second: Mob_CoinImp_10
+  - first:
+      213: -5542448733641890423
+    second: Mob_CoinImp_11
+  - first:
+      213: -2071115093249596451
+    second: Mob_CoinImp_12
+  - first:
+      213: 4748034437978264425
+    second: Mob_CoinImp_13
+  - first:
+      213: 7543384125280768272
+    second: Mob_CoinImp_14
+  - first:
+      213: -7371456094860847121
+    second: Mob_CoinImp_15
+  - first:
+      213: -8770989790149789554
+    second: Mob_CoinImp_16
+  - first:
+      213: 6488616816330261139
+    second: Mob_CoinImp_17
+  - first:
+      213: -8591706241411623808
+    second: Mob_CoinImp_18
+  - first:
+      213: -3293197945628476131
+    second: Mob_CoinImp_19
+  - first:
+      213: 7958764661466847696
+    second: Mob_CoinImp_20
+  - first:
+      213: -4301912890902023640
+    second: Mob_CoinImp_21
+  - first:
+      213: -6978845495684988661
+    second: Mob_CoinImp_22
+  - first:
+      213: 887125446566259863
+    second: Mob_CoinImp_23
+  - first:
+      213: -6437117374414140805
+    second: Mob_CoinImp_24
+  - first:
+      213: -3280669323424570038
+    second: Mob_CoinImp_25
+  - first:
+      213: -2787201740460168795
+    second: Mob_CoinImp_26
+  - first:
+      213: -9137986850281052646
+    second: Mob_CoinImp_27
+  - first:
+      213: 1528622563395988723
+    second: Mob_CoinImp_28
+  - first:
+      213: 2991307792034816044
+    second: Mob_CoinImp_29
+  - first:
+      213: 3244262194036498875
+    second: Mob_CoinImp_30
+  - first:
+      213: 8065147773594100264
+    second: Mob_CoinImp_31
+  - first:
+      213: -456841501459693216
+    second: Mob_CoinImp_32
+  - first:
+      213: -8747074773379961932
+    second: Mob_CoinImp_33
+  - first:
+      213: 5154304349335193519
+    second: Mob_CoinImp_34
+  - first:
+      213: -3138227956591518789
+    second: Mob_CoinImp_35
+  - first:
+      213: -3027630258187595419
+    second: Mob_CoinImp_36
+  - first:
+      213: -8212388901426020900
+    second: Mob_CoinImp_37
+  - first:
+      213: -5730328556588917837
+    second: Mob_CoinImp_38
+  - first:
+      213: -4346300409300287418
+    second: Mob_CoinImp_39
+  - first:
+      213: 5261458015701826414
+    second: Mob_CoinImp_40
+  - first:
+      213: -4930277399315703182
+    second: Mob_CoinImp_41
+  - first:
+      213: -3816808528687023895
+    second: Mob_CoinImp_42
+  - first:
+      213: 7578139111600734154
+    second: Mob_CoinImp_43
+  - first:
+      213: 514078362698123752
+    second: Mob_CoinImp_44
+  - first:
+      213: -6015856504526361048
+    second: Mob_CoinImp_45
+  - first:
+      213: 5453607527549032466
+    second: Mob_CoinImp_46
+  - first:
+      213: 8004609569487540805
+    second: Mob_CoinImp_47
+  - first:
+      213: -867339306703981712
+    second: Mob_CoinImp_48
+  - first:
+      213: -2988858780733845799
+    second: Mob_CoinImp_49
+  - first:
+      213: -6537060735641422290
+    second: Mob_CoinImp_50
+  - first:
+      213: 6357875481423622887
+    second: Mob_CoinImp_51
+  - first:
+      213: -7376238826680568628
+    second: Mob_CoinImp_52
+  - first:
+      213: -7256362302615019627
+    second: Mob_CoinImp_53
+  - first:
+      213: -778340376963345378
+    second: Mob_CoinImp_54
+  - first:
+      213: 1435744046969053910
+    second: Mob_CoinImp_55
+  - first:
+      213: 4742742899474609192
+    second: Mob_CoinImp_56
+  - first:
+      213: 1176961681708447000
+    second: Mob_CoinImp_57
+  - first:
+      213: 2535955621858471045
+    second: Mob_CoinImp_58
+  - first:
+      213: -8171595569628555816
+    second: Mob_CoinImp_59
+  - first:
+      213: 2168615669572424494
+    second: Mob_CoinImp_60
+  - first:
+      213: 3356360046365706876
+    second: Mob_CoinImp_61
+  - first:
+      213: 3085309280565418613
+    second: Mob_CoinImp_62
+  - first:
+      213: -1040575710357644831
+    second: Mob_CoinImp_63
+  - first:
+      213: 4406394372831980245
+    second: Mob_CoinImp_64
+  - first:
+      213: -1827528964620740978
+    second: Mob_CoinImp_65
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 240
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mob_CoinImp_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1348
+        width: 216
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80d8a6acb3dcb434e966cd3646de55af
+      internalID: 2124073201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 1348
+        width: 244
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 782c2b0b44249cf4087631e02835c237
+      internalID: 69668469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 1348
+        width: 230
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18a8223e9fc9a3b45ad60283b18a655b
+      internalID: -1982368682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 1348
+        width: 218
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7333e194a162ed24c976ab51a8ec7b35
+      internalID: 1440200455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Run_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1016
+        width: 264
+        height: 272
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e010e21fda34fea4f969f2dd7e22594d
+      internalID: 1879949735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Run_1
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1016
+        width: 244
+        height: 272
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49b90aa1a5b8b4e4ba8d37ea81ce81c4
+      internalID: 1189051025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Run_2
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 1016
+        width: 244
+        height: 272
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c4f536955100c24dbaec7a703d0c89d
+      internalID: -96084481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Run_3
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 1016
+        width: 240
+        height: 272
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d717025b27b42842a442bbd82f403be
+      internalID: 1306435908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Run_4
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 1016
+        width: 246
+        height: 272
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ca404ba31aad004f9365abbad683586
+      internalID: 10291538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Run_5
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 1016
+        width: 254
+        height: 272
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be6269533bfd04749b4857549642a589
+      internalID: -524618376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Run_6
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 1016
+        width: 256
+        height: 272
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18b9c8e2522fc4a4489ab19e6c1a5c01
+      internalID: 1595041498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Run_7
+      rect:
+        serializedVersion: 2
+        x: 2224
+        y: 1016
+        width: 234
+        height: 272
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 100bab770e6fda54ebdc113f4075b32b
+      internalID: -1814165553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 682
+        width: 222
+        height: 272
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a6bffe1d45f6fd4581ecf9f6e9392b2
+      internalID: 857622588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 682
+        width: 244
+        height: 272
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebb757f179942ff498466403f08fcbb7
+      internalID: -1210203413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 682
+        width: 278
+        height: 272
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 170de66fe1e62f1439c398c57aed3a8c
+      internalID: -1527302813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 682
+        width: 288
+        height: 272
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 220da2872f67c244db0c0e7ac06ef9dd
+      internalID: -246094947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 682
+        width: 288
+        height: 272
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7d2d91b5b4a4544eb9a4f7adef8396f
+      internalID: -1311403316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 682
+        width: 252
+        height: 272
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42dadcc38b9772941971e97dc998bd4f
+      internalID: -1903917291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 348
+        width: 254
+        height: 280
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04a7e770955ae174384eb2a64e75b7eb
+      internalID: -56467094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 348
+        width: 272
+        height: 280
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 943eb4256cb8de5448a5e78c3f45ac3c
+      internalID: 1191789892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 348
+        width: 280
+        height: 280
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f55f0067a12e3b3479a2b88a77c18f23
+      internalID: -775704499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 348
+        width: 228
+        height: 280
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a020fc401fb7e24439c030acd4cbca92
+      internalID: -1554316359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Death_0
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 6
+        width: 228
+        height: 280
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ce389b790f910b48a7cbb3812c5281c
+      internalID: 1063148978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Death_1
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 6
+        width: 264
+        height: 280
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35e38fdc4910f7f4a8ca9e1592dab3a4
+      internalID: -1283187776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Death_2
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 6
+        width: 264
+        height: 280
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 456d0b5544d24b041999a7a6b91cc524
+      internalID: 680186182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Death_3
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 6
+        width: 232
+        height: 280
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7457d2d8c3357824a97d2a3fd83db600
+      internalID: 1742785632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Death_4
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 6
+        width: 182
+        height: 280
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ad7f20fd6367a740aa31f881c0ec891
+      internalID: 1648920985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CoinImp_Death_5
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 6
+        width: 30
+        height: 280
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6142b5f63eee07642992fa5c5df15ffc
+      internalID: -1600352230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a395e8d398437fc4ab05deed81d07eb2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mob_CoinImp_0: 4535748911313704815
+      Mob_CoinImp_1: 5540903256989671975
+      Mob_CoinImp_10: -4204970654112788526
+      Mob_CoinImp_11: -5542448733641890423
+      Mob_CoinImp_12: -2071115093249596451
+      Mob_CoinImp_13: 4748034437978264425
+      Mob_CoinImp_14: 7543384125280768272
+      Mob_CoinImp_15: -7371456094860847121
+      Mob_CoinImp_16: -8770989790149789554
+      Mob_CoinImp_17: 6488616816330261139
+      Mob_CoinImp_18: -8591706241411623808
+      Mob_CoinImp_19: -3293197945628476131
+      Mob_CoinImp_2: 9132557206615736967
+      Mob_CoinImp_20: 7958764661466847696
+      Mob_CoinImp_21: -4301912890902023640
+      Mob_CoinImp_22: -6978845495684988661
+      Mob_CoinImp_23: 887125446566259863
+      Mob_CoinImp_24: -6437117374414140805
+      Mob_CoinImp_25: -3280669323424570038
+      Mob_CoinImp_26: -2787201740460168795
+      Mob_CoinImp_27: -9137986850281052646
+      Mob_CoinImp_28: 1528622563395988723
+      Mob_CoinImp_29: 2991307792034816044
+      Mob_CoinImp_3: -1368686704495190238
+      Mob_CoinImp_30: 3244262194036498875
+      Mob_CoinImp_31: 8065147773594100264
+      Mob_CoinImp_32: -456841501459693216
+      Mob_CoinImp_33: -8747074773379961932
+      Mob_CoinImp_34: 5154304349335193519
+      Mob_CoinImp_35: -3138227956591518789
+      Mob_CoinImp_36: -3027630258187595419
+      Mob_CoinImp_37: -8212388901426020900
+      Mob_CoinImp_38: -5730328556588917837
+      Mob_CoinImp_39: -4346300409300287418
+      Mob_CoinImp_4: -1200245593649454987
+      Mob_CoinImp_40: 5261458015701826414
+      Mob_CoinImp_41: -4930277399315703182
+      Mob_CoinImp_42: -3816808528687023895
+      Mob_CoinImp_43: 7578139111600734154
+      Mob_CoinImp_44: 514078362698123752
+      Mob_CoinImp_45: -6015856504526361048
+      Mob_CoinImp_46: 5453607527549032466
+      Mob_CoinImp_47: 8004609569487540805
+      Mob_CoinImp_48: -867339306703981712
+      Mob_CoinImp_49: -2988858780733845799
+      Mob_CoinImp_5: -8876931461307959851
+      Mob_CoinImp_50: -6537060735641422290
+      Mob_CoinImp_51: 6357875481423622887
+      Mob_CoinImp_52: -7376238826680568628
+      Mob_CoinImp_53: -7256362302615019627
+      Mob_CoinImp_54: -778340376963345378
+      Mob_CoinImp_55: 1435744046969053910
+      Mob_CoinImp_56: 4742742899474609192
+      Mob_CoinImp_57: 1176961681708447000
+      Mob_CoinImp_58: 2535955621858471045
+      Mob_CoinImp_59: -8171595569628555816
+      Mob_CoinImp_6: -5246975057347008210
+      Mob_CoinImp_60: 2168615669572424494
+      Mob_CoinImp_61: 3356360046365706876
+      Mob_CoinImp_62: 3085309280565418613
+      Mob_CoinImp_63: -1040575710357644831
+      Mob_CoinImp_64: 4406394372831980245
+      Mob_CoinImp_65: -1827528964620740978
+      Mob_CoinImp_7: -9163854603771096088
+      Mob_CoinImp_8: -9114036746735671194
+      Mob_CoinImp_9: -8519150226163017256
+      Mob_CoinImp_Attack_0: 857622588
+      Mob_CoinImp_Attack_1: -1210203413
+      Mob_CoinImp_Attack_2: -1527302813
+      Mob_CoinImp_Attack_3: -246094947
+      Mob_CoinImp_Attack_4: -1311403316
+      Mob_CoinImp_Attack_5: -1903917291
+      Mob_CoinImp_Death_0: 1063148978
+      Mob_CoinImp_Death_1: -1283187776
+      Mob_CoinImp_Death_2: 680186182
+      Mob_CoinImp_Death_3: 1742785632
+      Mob_CoinImp_Death_4: 1648920985
+      Mob_CoinImp_Death_5: -1600352230
+      Mob_CoinImp_Hurt_0: -56467094
+      Mob_CoinImp_Hurt_1: 1191789892
+      Mob_CoinImp_Hurt_2: -775704499
+      Mob_CoinImp_Hurt_3: -1554316359
+      Mob_CoinImp_Idle_0: 2124073201
+      Mob_CoinImp_Idle_1: 69668469
+      Mob_CoinImp_Idle_2: -1982368682
+      Mob_CoinImp_Idle_3: 1440200455
+      Mob_CoinImp_Run_0: 1879949735
+      Mob_CoinImp_Run_1: 1189051025
+      Mob_CoinImp_Run_2: -96084481
+      Mob_CoinImp_Run_3: 1306435908
+      Mob_CoinImp_Run_4: 10291538
+      Mob_CoinImp_Run_5: -524618376
+      Mob_CoinImp_Run_6: 1595041498
+      Mob_CoinImp_Run_7: -1814165553
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

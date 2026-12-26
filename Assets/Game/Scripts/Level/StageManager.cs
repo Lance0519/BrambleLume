@@ -16,11 +16,17 @@ namespace Bramblelume.Level
         public int starsEarned; // 1 to 3
         public bool starClear;
         public bool starGems;
-        public bool starNoDefeat;
+        public bool starFullMastery; // 100% enemies defeated + all 3 gems
+        public bool starNoDefeat;    // Legacy alias kept in sync with starFullMastery
         public int coinsCollected;
         public int gemsCollected;
+        public int defeatedEnemies;
+        public int totalEnemies;
+        public int deathsInRun;
         public int totalScore;
         public float completionTime;
+        public float bestTime;
+        public float parTimeSeconds;
     }
 
     /// <summary>
@@ -31,6 +37,43 @@ namespace Bramblelume.Level
     {
         public static StageManager Instance { get; private set; }
         public static event Action<StageManager> OnStageManagerReady;
+
+        // Persistent session state across death resets (timer never resets on death retry;
+        // clears only on Main Menu, Stage Select, Next Stage, Stage Complete, or manual Pause Restart)
+        private static int persistedTimerStageNumber = -1;
+        private static float persistedStageTimer = 0f;
+        private static int persistedStageDefeats = 0;
+        private static bool skipNextIntroBanner = false;
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        private static void ResetStaticRunState()
+        {
+            Instance = null;
+            OnStageManagerReady = null;
+            ResetPersistedRunState();
+        }
+
+        /// <summary>
+        /// Resets the cross-retry persistent stage timer and defeat counter (called when exiting to Menu,
+        /// loading another stage, completing a stage, or manually restarting from Pause).
+        /// </summary>
+        public static void ResetPersistedRunState()
+        {
+            persistedTimerStageNumber = -1;
+            persistedStageTimer = 0f;
+            persistedStageDefeats = 0;
+            skipNextIntroBanner = false;
+        }
+
+        /// <summary>
+        /// Returns true once if the next scene load was triggered by Retry / Restart and should skip the 2s intro banner.
+        /// </summary>
+        public static bool ConsumeSkipIntroBanner()
+        {
+            bool shouldSkip = skipNextIntroBanner;
+            skipNextIntroBanner = false;
+            return shouldSkip;
+        }
 
         [Header("Stage Configuration")]
         [Tooltip("Configuration asset for this stage.")]
@@ -56,7 +99,10 @@ namespace Bramblelume.Level
         private bool torchDropPendingRespawn = false;
         private Vector3 lastTorchOriginPosition;
         private readonly HashSet<Enemies.EnemyHealth> stageEnemies = new HashSet<Enemies.EnemyHealth>();
+        private readonly HashSet<Enemies.EnemyHealth> stageBosses = new HashSet<Enemies.EnemyHealth>();
         private readonly HashSet<Enemies.EnemyHealth> defeatedEnemies = new HashSet<Enemies.EnemyHealth>();
+        private bool stageHasBoss = false;
+        private readonly Dictionary<Enemies.EnemyHealth, Action<Core.DamageInfo>> enemyDeathHandlers = new Dictionary<Enemies.EnemyHealth, Action<Core.DamageInfo>>();
         private readonly RaycastHit2D[] safeGroundHits = new RaycastHit2D[4];
         private ContactFilter2D safeGroundFilter;
         private int hazardLayerMask = 0;
@@ -69,7 +115,10 @@ namespace Bramblelume.Level
         private int totalDefeatsInStage = 0;
         private int defeatsAtCurrentCheckpoint = 0;
         private float stageTimer = 0f;
+        private float resolvedKillFloorY = -10.5f;
         private bool isStageComplete = false;
+        private bool isPlayerDead = false;
+        private bool isSubscribedToPlayerDeath = false;
         private Coroutine respawnCoroutine;
 
         // Events
@@ -79,6 +128,7 @@ namespace Bramblelume.Level
         public event Action<bool> OnTorchStateChanged;
         public event Action<float> OnTorchPickedUpAtTime;
         public event Action<int> OnPlayerDefeatedCountChanged;
+        public event Action<int, int> OnEnemiesProgressChanged; // defeatedCount, totalCount
         public event Action<Checkpoint> OnCheckpointActivated;
         public event Action OnPlayerRespawned;
         public event Action<StageClearResults> OnStageCompleted;
@@ -90,12 +140,49 @@ namespace Bramblelume.Level
         public int Keys => keysCollected;
         public bool HasKey => keysCollected > 0;
         public bool HasTorch => hasTorch;
+        public bool HasDiedInStage => hasDiedInStage || totalDefeatsInStage > 0;
         public int TotalDefeats => totalDefeatsInStage;
         public bool RequireTorchToLightLantern => stageData == null || stageData.RequireTorchToLightLantern;
         public int TotalEnemiesInStage => stageEnemies.Count;
+        public int DefeatedEnemiesCount => defeatedEnemies.Count;
         public int RemainingEnemiesCount => Mathf.Max(0, stageEnemies.Count - defeatedEnemies.Count);
+        public bool AllEnemiesDefeated => stageEnemies.Count == 0 || defeatedEnemies.Count >= stageEnemies.Count;
+        public bool StageHasBoss => stageHasBoss;
+        public bool AllBossesDefeated
+        {
+            get
+            {
+                if (!stageHasBoss) return true;
+                foreach (Enemies.EnemyHealth boss in stageBosses)
+                {
+                    if (boss != null && !defeatedEnemies.Contains(boss))
+                    {
+                        return false;
+                    }
+                }
+                return true;
+            }
+        }
+
+        /// <summary>
+        /// Returns true when the given enemy is a stage boss or elite Warden gatekeeper.
+        /// </summary>
+        public static bool IsBossEnemy(Enemies.EnemyHealth enemy)
+        {
+            if (enemy == null) return false;
+            if (enemy.Data != null && enemy.Data.IsBoss) return true;
+            if (enemy.GetComponent<Enemies.EnemyKingSlimeBoss>() != null) return true;
+            if (enemy.GetComponent<Enemies.EnemyWarden>() != null) return true;
+            if (enemy.Data != null && !string.IsNullOrEmpty(enemy.Data.displayName) &&
+                enemy.Data.displayName.IndexOf("Warden", StringComparison.OrdinalIgnoreCase) >= 0)
+            {
+                return true;
+            }
+            return false;
+        }
         public float StageTimer => stageTimer;
         public bool IsComplete => isStageComplete;
+        public bool HasActiveCheckpoint => activeCheckpoint != null;
         public Vector3 ActiveRespawnPosition => activeRespawnPosition;
 
         private void Awake()
@@ -134,14 +221,53 @@ namespace Bramblelume.Level
             }
 
             InitGroundProbeFilter();
+
+            // Restore cumulative stage timer across death retries on the same stage
+            int resolvedStageNum = ResolveStageNumber(stageData);
+            if (persistedTimerStageNumber == resolvedStageNum)
+            {
+                stageTimer = Mathf.Max(0f, persistedStageTimer);
+                totalDefeatsInStage = Mathf.Max(0, persistedStageDefeats);
+            }
+            else
+            {
+                stageTimer = 0f;
+                totalDefeatsInStage = 0;
+                persistedTimerStageNumber = resolvedStageNum;
+                persistedStageTimer = 0f;
+                persistedStageDefeats = 0;
+            }
         }
 
         private void Start()
         {
+            EnsurePlayerDefeatedSubscription();
             RegisterStageEnemies();
+            ResolveKillFloorBoundary();
             if (stageData != null && !string.IsNullOrEmpty(stageData.MusicId))
             {
                 AudioManager.Instance?.NotifyStageMusicId(stageData.MusicId);
+            }
+        }
+
+        private void ResolveKillFloorBoundary()
+        {
+            float baseFloor = stageData != null ? stageData.KillFloorY : -10.5f;
+            float safeCeiling = initialSpawnPosition.y - 6.0f;
+            resolvedKillFloorY = Mathf.Min(baseFloor, safeCeiling);
+
+            // Also align with any placed KillZonePit collider so falling past it can never escape
+            Hazard[] hazards = FindObjectsByType<Hazard>(FindObjectsInactive.Exclude);
+            for (int i = 0; i < hazards.Length; i++)
+            {
+                if (hazards[i] == null) continue;
+                Collider2D col = hazards[i].GetComponent<Collider2D>();
+                if (col == null) continue;
+                if (hazards[i].gameObject.name.IndexOf("KillZone", StringComparison.OrdinalIgnoreCase) >= 0)
+                {
+                    float kzFailsafe = col.bounds.max.y - 1.5f;
+                    resolvedKillFloorY = Mathf.Max(resolvedKillFloorY, Mathf.Min(kzFailsafe, safeCeiling));
+                }
             }
         }
 
@@ -160,28 +286,94 @@ namespace Bramblelume.Level
 
         private void RegisterStageEnemies()
         {
+            UnregisterEnemyDeathListeners();
             stageEnemies.Clear();
+            stageBosses.Clear();
+            stageHasBoss = false;
             defeatedEnemies.Clear();
             Enemies.EnemyHealth[] enemies = FindObjectsByType<Enemies.EnemyHealth>(FindObjectsInactive.Include);
-            foreach (var enemy in enemies)
+            for (int i = 0; i < enemies.Length; i++)
             {
-                if (enemy != null)
+                Enemies.EnemyHealth enemy = enemies[i];
+                if (enemy == null) continue;
+
+                stageEnemies.Add(enemy);
+                if (IsBossEnemy(enemy))
                 {
-                    stageEnemies.Add(enemy);
+                    stageBosses.Add(enemy);
+                }
+                Enemies.EnemyHealth captured = enemy;
+                Action<Core.DamageInfo> handler = _ => RegisterEnemyDefeated(captured);
+                enemyDeathHandlers[captured] = handler;
+                captured.OnDied += handler;
+            }
+
+            stageHasBoss = stageBosses.Count > 0;
+            OnEnemiesProgressChanged?.Invoke(defeatedEnemies.Count, stageEnemies.Count);
+        }
+
+        private void UnregisterEnemyDeathListeners()
+        {
+            foreach (var kvp in enemyDeathHandlers)
+            {
+                if (kvp.Key != null)
+                {
+                    kvp.Key.OnDied -= kvp.Value;
+                }
+            }
+            enemyDeathHandlers.Clear();
+        }
+
+        private void RegisterEnemyDefeated(Enemies.EnemyHealth enemy)
+        {
+            if (enemy == null) return;
+            bool addedToTotal = stageEnemies.Add(enemy);
+            if (IsBossEnemy(enemy))
+            {
+                stageBosses.Add(enemy);
+                stageHasBoss = true;
+            }
+            bool addedDefeat = defeatedEnemies.Add(enemy);
+            if (addedToTotal || addedDefeat)
+            {
+                OnEnemiesProgressChanged?.Invoke(defeatedEnemies.Count, stageEnemies.Count);
+            }
+        }
+
+        private void OnDestroy()
+        {
+            UnregisterEnemyDeathListeners();
+            if (Instance == this)
+            {
+                Instance = null;
+            }
+        }
+
+        private void EnsurePlayerDefeatedSubscription()
+        {
+            if (isSubscribedToPlayerDeath) return;
+
+            if (player == null)
+            {
+                GameObject pObj = GameObject.FindWithTag("Player");
+                if (pObj != null) player = pObj.GetComponent<PlayerController>();
+            }
+
+            if (player != null)
+            {
+                var health = player.GetComponent<PlayerHealth>();
+                if (health != null)
+                {
+                    health.OnDefeated -= HandlePlayerDefeated;
+                    health.OnDefeated += HandlePlayerDefeated;
+                    isSubscribedToPlayerDeath = true;
                 }
             }
         }
 
         private void OnEnable()
         {
-            if (player != null)
-            {
-                var health = player.GetComponent<PlayerHealth>();
-                if (health != null)
-                {
-                    health.OnDefeated += HandlePlayerDefeated;
-                }
-            }
+            EnsurePlayerDefeatedSubscription();
         }
 
         private void OnDisable()
@@ -194,13 +386,21 @@ namespace Bramblelume.Level
                     health.OnDefeated -= HandlePlayerDefeated;
                 }
             }
+            isSubscribedToPlayerDeath = false;
         }
 
         private void Update()
         {
-            if (!isStageComplete)
+            if (!isStageComplete && !isPlayerDead)
             {
                 stageTimer += Time.deltaTime;
+
+                // Universal hard Y-floor failsafe: prevents infinite falling even if the hero exits
+                // a KillZone collider's horizontal bounds or tunnels past it at high velocity.
+                if (player != null && !player.IsRecoveringFromHazard && player.transform.position.y < resolvedKillFloorY)
+                {
+                    Hazard.TriggerKillZoneFall(player.gameObject, 1);
+                }
             }
         }
 
@@ -273,13 +473,32 @@ namespace Bramblelume.Level
 
             if (killedEnemy != null)
             {
-                stageEnemies.Add(killedEnemy);
-                defeatedEnemies.Add(killedEnemy);
+                RegisterEnemyDefeated(killedEnemy);
             }
 
             if (hasTorch || torchSpawnedInWorld || torchDropPendingRespawn)
             {
                 return false;
+            }
+
+            // Boss-stage rule: when a stage has a boss, normal mobs never drop the Sacred Torch.
+            // Players reach the pre-boss checkpoint and only the final boss guarantees the Torch drop.
+            if (stageHasBoss)
+            {
+                if (killedEnemy == null || !IsBossEnemy(killedEnemy))
+                {
+                    return false;
+                }
+                if (!AllBossesDefeated)
+                {
+                    return false;
+                }
+
+                safeDropPosition = ResolveSafeGroundPosition(enemyWorldPos, safeFallbackPos);
+                torchSpawnedInWorld = true;
+                lastTorchOriginPosition = safeDropPosition;
+                Debug.Log($"[StageManager] Boss Torch dropped at {safeDropPosition} (boss defeated).");
+                return true;
             }
 
             int total = Mathf.Max(1, stageEnemies.Count);
@@ -468,11 +687,19 @@ namespace Bramblelume.Level
         /// </summary>
         public void HandlePlayerDefeated()
         {
-            if (isStageComplete) return;
+            if (isStageComplete || isPlayerDead) return;
 
+            isPlayerDead = true;
             hasDiedInStage = true;
             totalDefeatsInStage++;
             defeatsAtCurrentCheckpoint++;
+            Bramblelume.Save.SaveManager.Instance?.IncrementTotalDeaths();
+
+            // Persist cumulative stage timer & defeat count immediately for death retries
+            persistedTimerStageNumber = ResolveStageNumber(stageData);
+            persistedStageTimer = stageTimer;
+            persistedStageDefeats = totalDefeatsInStage;
+
             OnPlayerDefeatedCountChanged?.Invoke(totalDefeatsInStage);
 
             // Respawn at active pre-boss checkpoint if activated (Stage 5), otherwise return to PlayerStart
@@ -507,7 +734,9 @@ namespace Bramblelume.Level
         }
 
         /// <summary>
-        /// Explicitly triggers immediate player respawn (e.g. from Defeated UI panel).
+        /// Explicitly triggers player retry after defeat:
+        /// - Stage 5 with Pre-Boss Checkpoint active: retries cleanly from the boss door (keeps timer & pre-checkpoint progress).
+        /// - Stages 1-4 (or Stage 5 before checkpoint): performs a True One-Life full stage reset while keeping the stage timer running.
         /// </summary>
         public void RespawnPlayerImmediately()
         {
@@ -517,11 +746,60 @@ namespace Bramblelume.Level
                 StopCoroutine(respawnCoroutine);
                 respawnCoroutine = null;
             }
+
+            if (activeCheckpoint != null)
+            {
+                ExecuteDefeatRespawn();
+            }
+            else
+            {
+                RetryStageKeepingTimer();
+            }
+        }
+
+        /// <summary>
+        /// Reloads the current stage cleanly for a True One-Life Run retry while keeping the cumulative stage timer running
+        /// and skipping the 2s stage intro banner.
+        /// </summary>
+        public void RetryStageKeepingTimer()
+        {
+            Time.timeScale = 1f;
+            CameraFollow.Instance?.CancelHitStop();
+
+            persistedTimerStageNumber = ResolveStageNumber(stageData);
+            persistedStageTimer = stageTimer;
+            persistedStageDefeats = totalDefeatsInStage;
+            skipNextIntroBanner = true;
+
+            ReloadActiveSceneSafe();
+        }
+
+        /// <summary>
+        /// Restarts the player cleanly at their active checkpoint (Stage 5 Pre-Boss Checkpoint)
+        /// from the Pause Menu, refilling hearts & orbs and resetting uncompleted boss/arena chambers.
+        /// Returns false if no checkpoint has been activated yet.
+        /// </summary>
+        public bool RestartFromCheckpoint()
+        {
+            if (activeCheckpoint == null) return false;
+
+            Time.timeScale = 1f;
+            if (respawnCoroutine != null)
+            {
+                StopCoroutine(respawnCoroutine);
+                respawnCoroutine = null;
+            }
+
+            activeRespawnPosition = activeCheckpoint.RespawnPosition;
             ExecuteDefeatRespawn();
+            AudioManager.Instance?.PlayHeal();
+            return true;
         }
 
         private void ExecuteDefeatRespawn()
         {
+            isPlayerDead = false;
+
             if (torchDropPendingRespawn)
             {
                 torchDropPendingRespawn = false;
@@ -550,12 +828,15 @@ namespace Bramblelume.Level
         }
 
         /// <summary>
-        /// Restarts the current stage scene and resets time scale.
+        /// Restarts the current stage scene cleanly from 00:00 (used by Pause Restart, Stage 5 full restart, and Stage Complete Retry).
         /// </summary>
         public void RestartStage()
         {
             Time.timeScale = 1f;
-            UnityEngine.SceneManagement.SceneManager.LoadScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex);
+            CameraFollow.Instance?.CancelHitStop();
+            ResetPersistedRunState();
+            skipNextIntroBanner = true;
+            ReloadActiveSceneSafe();
         }
 
         /// <summary>
@@ -575,7 +856,7 @@ namespace Bramblelume.Level
             string sceneName = UnityEngine.SceneManagement.SceneManager.GetActiveScene().name;
             if (!string.IsNullOrEmpty(sceneName) && sceneName.StartsWith("Stage_"))
             {
-                if (int.TryParse(sceneName.Substring(6), out int parsed) && parsed >= 1 && parsed <= 5)
+                if (int.TryParse(sceneName.Substring(6), out int parsed) && parsed >= 1 && parsed <= 10)
                 {
                     return parsed;
                 }
@@ -584,20 +865,56 @@ namespace Bramblelume.Level
             return 1;
         }
 
+        private static void ReloadActiveSceneSafe()
+        {
+            var activeScene = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+            if (activeScene.buildIndex >= 0)
+            {
+                UnityEngine.SceneManagement.SceneManager.LoadScene(activeScene.buildIndex);
+                return;
+            }
+#if UNITY_EDITOR
+            if (!string.IsNullOrEmpty(activeScene.path))
+            {
+                UnityEditor.SceneManagement.EditorSceneManager.LoadSceneInPlayMode(
+                    activeScene.path,
+                    new UnityEngine.SceneManagement.LoadSceneParameters(UnityEngine.SceneManagement.LoadSceneMode.Single));
+                return;
+            }
+#endif
+            UnityEngine.SceneManagement.SceneManager.LoadScene(activeScene.name);
+        }
+
         public void CompleteStage()
         {
             if (isStageComplete) return;
             isStageComplete = true;
 
-            // Calculate stars (Concept 2.7: Clear, All 3 Gems, No Defeat)
+            // Calculate stars (True One-Life Run rules: Clear, All 3 Gems, Full Mastery = 100% Enemies + All 3 Gems)
             bool star1 = true;
             bool star2 = (gemsCount >= 3);
-            bool star3 = !hasDiedInStage;
+            bool star3 = star2 && AllEnemiesDefeated;
 
             int starCount = (star1 ? 1 : 0) + (star2 ? 1 : 0) + (star3 ? 1 : 0);
 
-            // Calculate display score: Coin 10, Gem 100, No-Damage Bonus 100 (Concept 2.7)
-            int totalScore = (coinsCollected * 10) + (gemsCount * 100) + (!hasDiedInStage ? 100 : 0);
+            // Calculate display score: Coin 10, Gem 100, Enemy 25, Full Mastery Bonus 100
+            int totalScore = (coinsCollected * 10) + (gemsCount * 100) + (defeatedEnemies.Count * 25) + (star3 ? 100 : 0);
+
+            // Clear cross-retry timer so subsequent replays or stages begin at 00:00
+            int runDeaths = totalDefeatsInStage;
+            ResetPersistedRunState();
+
+            float bestTime = stageTimer;
+            Bramblelume.Save.SaveManager saveManager = Bramblelume.Save.SaveManager.Instance;
+            if (saveManager != null)
+            {
+                bestTime = saveManager.SaveStageResult(
+                    ResolveStageNumber(stageData), starCount, totalScore, coinsCollected, stageTimer);
+                if (ResolveStageNumber(stageData) < 5)
+                {
+                    saveManager.UnlockStage(ResolveStageNumber(stageData) + 1);
+                }
+            }
 
             StageClearResults results = new StageClearResults
             {
@@ -605,40 +922,90 @@ namespace Bramblelume.Level
                 starsEarned = starCount,
                 starClear = star1,
                 starGems = star2,
+                starFullMastery = star3,
                 starNoDefeat = star3,
                 coinsCollected = coinsCollected,
                 gemsCollected = gemsCount,
+                defeatedEnemies = defeatedEnemies.Count,
+                totalEnemies = stageEnemies.Count,
+                deathsInRun = runDeaths,
                 totalScore = totalScore,
-                completionTime = stageTimer
+                completionTime = stageTimer,
+                bestTime = bestTime,
+                parTimeSeconds = stageData != null ? stageData.ParTimeSeconds : 0f
             };
-
-            if (Bramblelume.Save.SaveManager.Instance != null)
-            {
-                Bramblelume.Save.SaveManager.Instance.SaveStageResult(results.stageNumber, results.starsEarned, results.totalScore, results.coinsCollected);
-                if (results.stageNumber < 5)
-                {
-                    Bramblelume.Save.SaveManager.Instance.UnlockStage(results.stageNumber + 1);
-                }
-            }
 
             OnStageCompleted?.Invoke(results);
             AudioManager.Instance?.PlayStageComplete(results.stageNumber >= 5);
-            Debug.Log($"[StageManager] STAGE COMPLETE! Stars: {starCount}/3 (Clear:{star1}, Gems:{star2}, NoDefeat:{star3}). Score: {totalScore}");
+            Debug.Log($"[StageManager] STAGE COMPLETE! Stars: {starCount}/3 (Clear:{star1}, Gems:{star2}, FullMastery:{star3}, Foes:{defeatedEnemies.Count}/{stageEnemies.Count}). Score: {totalScore}");
         }
 
         private void RespawnCheckpointEnemies()
         {
+            // Stage 5 Pre-Boss Checkpoint: ONLY reset uncompleted boss/arena enemies (and any non-completed foe ahead of the checkpoint).
+            // Enemies defeated before the checkpoint remain defeated so 100% enemy mastery stays intact across King Slime retries.
+            if (activeCheckpoint != null)
+            {
+                HashSet<Enemies.EnemyHealth> enemiesToReset = new HashSet<Enemies.EnemyHealth>();
+                HashSet<Enemies.EnemyHealth> completedArenaEnemies = new HashSet<Enemies.EnemyHealth>();
+
+                ArenaBarrier[] arenas = FindObjectsByType<ArenaBarrier>(FindObjectsInactive.Include);
+                for (int i = 0; i < arenas.Length; i++)
+                {
+                    ArenaBarrier arena = arenas[i];
+                    if (arena == null || arena.TrackedEnemies == null) continue;
+
+                    for (int j = 0; j < arena.TrackedEnemies.Count; j++)
+                    {
+                        Enemies.EnemyHealth tracked = arena.TrackedEnemies[j];
+                        if (tracked == null) continue;
+
+                        if (arena.IsCompleted)
+                        {
+                            completedArenaEnemies.Add(tracked);
+                        }
+                        else
+                        {
+                            enemiesToReset.Add(tracked);
+                        }
+                    }
+                }
+
+                float checkpointThresholdX = activeCheckpoint.transform.position.x - 1.0f;
+                var allEnemies = FindObjectsByType<Enemies.EnemyBase>(FindObjectsInactive.Include);
+                for (int i = 0; i < allEnemies.Length; i++)
+                {
+                    Enemies.EnemyBase eb = allEnemies[i];
+                    if (eb == null) continue;
+                    Enemies.EnemyHealth eh = eb.EnemyHealthComponent != null ? eb.EnemyHealthComponent : eb.GetComponent<Enemies.EnemyHealth>();
+                    if (eh != null && completedArenaEnemies.Contains(eh)) continue;
+
+                    bool shouldReset = (eh != null && enemiesToReset.Contains(eh)) || eb.SpawnPosition.x >= checkpointThresholdX;
+                    if (!shouldReset) continue;
+
+                    if (eh != null)
+                    {
+                        defeatedEnemies.Remove(eh);
+                    }
+                    eb.RespawnIfDefeated();
+                }
+
+                OnEnemiesProgressChanged?.Invoke(defeatedEnemies.Count, stageEnemies.Count);
+                return;
+            }
+
+            // Fallback (HUD-less debug scene without checkpoint): respawn all enemies
             if (!hasTorch && !torchSpawnedInWorld)
             {
                 defeatedEnemies.Clear();
             }
 
-            // Find all enemies in the scene and reset alive states
-            var enemies = FindObjectsByType<Enemies.EnemyBase>();
-            foreach (var enemy in enemies)
+            var enemies = FindObjectsByType<Enemies.EnemyBase>(FindObjectsInactive.Include);
+            for (int i = 0; i < enemies.Length; i++)
             {
-                enemy.RespawnIfDefeated();
+                enemies[i].RespawnIfDefeated();
             }
+            OnEnemiesProgressChanged?.Invoke(defeatedEnemies.Count, stageEnemies.Count);
         }
     }
 }

@@ -1,0 +1,1190 @@
+fileFormatVersion: 2
+guid: 6db3a4e76dc9cc847abd04161b06e73c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2048659318279958264
+    second: Boss_DireBeastRat_0
+  - first:
+      213: 2443734379266108220
+    second: Boss_DireBeastRat_1
+  - first:
+      213: -4180427717142681131
+    second: Boss_DireBeastRat_2
+  - first:
+      213: 128753934976725498
+    second: Boss_DireBeastRat_3
+  - first:
+      213: 4309631773260412919
+    second: Boss_DireBeastRat_4
+  - first:
+      213: -1101249498942789376
+    second: Boss_DireBeastRat_5
+  - first:
+      213: 481722404466695119
+    second: Boss_DireBeastRat_6
+  - first:
+      213: -8001201879826653108
+    second: Boss_DireBeastRat_7
+  - first:
+      213: 8300925773434631745
+    second: Boss_DireBeastRat_8
+  - first:
+      213: -9194126153455567014
+    second: Boss_DireBeastRat_9
+  - first:
+      213: 1838520942697919493
+    second: Boss_DireBeastRat_10
+  - first:
+      213: 4541478516396833220
+    second: Boss_DireBeastRat_11
+  - first:
+      213: -8557286625503106865
+    second: Boss_DireBeastRat_12
+  - first:
+      213: 8872423439505358761
+    second: Boss_DireBeastRat_13
+  - first:
+      213: -8851483923135797714
+    second: Boss_DireBeastRat_14
+  - first:
+      213: -6652439300810041936
+    second: Boss_DireBeastRat_15
+  - first:
+      213: 1735524630761504658
+    second: Boss_DireBeastRat_16
+  - first:
+      213: 7296616532961755593
+    second: Boss_DireBeastRat_17
+  - first:
+      213: 2073289110205562087
+    second: Boss_DireBeastRat_18
+  - first:
+      213: -5333006651806058246
+    second: Boss_DireBeastRat_19
+  - first:
+      213: -7704267239713406902
+    second: Boss_DireBeastRat_20
+  - first:
+      213: -8439591406056101847
+    second: Boss_DireBeastRat_21
+  - first:
+      213: 3259189540220664612
+    second: Boss_DireBeastRat_22
+  - first:
+      213: 1391549772470858383
+    second: Boss_DireBeastRat_23
+  - first:
+      213: 3025775533604205402
+    second: Boss_DireBeastRat_24
+  - first:
+      213: 3741205343403771425
+    second: Boss_DireBeastRat_25
+  - first:
+      213: -6469329259882587513
+    second: Boss_DireBeastRat_26
+  - first:
+      213: 8908252155690816033
+    second: Boss_DireBeastRat_27
+  - first:
+      213: -347167744788825461
+    second: Boss_DireBeastRat_28
+  - first:
+      213: -981673965855728264
+    second: Boss_DireBeastRat_29
+  - first:
+      213: 3205920951387009118
+    second: Boss_DireBeastRat_30
+  - first:
+      213: 5600732781604122005
+    second: Boss_DireBeastRat_31
+  - first:
+      213: -5921468181191950555
+    second: Boss_DireBeastRat_32
+  - first:
+      213: 4894619568461158170
+    second: Boss_DireBeastRat_33
+  - first:
+      213: 3544284625884601268
+    second: Boss_DireBeastRat_34
+  - first:
+      213: 4556829671065957575
+    second: Boss_DireBeastRat_35
+  - first:
+      213: 7904371660086256911
+    second: Boss_DireBeastRat_36
+  - first:
+      213: 8110526694409249275
+    second: Boss_DireBeastRat_37
+  - first:
+      213: -7224894071574907490
+    second: Boss_DireBeastRat_38
+  - first:
+      213: 5765418514184950694
+    second: Boss_DireBeastRat_39
+  - first:
+      213: -7273154094988577810
+    second: Boss_DireBeastRat_40
+  - first:
+      213: -8753752684984033359
+    second: Boss_DireBeastRat_41
+  - first:
+      213: -7012247801351558528
+    second: Boss_DireBeastRat_42
+  - first:
+      213: 4586215295306427626
+    second: Boss_DireBeastRat_43
+  - first:
+      213: 2385091951191827397
+    second: Boss_DireBeastRat_44
+  - first:
+      213: -1033595340494076013
+    second: Boss_DireBeastRat_45
+  - first:
+      213: 1123728945077793426
+    second: Boss_DireBeastRat_46
+  - first:
+      213: -2360715888967954306
+    second: Boss_DireBeastRat_47
+  - first:
+      213: -4115748934689776488
+    second: Boss_DireBeastRat_48
+  - first:
+      213: -2200707561721680230
+    second: Boss_DireBeastRat_49
+  - first:
+      213: -6264738551854677149
+    second: Boss_DireBeastRat_50
+  - first:
+      213: 4771746510625863388
+    second: Boss_DireBeastRat_51
+  - first:
+      213: -7330876296394283777
+    second: Boss_DireBeastRat_52
+  - first:
+      213: -1726089999256232348
+    second: Boss_DireBeastRat_53
+  - first:
+      213: 3667253956847607773
+    second: Boss_DireBeastRat_54
+  - first:
+      213: -2782475595411634639
+    second: Boss_DireBeastRat_55
+  - first:
+      213: -4323026450937927609
+    second: Boss_DireBeastRat_56
+  - first:
+      213: 885382718541488368
+    second: Boss_DireBeastRat_57
+  - first:
+      213: -1504228957154887041
+    second: Boss_DireBeastRat_58
+  - first:
+      213: 3086199084930676671
+    second: Boss_DireBeastRat_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 210
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1160
+        width: 318
+        height: 228
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 249b8c79bfeaec1448b4ff2e030c5013
+      internalID: 275651749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1160
+        width: 312
+        height: 228
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18f1863e2168fa049a29335df9884d43
+      internalID: -1015359507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 1160
+        width: 334
+        height: 228
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 160b2a0bfd342994186b18918fd809b0
+      internalID: 157651831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1160
+        width: 322
+        height: 228
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 426a4029e68859940b581f68e0baad1a
+      internalID: -385285164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Idle_4
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1160
+        width: 322
+        height: 228
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06866213157e6ff448820aa82d9c70c1
+      internalID: -3494153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Idle_5
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 1160
+        width: 314
+        height: 228
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af914b7284861934ca9e7db5742f08f0
+      internalID: 1798865601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Run_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 898
+        width: 332
+        height: 166
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f3c3d7eecd57a045a5063056236ca1d
+      internalID: 1216247494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Run_1
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 898
+        width: 348
+        height: 166
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74bcd60f188ee724e81fae73521d7b42
+      internalID: 102552969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Run_2
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 898
+        width: 344
+        height: 166
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daaa1e7a2bc535944aeb74564d7ceb12
+      internalID: -840701301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Run_3
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 898
+        width: 328
+        height: 166
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d9319b89fcdced439ea305b21ca5a22
+      internalID: -779490160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Run_4
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 898
+        width: 350
+        height: 166
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 350313f14bb59ab4fa7297f923891c15
+      internalID: -1567848358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Run_5
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 898
+        width: 346
+        height: 166
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36bf992dba26c8a479986d38d051c16e
+      internalID: -664360670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Run_6
+      rect:
+        serializedVersion: 2
+        x: 2164
+        y: 898
+        width: 348
+        height: 166
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5613f46658396354c87abc221d285177
+      internalID: 1471646889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 590
+        width: 274
+        height: 248
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f160b05c87bdfad45b452963baad348c
+      internalID: -670503111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 590
+        width: 274
+        height: 248
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61458d3d780b47748b57c0d3b5f0aad9
+      internalID: -2039209726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 590
+        width: 274
+        height: 248
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cff01fdb86a03304285aa78713b34156
+      internalID: -1372442385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 590
+        width: 256
+        height: 248
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77ba8e6d7b42dfc4cad5ad99bdf30c04
+      internalID: -1759640837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 590
+        width: 274
+        height: 248
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a971c943d70096148af8275bd7bb7ee4
+      internalID: -2035916110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 590
+        width: 274
+        height: 248
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8975f8576d83aaa498e05a794d060309
+      internalID: 655607495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Attack_6
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 590
+        width: 276
+        height: 248
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87679da9ec0516d46aa3e213b050ddbe
+      internalID: 478235155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Attack_7
+      rect:
+        serializedVersion: 2
+        x: 2028
+        y: 590
+        width: 268
+        height: 248
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b09292b27a14ce6439789ac756d3fe25
+      internalID: -2024489798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Attack_8
+      rect:
+        serializedVersion: 2
+        x: 2316
+        y: 590
+        width: 266
+        height: 248
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce11140750786694a9ba8f9bfaaf2980
+      internalID: 1230017180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Attack_9
+      rect:
+        serializedVersion: 2
+        x: 2608
+        y: 590
+        width: 264
+        height: 248
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6ceb4154fabf0f4e8128255126b5f7b
+      internalID: -399873521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 304
+        width: 254
+        height: 236
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af7e746a50985f544853eb0d7b8c4458
+      internalID: 915470644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 304
+        width: 250
+        height: 236
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52430b93efe96a640a386c446be70bbc
+      internalID: -342725727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 304
+        width: 276
+        height: 236
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2c4ff71342006944b551c1297ce330e
+      internalID: -1219875257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 304
+        width: 278
+        height: 236
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de7fa4304b1dae441a0f052613aaede8
+      internalID: -1865316887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Death_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 12
+        width: 292
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91e0daca80c46694eaeb0b660ed56a82
+      internalID: 236050683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Death_1
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 12
+        width: 322
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb9ca10fd2a43e640990bf3caceac6ff
+      internalID: 1057136440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Death_2
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 12
+        width: 326
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e97a20aea6ce3f4e9ae8bea27c43480
+      internalID: 1499823869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Death_3
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 12
+        width: 330
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 469d98e9f88abd14ca9e8c9532cc48a0
+      internalID: 2114304500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Death_4
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 12
+        width: 310
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1b3dd29822fcb342a2f5d1abfaed81d
+      internalID: -2045630427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Death_5
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 12
+        width: 286
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e34d171591668043aaa0270ccf5bdd9
+      internalID: -1805720643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Death_6
+      rect:
+        serializedVersion: 2
+        x: 2236
+        y: 12
+        width: 110
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e3174cc02bf02245a6ca01177c00339
+      internalID: 473387902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DireBeastRat_Death_7
+      rect:
+        serializedVersion: 2
+        x: 2356
+        y: 12
+        width: 88
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9b2d3dd86a8d3e4781d8f5603809783
+      internalID: 2080884161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f81a345966237be4582bd7f2566ee3b1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_DireBeastRat_0: 2048659318279958264
+      Boss_DireBeastRat_1: 2443734379266108220
+      Boss_DireBeastRat_10: 1838520942697919493
+      Boss_DireBeastRat_11: 4541478516396833220
+      Boss_DireBeastRat_12: -8557286625503106865
+      Boss_DireBeastRat_13: 8872423439505358761
+      Boss_DireBeastRat_14: -8851483923135797714
+      Boss_DireBeastRat_15: -6652439300810041936
+      Boss_DireBeastRat_16: 1735524630761504658
+      Boss_DireBeastRat_17: 7296616532961755593
+      Boss_DireBeastRat_18: 2073289110205562087
+      Boss_DireBeastRat_19: -5333006651806058246
+      Boss_DireBeastRat_2: -4180427717142681131
+      Boss_DireBeastRat_20: -7704267239713406902
+      Boss_DireBeastRat_21: -8439591406056101847
+      Boss_DireBeastRat_22: 3259189540220664612
+      Boss_DireBeastRat_23: 1391549772470858383
+      Boss_DireBeastRat_24: 3025775533604205402
+      Boss_DireBeastRat_25: 3741205343403771425
+      Boss_DireBeastRat_26: -6469329259882587513
+      Boss_DireBeastRat_27: 8908252155690816033
+      Boss_DireBeastRat_28: -347167744788825461
+      Boss_DireBeastRat_29: -981673965855728264
+      Boss_DireBeastRat_3: 128753934976725498
+      Boss_DireBeastRat_30: 3205920951387009118
+      Boss_DireBeastRat_31: 5600732781604122005
+      Boss_DireBeastRat_32: -5921468181191950555
+      Boss_DireBeastRat_33: 4894619568461158170
+      Boss_DireBeastRat_34: 3544284625884601268
+      Boss_DireBeastRat_35: 4556829671065957575
+      Boss_DireBeastRat_36: 7904371660086256911
+      Boss_DireBeastRat_37: 8110526694409249275
+      Boss_DireBeastRat_38: -7224894071574907490
+      Boss_DireBeastRat_39: 5765418514184950694
+      Boss_DireBeastRat_4: 4309631773260412919
+      Boss_DireBeastRat_40: -7273154094988577810
+      Boss_DireBeastRat_41: -8753752684984033359
+      Boss_DireBeastRat_42: -7012247801351558528
+      Boss_DireBeastRat_43: 4586215295306427626
+      Boss_DireBeastRat_44: 2385091951191827397
+      Boss_DireBeastRat_45: -1033595340494076013
+      Boss_DireBeastRat_46: 1123728945077793426
+      Boss_DireBeastRat_47: -2360715888967954306
+      Boss_DireBeastRat_48: -4115748934689776488
+      Boss_DireBeastRat_49: -2200707561721680230
+      Boss_DireBeastRat_5: -1101249498942789376
+      Boss_DireBeastRat_50: -6264738551854677149
+      Boss_DireBeastRat_51: 4771746510625863388
+      Boss_DireBeastRat_52: -7330876296394283777
+      Boss_DireBeastRat_53: -1726089999256232348
+      Boss_DireBeastRat_54: 3667253956847607773
+      Boss_DireBeastRat_55: -2782475595411634639
+      Boss_DireBeastRat_56: -4323026450937927609
+      Boss_DireBeastRat_57: 885382718541488368
+      Boss_DireBeastRat_58: -1504228957154887041
+      Boss_DireBeastRat_59: 3086199084930676671
+      Boss_DireBeastRat_6: 481722404466695119
+      Boss_DireBeastRat_7: -8001201879826653108
+      Boss_DireBeastRat_8: 8300925773434631745
+      Boss_DireBeastRat_9: -9194126153455567014
+      Boss_DireBeastRat_Attack_0: -670503111
+      Boss_DireBeastRat_Attack_1: -2039209726
+      Boss_DireBeastRat_Attack_2: -1372442385
+      Boss_DireBeastRat_Attack_3: -1759640837
+      Boss_DireBeastRat_Attack_4: -2035916110
+      Boss_DireBeastRat_Attack_5: 655607495
+      Boss_DireBeastRat_Attack_6: 478235155
+      Boss_DireBeastRat_Attack_7: -2024489798
+      Boss_DireBeastRat_Attack_8: 1230017180
+      Boss_DireBeastRat_Attack_9: -399873521
+      Boss_DireBeastRat_Death_0: 236050683
+      Boss_DireBeastRat_Death_1: 1057136440
+      Boss_DireBeastRat_Death_2: 1499823869
+      Boss_DireBeastRat_Death_3: 2114304500
+      Boss_DireBeastRat_Death_4: -2045630427
+      Boss_DireBeastRat_Death_5: -1805720643
+      Boss_DireBeastRat_Death_6: 473387902
+      Boss_DireBeastRat_Death_7: 2080884161
+      Boss_DireBeastRat_Hurt_0: 915470644
+      Boss_DireBeastRat_Hurt_1: -342725727
+      Boss_DireBeastRat_Hurt_2: -1219875257
+      Boss_DireBeastRat_Hurt_3: -1865316887
+      Boss_DireBeastRat_Idle_0: 275651749
+      Boss_DireBeastRat_Idle_1: -1015359507
+      Boss_DireBeastRat_Idle_2: 157651831
+      Boss_DireBeastRat_Idle_3: -385285164
+      Boss_DireBeastRat_Idle_4: -3494153
+      Boss_DireBeastRat_Idle_5: 1798865601
+      Boss_DireBeastRat_Run_0: 1216247494
+      Boss_DireBeastRat_Run_1: 102552969
+      Boss_DireBeastRat_Run_2: -840701301
+      Boss_DireBeastRat_Run_3: -779490160
+      Boss_DireBeastRat_Run_4: -1567848358
+      Boss_DireBeastRat_Run_5: -664360670
+      Boss_DireBeastRat_Run_6: 1471646889
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

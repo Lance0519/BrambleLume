@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using Bramblelume.Audio;
+using Bramblelume.Core;
 using Bramblelume.Save;
 using TMPro;
 using UnityEngine;
@@ -26,6 +27,7 @@ namespace Bramblelume.UI
             StageSelect,
             Settings,
             HowToPlay,
+            ItemsGuide,
             Credits,
             GameComplete
         }
@@ -35,9 +37,13 @@ namespace Bramblelume.UI
         [SerializeField] private GameObject panelStageSelect;
         [SerializeField] private GameObject panelSettings;
         [SerializeField] private GameObject panelHowToPlay;
+        [SerializeField] private GameObject panelItemsGuide;
         [SerializeField] private GameObject panelCredits;
         [SerializeField] private GameObject panelGameComplete;
         [SerializeField] private GameObject panelConfirmDialog;
+
+        [Header("Main Menu Footer")]
+        [SerializeField] private TextMeshProUGUI footerVersionText;
 
         [Header("Game Complete (P13) Elements")]
         [SerializeField] private TextMeshProUGUI gameCompleteSummaryText;
@@ -72,6 +78,12 @@ namespace Bramblelume.UI
         [SerializeField] private Button musicNextBtn;
         [SerializeField] private TextMeshProUGUI musicTrackValueText;
 
+        public const string FirstRunDojoShownPrefKey = "Bramblelume_FirstRunDojoShown";
+
+        [Header("First-Run Onboarding")]
+        [Tooltip("Automatically redirects first-time installs (no saved progress) into HowToPlay to learn the mechanics.")]
+        [SerializeField] private bool redirectFirstInstallToHowToPlay = true;
+
         private ScreenPanel currentScreen = ScreenPanel.MainMenu;
         private readonly Stack<ScreenPanel> backStack = new Stack<ScreenPanel>();
         private Action onConfirmAction;
@@ -86,8 +98,18 @@ namespace Bramblelume.UI
 
         private void Start()
         {
+            if (ShouldRedirectFirstInstallToHowToPlay())
+            {
+                PlayerPrefs.SetInt(FirstRunDojoShownPrefKey, 1);
+                PlayerPrefs.Save();
+                Debug.Log("[ScreenRouter] First-time install detected -> redirecting to 'HowToPlay' training dojo.");
+                ShowHowToPlay();
+                return;
+            }
+
             SanitizeAllUIRaycasts();
             ShowMainMenu(false);
+            RefreshVersionFooter();
             WireAllButtons();
             WireSettingsListeners();
             RefreshStageSelectData();
@@ -112,6 +134,27 @@ namespace Bramblelume.UI
                 PlayerPrefs.Save();
                 ShowStageSelect();
             }
+        }
+
+        private bool ShouldRedirectFirstInstallToHowToPlay()
+        {
+            if (!redirectFirstInstallToHowToPlay) return false;
+            if (PlayerPrefs.GetInt(FirstRunDojoShownPrefKey, 0) == 1) return false;
+            if (PlayerPrefs.GetInt("Bramblelume_ShowGameCompleteOnMenu", 0) == 1) return false;
+            if (PlayerPrefs.GetInt("Bramblelume_ShowStageSelectOnMenu", 0) == 1) return false;
+
+            if (SaveManager.Instance != null &&
+                (SaveManager.Instance.UnlockedStages > 1 ||
+                 SaveManager.Instance.TotalStars > 0 ||
+                 SaveManager.Instance.TotalCoins > 0 ||
+                 SaveManager.Instance.TotalDeaths > 0))
+            {
+                PlayerPrefs.SetInt(FirstRunDojoShownPrefKey, 1);
+                PlayerPrefs.Save();
+                return false;
+            }
+
+            return Application.CanStreamedLevelBeLoaded("HowToPlay");
         }
 
         private void OnDestroy()
@@ -184,6 +227,17 @@ namespace Bramblelume.UI
             }
         }
 
+        public void ShowItemsGuide()
+        {
+            if (panelItemsGuide != null)
+            {
+                backStack.Push(currentScreen);
+                SwitchPanel(ScreenPanel.ItemsGuide);
+                ItemsAndSymbolsGuideModal modal = panelItemsGuide.GetComponent<ItemsAndSymbolsGuideModal>();
+                if (modal != null) modal.SwitchTab(ItemsAndSymbolsGuideModal.GuideTab.Items);
+            }
+        }
+
         public void ShowCredits()
         {
             backStack.Push(currentScreen);
@@ -191,7 +245,7 @@ namespace Bramblelume.UI
         }
 
         /// <summary>
-        /// Displays P13 Game Complete celebration screen after clearing Stage 5 (Concept 6.1 & 6.2).
+        /// Displays P13 Act I Complete celebration screen after clearing Stage 5 (more stages coming soon).
         /// Falls back to Confirm Dialog if Panel_GameComplete has not yet been placed in Menu.unity.
         /// </summary>
         public void ShowGameComplete()
@@ -207,8 +261,9 @@ namespace Bramblelume.UI
                 if (gameCompleteSummaryText != null)
                 {
                     gameCompleteSummaryText.text =
-                        "THE HEARTLANTERN BURNS BRIGHT ONCE MORE!\n" +
-                        "You conquered all 5 trials of Bramblelume.\n\n" +
+                        "THE HEARTLANTERN SHINES AGAIN!\n" +
+                        "You cleared Act I (Stages 1-5).\n" +
+                        "More stages are coming in a future update!\n\n" +
                         $"TOTAL STARS: {totalStars} / 15\n" +
                         $"TOTAL COINS: {totalCoins}";
                 }
@@ -216,7 +271,7 @@ namespace Bramblelume.UI
             }
 
             ShowConfirmDialog(
-                $"HEARTLANTERN RELIT!\nStars: {totalStars} / 15 | Coins: {totalCoins}\nOpen Stage Select to replay stages?",
+                $"ACT I COMPLETE!\nMore stages coming in a future update!\nStars: {totalStars} / 15 | Coins: {totalCoins}",
                 ShowStageSelect);
         }
 
@@ -267,9 +322,18 @@ namespace Bramblelume.UI
             currentScreen = target;
 
             if (panelMainMenu != null) panelMainMenu.SetActive(target == ScreenPanel.MainMenu);
-            if (panelStageSelect != null) panelStageSelect.SetActive(target == ScreenPanel.StageSelect);
+            if (panelStageSelect != null)
+            {
+                panelStageSelect.SetActive(target == ScreenPanel.StageSelect);
+                if (target == ScreenPanel.StageSelect)
+                {
+                    ScrollRect stageScroll = panelStageSelect.GetComponentInChildren<ScrollRect>(true);
+                    if (stageScroll != null) stageScroll.horizontalNormalizedPosition = 0f;
+                }
+            }
             if (panelSettings != null) panelSettings.SetActive(target == ScreenPanel.Settings);
             if (panelHowToPlay != null) panelHowToPlay.SetActive(target == ScreenPanel.HowToPlay);
+            if (panelItemsGuide != null) panelItemsGuide.SetActive(target == ScreenPanel.ItemsGuide);
             if (panelCredits != null) panelCredits.SetActive(target == ScreenPanel.Credits);
             if (panelGameComplete != null) panelGameComplete.SetActive(target == ScreenPanel.GameComplete);
             if (panelConfirmDialog != null) panelConfirmDialog.SetActive(false);
@@ -312,6 +376,11 @@ namespace Bramblelume.UI
                         b.onClick.RemoveAllListeners();
                         b.onClick.AddListener(ShowSettings);
                     }
+                    else if (bName.Contains("guide") || bName.Contains("legend") || bName.Contains("items"))
+                    {
+                        b.onClick.RemoveAllListeners();
+                        b.onClick.AddListener(ShowItemsGuide);
+                    }
                     else if (bName.Contains("credits"))
                     {
                         b.onClick.RemoveAllListeners();
@@ -332,8 +401,19 @@ namespace Bramblelume.UI
             WireBackButtonInPanel(panelStageSelect);
             WireBackButtonInPanel(panelSettings);
             WireBackButtonInPanel(panelHowToPlay);
+            WireBackButtonInPanel(panelItemsGuide);
             WireBackButtonInPanel(panelCredits);
             WireBackButtonInPanel(panelGameComplete);
+
+            if (panelItemsGuide != null)
+            {
+                ItemsAndSymbolsGuideModal guideComp = panelItemsGuide.GetComponent<ItemsAndSymbolsGuideModal>();
+                if (guideComp != null)
+                {
+                    guideComp.OnClosed -= GoBack;
+                    guideComp.OnClosed += GoBack;
+                }
+            }
 
             // 3b. Wire P13 Game Complete Finale buttons (Stage 5 completion -> Stage Select / Main Menu)
             if (panelGameComplete != null)
@@ -415,10 +495,15 @@ namespace Bramblelume.UI
                 Array.Resize(ref stagePreviewImages, 5);
             }
 
+            Transform scrollContent = frame.Find("StageScroll/Viewport/Content")
+                ?? panelStageSelect.transform.Find("StageScroll/Viewport/Content");
+
             for (int i = 0; i < 5; i++)
             {
                 int stageNum = i + 1;
-                Transform cardT = frame.Find($"Card_Stage_{stageNum}") ?? panelStageSelect.transform.Find($"Card_Stage_{stageNum}");
+                Transform cardT = (scrollContent != null ? scrollContent.Find($"Card_Stage_{stageNum}") : null)
+                    ?? frame.Find($"Card_Stage_{stageNum}")
+                    ?? panelStageSelect.transform.Find($"Card_Stage_{stageNum}");
                 if (stageSelectButtons[i] == null && cardT != null)
                 {
                     stageSelectButtons[i] = cardT.GetComponent<Button>();
@@ -483,6 +568,24 @@ namespace Bramblelume.UI
                     cardBtn.onClick.AddListener(() => OnClickStage(capturedStageNum));
                 }
             }
+
+            // Wire Stage 6 Coming Soon card if present inside scrollable content
+            Transform card6T = (scrollContent != null ? scrollContent.Find("Card_Stage_6") : null)
+                ?? frame.Find("Card_Stage_6")
+                ?? panelStageSelect.transform.Find("Card_Stage_6");
+            if (card6T != null)
+            {
+                Button card6Btn = card6T.GetComponent<Button>();
+                if (card6Btn != null)
+                {
+                    foreach (var g in card6Btn.GetComponentsInChildren<Graphic>(true))
+                    {
+                        if (g != card6Btn.targetGraphic) g.raycastTarget = false;
+                    }
+                    card6Btn.onClick.RemoveAllListeners();
+                    card6Btn.onClick.AddListener(() => OnClickStage(6));
+                }
+            }
         }
 
         public void OnClickQuickPlay()
@@ -496,6 +599,12 @@ namespace Bramblelume.UI
         public void OnClickStage(int stageNumber)
         {
             Debug.Log($"[ScreenRouter] Stage card {stageNumber} clicked.");
+            if (stageNumber >= 6)
+            {
+                ShowToast($"Stage {stageNumber} is coming soon! Stay tuned.");
+                return;
+            }
+
             int unlocked = SaveManager.Instance != null ? SaveManager.Instance.UnlockedStages : 1;
             if (stageNumber > unlocked)
             {
@@ -521,7 +630,7 @@ namespace Bramblelume.UI
                 });
 
             int stars = SaveManager.Instance != null ? SaveManager.Instance.GetStarsForStage(stageNumber) : 0;
-            string starDisplay = new string('★', stars) + new string('☆', 3 - stars);
+            string starDisplay = $"{stars} / 3 STARS";
 
             Debug.Log($"[ScreenRouter] Prompting confirmation for {stageTitle} (Best: {starDisplay})");
             ShowConfirmDialog($"Enter {stageTitle}?\nBest: {starDisplay}", () =>
@@ -565,7 +674,7 @@ namespace Bramblelume.UI
 
             if (totalStarsText != null)
             {
-                totalStarsText.text = $"★ {totalStars} / 15";
+                totalStarsText.text = $"STARS: {totalStars} / 15";
                 totalStarsText.raycastTarget = false;
             }
 
@@ -592,7 +701,7 @@ namespace Bramblelume.UI
 
                 if (i < stageStarLabels.Length && stageStarLabels[i] != null)
                 {
-                    stageStarLabels[i].text = isUnlocked ? $"★ {stars}/3" : "LOCKED";
+                    stageStarLabels[i].text = isUnlocked ? $"STARS: {stars}/3" : "LOCKED";
                     stageStarLabels[i].raycastTarget = false;
                 }
 
@@ -706,15 +815,17 @@ namespace Bramblelume.UI
 
         public void OnClickResetProgress()
         {
-            ShowConfirmDialog("Reset all stage progress and star records?", () =>
-            {
-                if (SaveManager.Instance != null)
+            ShowConfirmDialog(
+                "RESET ALL PROGRESSION?\nAll unlocked stages, stars, coins, and best times will be cleared.\nSettings will be kept. This cannot be undone!",
+                () =>
                 {
-                    SaveManager.Instance.ResetProgress();
-                    RefreshStageSelectData();
-                    ShowToast("Progress reset to Stage 1.");
-                }
-            });
+                    if (SaveManager.Instance != null)
+                    {
+                        SaveManager.Instance.ResetProgress();
+                        RefreshStageSelectData();
+                        ShowToast("Progression reset to Stage 1.");
+                    }
+                });
         }
 
         #endregion
@@ -755,9 +866,17 @@ namespace Bramblelume.UI
                 if (confirmMessageText == null)
                 {
                     Transform frameT = panelConfirmDialog.transform.Find("Panel_Frame");
-                    confirmMessageText = frameT != null
-                        ? frameT.GetComponentInChildren<TextMeshProUGUI>(true)
-                        : panelConfirmDialog.GetComponentInChildren<TextMeshProUGUI>(true);
+                    Transform msgT = frameT != null ? frameT.Find("Msg") : panelConfirmDialog.transform.Find("Msg");
+                    if (msgT != null)
+                    {
+                        confirmMessageText = msgT.GetComponent<TextMeshProUGUI>();
+                    }
+                    else
+                    {
+                        confirmMessageText = frameT != null
+                            ? frameT.GetComponentInChildren<TextMeshProUGUI>(true)
+                            : panelConfirmDialog.GetComponentInChildren<TextMeshProUGUI>(true);
+                    }
                 }
             }
 
@@ -918,6 +1037,27 @@ namespace Bramblelume.UI
         }
 
         #endregion
+
+        /// <summary>
+        /// Synchronizes the Main Menu version footer from BramblelumeVersionInfo so baked scene text
+        /// can never drift behind the active release version.
+        /// </summary>
+        public void RefreshVersionFooter()
+        {
+            if (footerVersionText == null && panelMainMenu != null)
+            {
+                Transform footerTf = panelMainMenu.transform.Find("Footer_Text");
+                if (footerTf != null)
+                {
+                    footerVersionText = footerTf.GetComponent<TextMeshProUGUI>();
+                }
+            }
+
+            if (footerVersionText != null)
+            {
+                footerVersionText.text = BramblelumeVersionInfo.VersionWithBuild;
+            }
+        }
 
         public void OnClickQuit()
         {

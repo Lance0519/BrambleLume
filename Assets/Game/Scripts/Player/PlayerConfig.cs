@@ -61,7 +61,7 @@ namespace Bramblelume.Player
 
         [Header("Health & Stamina")]
         [Tooltip("Maximum health hearts (Concept: 5).")]
-        [SerializeField] private int maxHearts = 5;
+        [SerializeField] private int maxHearts = 3;
 
         [Tooltip("Maximum stamina orbs (Concept: 3).")]
         [SerializeField] private int maxOrbs = 3;
@@ -103,8 +103,14 @@ namespace Bramblelume.Player
         [Tooltip("Damage dealt by Attack 3 finisher (Concept: 2).")]
         [SerializeField] private int attack3Damage = 2;
 
-        [Tooltip("Knockback velocity applied by Attack 3 finisher (Concept: breaks shield, knockback).")]
-        [SerializeField] private Vector2 attack3Knockback = new Vector2(4.5f, 2.5f);
+        [Tooltip("Knockback velocity applied by Attack 1.")]
+        [SerializeField] private Vector2 attack1Knockback = new Vector2(4.0f, 1.8f);
+
+        [Tooltip("Knockback velocity applied by Attack 2.")]
+        [SerializeField] private Vector2 attack2Knockback = new Vector2(4.5f, 2.0f);
+
+        [Tooltip("Knockback velocity applied by Attack 3 finisher (Concept: breaks shield, strong knockback).")]
+        [SerializeField] private Vector2 attack3Knockback = new Vector2(6.8f, 2.8f);
 
         [Tooltip("Guard break stun duration when player takes hit at 0 orbs.")]
         [SerializeField] private float guardBreakStunDuration = 0.6f;
@@ -141,6 +147,8 @@ namespace Bramblelume.Player
         public int Attack1Damage => attack1Damage;
         public int Attack2Damage => attack2Damage;
         public int Attack3Damage => attack3Damage;
+        public Vector2 Attack1Knockback => attack1Knockback;
+        public Vector2 Attack2Knockback => attack2Knockback;
         public Vector2 Attack3Knockback => attack3Knockback;
         public float GuardBreakStunDuration => guardBreakStunDuration;
     }

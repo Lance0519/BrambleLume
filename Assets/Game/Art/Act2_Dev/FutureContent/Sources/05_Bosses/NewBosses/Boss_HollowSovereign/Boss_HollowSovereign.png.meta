@@ -1,0 +1,2004 @@
+fileFormatVersion: 2
+guid: 79f34dcc0e2ebd84692c28a5e5586753
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8614892223404347034
+    second: Boss_HollowSovereign_0
+  - first:
+      213: -7901340966720859052
+    second: Boss_HollowSovereign_1
+  - first:
+      213: 930761102811596525
+    second: Boss_HollowSovereign_2
+  - first:
+      213: 7285744112550305384
+    second: Boss_HollowSovereign_3
+  - first:
+      213: 8623027531474724792
+    second: Boss_HollowSovereign_4
+  - first:
+      213: -5214418263648024371
+    second: Boss_HollowSovereign_5
+  - first:
+      213: 9212967096690515028
+    second: Boss_HollowSovereign_6
+  - first:
+      213: -3883433163667186021
+    second: Boss_HollowSovereign_7
+  - first:
+      213: 3233716816884172789
+    second: Boss_HollowSovereign_8
+  - first:
+      213: 922013120120492528
+    second: Boss_HollowSovereign_9
+  - first:
+      213: -7570750355044372536
+    second: Boss_HollowSovereign_10
+  - first:
+      213: 1050039103510175287
+    second: Boss_HollowSovereign_11
+  - first:
+      213: -4838734198357434868
+    second: Boss_HollowSovereign_12
+  - first:
+      213: -5819080843908655918
+    second: Boss_HollowSovereign_13
+  - first:
+      213: -4266313383768874586
+    second: Boss_HollowSovereign_14
+  - first:
+      213: -3136911897395451890
+    second: Boss_HollowSovereign_15
+  - first:
+      213: -9015967560845398584
+    second: Boss_HollowSovereign_16
+  - first:
+      213: -2319043655316972963
+    second: Boss_HollowSovereign_17
+  - first:
+      213: 7944335044396875533
+    second: Boss_HollowSovereign_18
+  - first:
+      213: 962046534454971734
+    second: Boss_HollowSovereign_19
+  - first:
+      213: -2128876939443862944
+    second: Boss_HollowSovereign_20
+  - first:
+      213: 950029506578415293
+    second: Boss_HollowSovereign_21
+  - first:
+      213: -341204226729071381
+    second: Boss_HollowSovereign_22
+  - first:
+      213: -8707877286401985905
+    second: Boss_HollowSovereign_23
+  - first:
+      213: -4468694681340412459
+    second: Boss_HollowSovereign_24
+  - first:
+      213: 2436716163847722512
+    second: Boss_HollowSovereign_25
+  - first:
+      213: 3979785555807567272
+    second: Boss_HollowSovereign_26
+  - first:
+      213: 4750246277747929441
+    second: Boss_HollowSovereign_27
+  - first:
+      213: 2002985522535029215
+    second: Boss_HollowSovereign_28
+  - first:
+      213: 5649621222497292118
+    second: Boss_HollowSovereign_29
+  - first:
+      213: 2140202353602589248
+    second: Boss_HollowSovereign_30
+  - first:
+      213: -2349832690016856648
+    second: Boss_HollowSovereign_31
+  - first:
+      213: 796745779090097504
+    second: Boss_HollowSovereign_32
+  - first:
+      213: 7873739024383903431
+    second: Boss_HollowSovereign_33
+  - first:
+      213: -3089873714019282666
+    second: Boss_HollowSovereign_34
+  - first:
+      213: -4896360007809436571
+    second: Boss_HollowSovereign_35
+  - first:
+      213: -8180157765207536867
+    second: Boss_HollowSovereign_36
+  - first:
+      213: -8337168978812579974
+    second: Boss_HollowSovereign_37
+  - first:
+      213: -7138817679195199002
+    second: Boss_HollowSovereign_38
+  - first:
+      213: 3545567713197059902
+    second: Boss_HollowSovereign_39
+  - first:
+      213: 6738551603746950844
+    second: Boss_HollowSovereign_40
+  - first:
+      213: -3600768582804483499
+    second: Boss_HollowSovereign_41
+  - first:
+      213: 2837430953604193223
+    second: Boss_HollowSovereign_42
+  - first:
+      213: -3884505208455172982
+    second: Boss_HollowSovereign_43
+  - first:
+      213: 4039893842079027600
+    second: Boss_HollowSovereign_44
+  - first:
+      213: 5460739269511101446
+    second: Boss_HollowSovereign_45
+  - first:
+      213: -3630169535817983062
+    second: Boss_HollowSovereign_46
+  - first:
+      213: 7260927976953579851
+    second: Boss_HollowSovereign_47
+  - first:
+      213: -6436328274615438441
+    second: Boss_HollowSovereign_48
+  - first:
+      213: -528774089734337558
+    second: Boss_HollowSovereign_49
+  - first:
+      213: 4806840909898406166
+    second: Boss_HollowSovereign_50
+  - first:
+      213: -5224363818472735632
+    second: Boss_HollowSovereign_51
+  - first:
+      213: -4048497630487725785
+    second: Boss_HollowSovereign_52
+  - first:
+      213: 620227683478104588
+    second: Boss_HollowSovereign_53
+  - first:
+      213: -4944915662171361318
+    second: Boss_HollowSovereign_54
+  - first:
+      213: -7301891107328069882
+    second: Boss_HollowSovereign_55
+  - first:
+      213: -1127438308120959062
+    second: Boss_HollowSovereign_56
+  - first:
+      213: 7182199692416918027
+    second: Boss_HollowSovereign_57
+  - first:
+      213: 5985100499428103604
+    second: Boss_HollowSovereign_58
+  - first:
+      213: 1623707199438125139
+    second: Boss_HollowSovereign_59
+  - first:
+      213: -6815710860202641151
+    second: Boss_HollowSovereign_60
+  - first:
+      213: 8048245658689292486
+    second: Boss_HollowSovereign_61
+  - first:
+      213: -2903327158828806451
+    second: Boss_HollowSovereign_62
+  - first:
+      213: -1944342938484706261
+    second: Boss_HollowSovereign_63
+  - first:
+      213: 4551694534281061046
+    second: Boss_HollowSovereign_64
+  - first:
+      213: -1457895105210764765
+    second: Boss_HollowSovereign_65
+  - first:
+      213: 7880678345457919450
+    second: Boss_HollowSovereign_66
+  - first:
+      213: -3850578882887288832
+    second: Boss_HollowSovereign_67
+  - first:
+      213: -6375468551027259061
+    second: Boss_HollowSovereign_68
+  - first:
+      213: -3950250353969598319
+    second: Boss_HollowSovereign_69
+  - first:
+      213: -8053456888874670458
+    second: Boss_HollowSovereign_70
+  - first:
+      213: 5342581479169042295
+    second: Boss_HollowSovereign_71
+  - first:
+      213: -8709672499472979614
+    second: Boss_HollowSovereign_72
+  - first:
+      213: -9040202404686024278
+    second: Boss_HollowSovereign_73
+  - first:
+      213: -7922321545035224074
+    second: Boss_HollowSovereign_74
+  - first:
+      213: 3168733788264932194
+    second: Boss_HollowSovereign_75
+  - first:
+      213: 1358919886078531883
+    second: Boss_HollowSovereign_76
+  - first:
+      213: 624149473587214523
+    second: Boss_HollowSovereign_77
+  - first:
+      213: 2492931639449680175
+    second: Boss_HollowSovereign_78
+  - first:
+      213: -8939119593449288706
+    second: Boss_HollowSovereign_79
+  - first:
+      213: 6649064281234647025
+    second: Boss_HollowSovereign_80
+  - first:
+      213: 8621585217265513605
+    second: Boss_HollowSovereign_81
+  - first:
+      213: 5931426865166427464
+    second: Boss_HollowSovereign_82
+  - first:
+      213: 772917500622815050
+    second: Boss_HollowSovereign_83
+  - first:
+      213: 5266175625197480551
+    second: Boss_HollowSovereign_84
+  - first:
+      213: -3078197163932528373
+    second: Boss_HollowSovereign_85
+  - first:
+      213: -3301719980130317842
+    second: Boss_HollowSovereign_86
+  - first:
+      213: -147545341142526543
+    second: Boss_HollowSovereign_87
+  - first:
+      213: -1573587796625154412
+    second: Boss_HollowSovereign_88
+  - first:
+      213: 1075950653108403751
+    second: Boss_HollowSovereign_89
+  - first:
+      213: -6951998464597417203
+    second: Boss_HollowSovereign_90
+  - first:
+      213: -8072404081818486916
+    second: Boss_HollowSovereign_91
+  - first:
+      213: -6292930677728787503
+    second: Boss_HollowSovereign_92
+  - first:
+      213: -23134035997683448
+    second: Boss_HollowSovereign_93
+  - first:
+      213: -7605159777092495737
+    second: Boss_HollowSovereign_94
+  - first:
+      213: -42997948062951827
+    second: Boss_HollowSovereign_95
+  - first:
+      213: -4900859779625431819
+    second: Boss_HollowSovereign_96
+  - first:
+      213: -6913580828651933661
+    second: Boss_HollowSovereign_97
+  - first:
+      213: 2989248718471315974
+    second: Boss_HollowSovereign_98
+  - first:
+      213: -7148116881837131364
+    second: Boss_HollowSovereign_99
+  - first:
+      213: -2101848003097370610
+    second: Boss_HollowSovereign_100
+  - first:
+      213: 3606024292922562646
+    second: Boss_HollowSovereign_101
+  - first:
+      213: -3336042255900970947
+    second: Boss_HollowSovereign_102
+  - first:
+      213: 736179953072964877
+    second: Boss_HollowSovereign_103
+  - first:
+      213: -1717001653626486477
+    second: Boss_HollowSovereign_104
+  - first:
+      213: -21868349944380628
+    second: Boss_HollowSovereign_105
+  - first:
+      213: -8493360258777218546
+    second: Boss_HollowSovereign_106
+  - first:
+      213: 9078312971168483258
+    second: Boss_HollowSovereign_107
+  - first:
+      213: -7554245717958076660
+    second: Boss_HollowSovereign_108
+  - first:
+      213: 2859468617757037731
+    second: Boss_HollowSovereign_109
+  - first:
+      213: 4058751546765818686
+    second: Boss_HollowSovereign_110
+  - first:
+      213: 7806347181932115019
+    second: Boss_HollowSovereign_111
+  - first:
+      213: -2896884032151644190
+    second: Boss_HollowSovereign_112
+  - first:
+      213: -5027229241036530740
+    second: Boss_HollowSovereign_113
+  - first:
+      213: 3358864132397492202
+    second: Boss_HollowSovereign_114
+  - first:
+      213: -2761300370873546650
+    second: Boss_HollowSovereign_115
+  - first:
+      213: -105711609929830631
+    second: Boss_HollowSovereign_116
+  - first:
+      213: -8290469634681813957
+    second: Boss_HollowSovereign_117
+  - first:
+      213: 3331491540959929232
+    second: Boss_HollowSovereign_118
+  - first:
+      213: 3845363491303375617
+    second: Boss_HollowSovereign_119
+  - first:
+      213: 5727722561189148209
+    second: Boss_HollowSovereign_120
+  - first:
+      213: -1160678870606402768
+    second: Boss_HollowSovereign_121
+  - first:
+      213: -864745984392266190
+    second: Boss_HollowSovereign_122
+  - first:
+      213: -4661996188494484952
+    second: Boss_HollowSovereign_123
+  - first:
+      213: 3964951452198550261
+    second: Boss_HollowSovereign_124
+  - first:
+      213: 6071769550767671170
+    second: Boss_HollowSovereign_125
+  - first:
+      213: 547804497900552873
+    second: Boss_HollowSovereign_126
+  - first:
+      213: 9025897538027083457
+    second: Boss_HollowSovereign_127
+  - first:
+      213: 9072523883625920967
+    second: Boss_HollowSovereign_128
+  - first:
+      213: -6332876070838509768
+    second: Boss_HollowSovereign_129
+  - first:
+      213: -718702726634520549
+    second: Boss_HollowSovereign_130
+  - first:
+      213: -4135409190439911622
+    second: Boss_HollowSovereign_131
+  - first:
+      213: -4407950325536658496
+    second: Boss_HollowSovereign_132
+  - first:
+      213: -2253338493386222719
+    second: Boss_HollowSovereign_133
+  - first:
+      213: -5215723980428098690
+    second: Boss_HollowSovereign_134
+  - first:
+      213: -8601820409133461323
+    second: Boss_HollowSovereign_135
+  - first:
+      213: 8984488932244551747
+    second: Boss_HollowSovereign_136
+  - first:
+      213: -25250162185959961
+    second: Boss_HollowSovereign_137
+  - first:
+      213: 8051465244325978608
+    second: Boss_HollowSovereign_138
+  - first:
+      213: -3827137877719714204
+    second: Boss_HollowSovereign_139
+  - first:
+      213: 1800808567971308770
+    second: Boss_HollowSovereign_140
+  - first:
+      213: -51375512776818841
+    second: Boss_HollowSovereign_141
+  - first:
+      213: 5515417461671561537
+    second: Boss_HollowSovereign_142
+  - first:
+      213: -6736693887038317964
+    second: Boss_HollowSovereign_143
+  - first:
+      213: 4136555491114460475
+    second: Boss_HollowSovereign_144
+  - first:
+      213: -677624667081968633
+    second: Boss_HollowSovereign_145
+  - first:
+      213: -9048852736024996160
+    second: Boss_HollowSovereign_146
+  - first:
+      213: 6973798468288181209
+    second: Boss_HollowSovereign_147
+  - first:
+      213: 941088853371076351
+    second: Boss_HollowSovereign_148
+  - first:
+      213: -4929327886590046772
+    second: Boss_HollowSovereign_149
+  - first:
+      213: 7611470557143122410
+    second: Boss_HollowSovereign_150
+  - first:
+      213: -9019168771027666954
+    second: Boss_HollowSovereign_151
+  - first:
+      213: -3533735356074740484
+    second: Boss_HollowSovereign_152
+  - first:
+      213: 5506042758575121395
+    second: Boss_HollowSovereign_153
+  - first:
+      213: -6640590509118377621
+    second: Boss_HollowSovereign_154
+  - first:
+      213: 1371539985682360484
+    second: Boss_HollowSovereign_155
+  - first:
+      213: 1133914537425248571
+    second: Boss_HollowSovereign_156
+  - first:
+      213: 1837865737901778314
+    second: Boss_HollowSovereign_157
+  - first:
+      213: 6035643587086514181
+    second: Boss_HollowSovereign_158
+  - first:
+      213: 97987033831760922
+    second: Boss_HollowSovereign_159
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 190
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1462
+        width: 202
+        height: 222
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a3e300762fb22d49b5beecf4def6a25
+      internalID: -1542670881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1462
+        width: 202
+        height: 222
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d52fc13e74b00284abf13209014a6795
+      internalID: 1661103164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1462
+        width: 202
+        height: 222
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de130e5858cf20042bab9e2ff9c9c2a6
+      internalID: -363682871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 1462
+        width: 202
+        height: 222
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c025c62535fdbfa48bc4234f16439489
+      internalID: -1661509218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Idle_4
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 1462
+        width: 202
+        height: 222
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5d4a4988c979864bbb6f9b210397578
+      internalID: 1602720401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Idle_5
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 1462
+        width: 202
+        height: 222
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5151d6a813a7c142a83d4fdd6c4955f
+      internalID: -703685944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Glide_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1224
+        width: 224
+        height: 212
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0477d5490f0258a479fb6bfc356f7bf7
+      internalID: 2037707496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Glide_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1224
+        width: 226
+        height: 212
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeab0630143d16c408256b2660db1549
+      internalID: -2066822627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Glide_2
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 1224
+        width: 230
+        height: 212
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0bbddec93894954d88a623c264becdd
+      internalID: 963995422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Glide_3
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 1224
+        width: 228
+        height: 212
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40c0c58311127d74a816d7f796f951dd
+      internalID: 1689150982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Glide_4
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 1224
+        width: 232
+        height: 212
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d110e3809bc66ef4a997a7f1561837a3
+      internalID: 314292855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Glide_5
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 1224
+        width: 240
+        height: 212
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63d9746da8b7a214f9c5e7911811d8fc
+      internalID: 170485758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Glide_6
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1224
+        width: 238
+        height: 212
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af68c10c29d5f1f4aabc86e95348ad26
+      internalID: -41428553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Glide_7
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 1224
+        width: 242
+        height: 212
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dd45b4f1ce012a40a4f935ee43aadba
+      internalID: -1679641730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Combo_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 974
+        width: 202
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aba1863c52d4f044fa2deefa24ba4583
+      internalID: -1810992330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Combo_1
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 974
+        width: 204
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccd6b41a05aae9b4eb7c4c1d938bdf10
+      internalID: 368592515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Combo_2
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 974
+        width: 210
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcc2d490b5887c14290acb673a0d946e
+      internalID: -1449967807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Combo_3
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 974
+        width: 228
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e5696112b9452d40bd196535bdddce9
+      internalID: 1040915725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Combo_4
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 974
+        width: 236
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bad9652e009488448f63fc904673173
+      internalID: 50070831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Combo_5
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 974
+        width: 228
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce53a10751a3e714b9e8bf3e170e02bf
+      internalID: 902936071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Combo_6
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 974
+        width: 236
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b7a38b6fade1af49a60db83e366ef78
+      internalID: -1879200359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Combo_7
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 974
+        width: 234
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c26ac35099c2f44a8cc60a8e66346c7
+      internalID: -263394190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Combo_8
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 974
+        width: 224
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d828120b4c01b14d81630889900213b
+      internalID: -203685978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Combo_9
+      rect:
+        serializedVersion: 2
+        x: 2194
+        y: 974
+        width: 224
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f60d739a8ed150448b84a031beb3b286
+      internalID: 617980000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Teleport_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 728
+        width: 220
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbd1a1e0ce8bec340855dce5ae4e6d30
+      internalID: 375146762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Teleport_1
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 728
+        width: 188
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50d5e3ccbc432a4469d773e95f8e8c64
+      internalID: 445955569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Teleport_2
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 728
+        width: 68
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d202870c14ae4c4ab4b4147101a79e7
+      internalID: 1646130357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Teleport_3
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 728
+        width: 72
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbc225d55af19c6439cc907341fd8be8
+      internalID: 1857388378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Teleport_4
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 728
+        width: 194
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 086122eb75aa6fa40b79831c9b8e8bf5
+      internalID: 1344732966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Teleport_5
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 728
+        width: 222
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71c70b0b2bc5cf04fa3b4569d5440351
+      internalID: 67083839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Teleport_6
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 728
+        width: 222
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55ffe22f84528d54ca689fede01ea56a
+      internalID: 1931100763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Cast_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 484
+        width: 198
+        height: 234
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 289b8553077f51242a3ca5ac54fd7642
+      internalID: 1771683845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Cast_1
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 484
+        width: 202
+        height: 234
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d045a98f45715c7478d5826be1674173
+      internalID: 1875058904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Cast_2
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 484
+        width: 198
+        height: 234
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9316c0848bc21314988d93085425b24d
+      internalID: -1030622411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Cast_3
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 484
+        width: 218
+        height: 234
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7406182d753403644891d1d3ad0506a3
+      internalID: -1556565086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Cast_4
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 484
+        width: 218
+        height: 234
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 771a24320c6bc094a9a7d6f2b4863719
+      internalID: 614207258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Cast_5
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 484
+        width: 230
+        height: 234
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: febde9664c959894c813edc2edb44d7a
+      internalID: 276764821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Cast_6
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 484
+        width: 224
+        height: 234
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bb6fee27bfe19b4985732c348070f2a
+      internalID: -541305900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Cast_7
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 484
+        width: 224
+        height: 234
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af5368a26ffe422479caeb1dcff90784
+      internalID: 1092201467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 244
+        width: 194
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58bb4c85a1d0cab41b625412e3ccee51
+      internalID: -691719960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 244
+        width: 208
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa6df4d892e566c489ccc4712ee0f97b
+      internalID: -2122810551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 244
+        width: 206
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a85c524647742d4fa0aecd0460076ac
+      internalID: -1389577184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 244
+        width: 222
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45e8a8793defb6046bb3755fa85304d7
+      internalID: -1780617229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Death_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 0
+        width: 216
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebfba03a9b74dba408365d69b7d86772
+      internalID: 820427148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Death_1
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 0
+        width: 204
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fba5ca948865a2c4fa855bd4cd62f348
+      internalID: -374842420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Death_2
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 0
+        width: 188
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c7bb7abc8abc3245bc823bdbf8a1bd9
+      internalID: -1992745347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Death_3
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 0
+        width: 222
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b880cae1d98717498adcf221aafd0fb
+      internalID: 1716134772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Death_4
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 0
+        width: 194
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fd85f69ce675864dabebed52421ca9d
+      internalID: 288207410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Death_5
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 0
+        width: 196
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09063df225cb5cb4ca7d9a58e4b96787
+      internalID: -1750833040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Death_6
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 0
+        width: 206
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 522198d2fa7fd7d478231f0869a46d61
+      internalID: 432945195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Death_7
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 0
+        width: 192
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4cc7ea2cb826c2449114c82d958ddef
+      internalID: -2091265321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Death_8
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 0
+        width: 140
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa1143ee59684234e9e107633a50e90d
+      internalID: -2085592334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_HollowSovereign_Death_9
+      rect:
+        serializedVersion: 2
+        x: 2202
+        y: 0
+        width: 196
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07c96f7a33f72284698be236aae2d6bf
+      internalID: 2075423191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e4135baf2782cf94ea2492d3ca284379
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_HollowSovereign_0: 8614892223404347034
+      Boss_HollowSovereign_1: -7901340966720859052
+      Boss_HollowSovereign_10: -7570750355044372536
+      Boss_HollowSovereign_100: -2101848003097370610
+      Boss_HollowSovereign_101: 3606024292922562646
+      Boss_HollowSovereign_102: -3336042255900970947
+      Boss_HollowSovereign_103: 736179953072964877
+      Boss_HollowSovereign_104: -1717001653626486477
+      Boss_HollowSovereign_105: -21868349944380628
+      Boss_HollowSovereign_106: -8493360258777218546
+      Boss_HollowSovereign_107: 9078312971168483258
+      Boss_HollowSovereign_108: -7554245717958076660
+      Boss_HollowSovereign_109: 2859468617757037731
+      Boss_HollowSovereign_11: 1050039103510175287
+      Boss_HollowSovereign_110: 4058751546765818686
+      Boss_HollowSovereign_111: 7806347181932115019
+      Boss_HollowSovereign_112: -2896884032151644190
+      Boss_HollowSovereign_113: -5027229241036530740
+      Boss_HollowSovereign_114: 3358864132397492202
+      Boss_HollowSovereign_115: -2761300370873546650
+      Boss_HollowSovereign_116: -105711609929830631
+      Boss_HollowSovereign_117: -8290469634681813957
+      Boss_HollowSovereign_118: 3331491540959929232
+      Boss_HollowSovereign_119: 3845363491303375617
+      Boss_HollowSovereign_12: -4838734198357434868
+      Boss_HollowSovereign_120: 5727722561189148209
+      Boss_HollowSovereign_121: -1160678870606402768
+      Boss_HollowSovereign_122: -864745984392266190
+      Boss_HollowSovereign_123: -4661996188494484952
+      Boss_HollowSovereign_124: 3964951452198550261
+      Boss_HollowSovereign_125: 6071769550767671170
+      Boss_HollowSovereign_126: 547804497900552873
+      Boss_HollowSovereign_127: 9025897538027083457
+      Boss_HollowSovereign_128: 9072523883625920967
+      Boss_HollowSovereign_129: -6332876070838509768
+      Boss_HollowSovereign_13: -5819080843908655918
+      Boss_HollowSovereign_130: -718702726634520549
+      Boss_HollowSovereign_131: -4135409190439911622
+      Boss_HollowSovereign_132: -4407950325536658496
+      Boss_HollowSovereign_133: -2253338493386222719
+      Boss_HollowSovereign_134: -5215723980428098690
+      Boss_HollowSovereign_135: -8601820409133461323
+      Boss_HollowSovereign_136: 8984488932244551747
+      Boss_HollowSovereign_137: -25250162185959961
+      Boss_HollowSovereign_138: 8051465244325978608
+      Boss_HollowSovereign_139: -3827137877719714204
+      Boss_HollowSovereign_14: -4266313383768874586
+      Boss_HollowSovereign_140: 1800808567971308770
+      Boss_HollowSovereign_141: -51375512776818841
+      Boss_HollowSovereign_142: 5515417461671561537
+      Boss_HollowSovereign_143: -6736693887038317964
+      Boss_HollowSovereign_144: 4136555491114460475
+      Boss_HollowSovereign_145: -677624667081968633
+      Boss_HollowSovereign_146: -9048852736024996160
+      Boss_HollowSovereign_147: 6973798468288181209
+      Boss_HollowSovereign_148: 941088853371076351
+      Boss_HollowSovereign_149: -4929327886590046772
+      Boss_HollowSovereign_15: -3136911897395451890
+      Boss_HollowSovereign_150: 7611470557143122410
+      Boss_HollowSovereign_151: -9019168771027666954
+      Boss_HollowSovereign_152: -3533735356074740484
+      Boss_HollowSovereign_153: 5506042758575121395
+      Boss_HollowSovereign_154: -6640590509118377621
+      Boss_HollowSovereign_155: 1371539985682360484
+      Boss_HollowSovereign_156: 1133914537425248571
+      Boss_HollowSovereign_157: 1837865737901778314
+      Boss_HollowSovereign_158: 6035643587086514181
+      Boss_HollowSovereign_159: 97987033831760922
+      Boss_HollowSovereign_16: -9015967560845398584
+      Boss_HollowSovereign_17: -2319043655316972963
+      Boss_HollowSovereign_18: 7944335044396875533
+      Boss_HollowSovereign_19: 962046534454971734
+      Boss_HollowSovereign_2: 930761102811596525
+      Boss_HollowSovereign_20: -2128876939443862944
+      Boss_HollowSovereign_21: 950029506578415293
+      Boss_HollowSovereign_22: -341204226729071381
+      Boss_HollowSovereign_23: -8707877286401985905
+      Boss_HollowSovereign_24: -4468694681340412459
+      Boss_HollowSovereign_25: 2436716163847722512
+      Boss_HollowSovereign_26: 3979785555807567272
+      Boss_HollowSovereign_27: 4750246277747929441
+      Boss_HollowSovereign_28: 2002985522535029215
+      Boss_HollowSovereign_29: 5649621222497292118
+      Boss_HollowSovereign_3: 7285744112550305384
+      Boss_HollowSovereign_30: 2140202353602589248
+      Boss_HollowSovereign_31: -2349832690016856648
+      Boss_HollowSovereign_32: 796745779090097504
+      Boss_HollowSovereign_33: 7873739024383903431
+      Boss_HollowSovereign_34: -3089873714019282666
+      Boss_HollowSovereign_35: -4896360007809436571
+      Boss_HollowSovereign_36: -8180157765207536867
+      Boss_HollowSovereign_37: -8337168978812579974
+      Boss_HollowSovereign_38: -7138817679195199002
+      Boss_HollowSovereign_39: 3545567713197059902
+      Boss_HollowSovereign_4: 8623027531474724792
+      Boss_HollowSovereign_40: 6738551603746950844
+      Boss_HollowSovereign_41: -3600768582804483499
+      Boss_HollowSovereign_42: 2837430953604193223
+      Boss_HollowSovereign_43: -3884505208455172982
+      Boss_HollowSovereign_44: 4039893842079027600
+      Boss_HollowSovereign_45: 5460739269511101446
+      Boss_HollowSovereign_46: -3630169535817983062
+      Boss_HollowSovereign_47: 7260927976953579851
+      Boss_HollowSovereign_48: -6436328274615438441
+      Boss_HollowSovereign_49: -528774089734337558
+      Boss_HollowSovereign_5: -5214418263648024371
+      Boss_HollowSovereign_50: 4806840909898406166
+      Boss_HollowSovereign_51: -5224363818472735632
+      Boss_HollowSovereign_52: -4048497630487725785
+      Boss_HollowSovereign_53: 620227683478104588
+      Boss_HollowSovereign_54: -4944915662171361318
+      Boss_HollowSovereign_55: -7301891107328069882
+      Boss_HollowSovereign_56: -1127438308120959062
+      Boss_HollowSovereign_57: 7182199692416918027
+      Boss_HollowSovereign_58: 5985100499428103604
+      Boss_HollowSovereign_59: 1623707199438125139
+      Boss_HollowSovereign_6: 9212967096690515028
+      Boss_HollowSovereign_60: -6815710860202641151
+      Boss_HollowSovereign_61: 8048245658689292486
+      Boss_HollowSovereign_62: -2903327158828806451
+      Boss_HollowSovereign_63: -1944342938484706261
+      Boss_HollowSovereign_64: 4551694534281061046
+      Boss_HollowSovereign_65: -1457895105210764765
+      Boss_HollowSovereign_66: 7880678345457919450
+      Boss_HollowSovereign_67: -3850578882887288832
+      Boss_HollowSovereign_68: -6375468551027259061
+      Boss_HollowSovereign_69: -3950250353969598319
+      Boss_HollowSovereign_7: -3883433163667186021
+      Boss_HollowSovereign_70: -8053456888874670458
+      Boss_HollowSovereign_71: 5342581479169042295
+      Boss_HollowSovereign_72: -8709672499472979614
+      Boss_HollowSovereign_73: -9040202404686024278
+      Boss_HollowSovereign_74: -7922321545035224074
+      Boss_HollowSovereign_75: 3168733788264932194
+      Boss_HollowSovereign_76: 1358919886078531883
+      Boss_HollowSovereign_77: 624149473587214523
+      Boss_HollowSovereign_78: 2492931639449680175
+      Boss_HollowSovereign_79: -8939119593449288706
+      Boss_HollowSovereign_8: 3233716816884172789
+      Boss_HollowSovereign_80: 6649064281234647025
+      Boss_HollowSovereign_81: 8621585217265513605
+      Boss_HollowSovereign_82: 5931426865166427464
+      Boss_HollowSovereign_83: 772917500622815050
+      Boss_HollowSovereign_84: 5266175625197480551
+      Boss_HollowSovereign_85: -3078197163932528373
+      Boss_HollowSovereign_86: -3301719980130317842
+      Boss_HollowSovereign_87: -147545341142526543
+      Boss_HollowSovereign_88: -1573587796625154412
+      Boss_HollowSovereign_89: 1075950653108403751
+      Boss_HollowSovereign_9: 922013120120492528
+      Boss_HollowSovereign_90: -6951998464597417203
+      Boss_HollowSovereign_91: -8072404081818486916
+      Boss_HollowSovereign_92: -6292930677728787503
+      Boss_HollowSovereign_93: -23134035997683448
+      Boss_HollowSovereign_94: -7605159777092495737
+      Boss_HollowSovereign_95: -42997948062951827
+      Boss_HollowSovereign_96: -4900859779625431819
+      Boss_HollowSovereign_97: -6913580828651933661
+      Boss_HollowSovereign_98: 2989248718471315974
+      Boss_HollowSovereign_99: -7148116881837131364
+      Boss_HollowSovereign_Cast_0: 1771683845
+      Boss_HollowSovereign_Cast_1: 1875058904
+      Boss_HollowSovereign_Cast_2: -1030622411
+      Boss_HollowSovereign_Cast_3: -1556565086
+      Boss_HollowSovereign_Cast_4: 614207258
+      Boss_HollowSovereign_Cast_5: 276764821
+      Boss_HollowSovereign_Cast_6: -541305900
+      Boss_HollowSovereign_Cast_7: 1092201467
+      Boss_HollowSovereign_Combo_0: -1810992330
+      Boss_HollowSovereign_Combo_1: 368592515
+      Boss_HollowSovereign_Combo_2: -1449967807
+      Boss_HollowSovereign_Combo_3: 1040915725
+      Boss_HollowSovereign_Combo_4: 50070831
+      Boss_HollowSovereign_Combo_5: 902936071
+      Boss_HollowSovereign_Combo_6: -1879200359
+      Boss_HollowSovereign_Combo_7: -263394190
+      Boss_HollowSovereign_Combo_8: -203685978
+      Boss_HollowSovereign_Combo_9: 617980000
+      Boss_HollowSovereign_Death_0: 820427148
+      Boss_HollowSovereign_Death_1: -374842420
+      Boss_HollowSovereign_Death_2: -1992745347
+      Boss_HollowSovereign_Death_3: 1716134772
+      Boss_HollowSovereign_Death_4: 288207410
+      Boss_HollowSovereign_Death_5: -1750833040
+      Boss_HollowSovereign_Death_6: 432945195
+      Boss_HollowSovereign_Death_7: -2091265321
+      Boss_HollowSovereign_Death_8: -2085592334
+      Boss_HollowSovereign_Death_9: 2075423191
+      Boss_HollowSovereign_Glide_0: 2037707496
+      Boss_HollowSovereign_Glide_1: -2066822627
+      Boss_HollowSovereign_Glide_2: 963995422
+      Boss_HollowSovereign_Glide_3: 1689150982
+      Boss_HollowSovereign_Glide_4: 314292855
+      Boss_HollowSovereign_Glide_5: 170485758
+      Boss_HollowSovereign_Glide_6: -41428553
+      Boss_HollowSovereign_Glide_7: -1679641730
+      Boss_HollowSovereign_Hurt_0: -691719960
+      Boss_HollowSovereign_Hurt_1: -2122810551
+      Boss_HollowSovereign_Hurt_2: -1389577184
+      Boss_HollowSovereign_Hurt_3: -1780617229
+      Boss_HollowSovereign_Idle_0: -1542670881
+      Boss_HollowSovereign_Idle_1: 1661103164
+      Boss_HollowSovereign_Idle_2: -363682871
+      Boss_HollowSovereign_Idle_3: -1661509218
+      Boss_HollowSovereign_Idle_4: 1602720401
+      Boss_HollowSovereign_Idle_5: -703685944
+      Boss_HollowSovereign_Teleport_0: 375146762
+      Boss_HollowSovereign_Teleport_1: 445955569
+      Boss_HollowSovereign_Teleport_2: 1646130357
+      Boss_HollowSovereign_Teleport_3: 1857388378
+      Boss_HollowSovereign_Teleport_4: 1344732966
+      Boss_HollowSovereign_Teleport_5: 67083839
+      Boss_HollowSovereign_Teleport_6: 1931100763
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

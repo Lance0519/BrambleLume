@@ -94,6 +94,8 @@ namespace Bramblelume.Core
             Physics2D.IgnoreLayerCollision(enemyAttackLayer, enemyAttackLayer, true);
             Physics2D.IgnoreLayerCollision(playerAttackLayer, groundLayer, true);
             Physics2D.IgnoreLayerCollision(enemyAttackLayer, groundLayer, true);
+            Physics2D.IgnoreLayerCollision(playerAttackLayer, platformLayer, true);
+            Physics2D.IgnoreLayerCollision(enemyAttackLayer, platformLayer, true);
 
             // =========================================================
             // 4. LEVEL TRIGGERS (PICKUPS, HAZARDS, CHECKPOINTS)

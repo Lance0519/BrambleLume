@@ -448,6 +448,134 @@ namespace Bramblelume.Editor
             Debug.Log("<color=#FFD700>[BramblelumePacingTools] All 5 stages rebuilt cleanly with Stage Duration Plan (Tier A + Tier B + Modular Chunks + Pacing Report)!</color>");
         }
 
+        /// <summary>
+        /// 1-click confirmation-guarded menu item to apply the merged HUD, Stage 1-5 platform/pacing
+        /// layouts (including Stage 1 tree clearances and Stage 5 custom King Slime boss + pre-boss checkpoint),
+        /// HowToPlay updates, stage previews, and pacing report inside the open Unity 6000.6.0f1 Editor.
+        /// </summary>
+        [MenuItem("Tools/Bramblelume/Sync Merged Stages & HUD (Stages 1-5 + HowToPlay + HUD)", false, 59)]
+        public static void SyncMergedStagesAndHUDMenu()
+        {
+            if (EditorApplication.isPlayingOrWillChangePlaymode || EditorApplication.isPlaying)
+            {
+                Debug.LogWarning("[BramblelumePacingTools] Stop Play Mode before running Sync Merged Stages & HUD.");
+                return;
+            }
+
+            Scene originalScene = SceneManager.GetActiveScene();
+            if (originalScene.isDirty)
+            {
+                EditorUtility.DisplayDialog(
+                    "Unsaved Changes Detected",
+                    $"Scene '{originalScene.name}' has unsaved changes. Save or discard them before running Sync Merged Stages & HUD.",
+                    "OK");
+                return;
+            }
+
+            bool confirmed = EditorUtility.DisplayDialog(
+                "Sync Merged Stages 1-5, HowToPlay & HUD?",
+                "This will cleanly rebuild in Unity 6000.6.0f1:\n" +
+                "- Canvas_GameplayHUD.prefab (touch button icons, torch contrast, TIME/BEST/GEMS/PAR)\n" +
+                "- Stage_01..Stage_05 (all added detour/watchtower/canopy/second-climb/shield-hall platforms, Stage 1 Tree_01/Tree_04 clearances, Stage 5 custom Blender King Slime + Checkpoint_PreBoss, and all 5 parallax layers intact)\n" +
+                "- HowToPlay.unity (updated mobile training copy & -14f top button offsets)\n" +
+                "- Stage Previews, Menu.unity, and Docs/stage-pacing.md\n\n" +
+                "Warning: Any unsaved or unrecorded manual edits inside Stage_01..05 or HowToPlay will be overwritten.",
+                "Sync & Rebuild All",
+                "Cancel");
+
+            if (!confirmed) return;
+
+            string prevPath = originalScene.path;
+            BatchRebuildAllStagesAndHUD();
+            BramblelumeStagePreviewBuilder.CaptureAllStagePreviews();
+            BramblelumeMenuBuilder.BuildMenuScene();
+            BramblelumeSettingsBuilder.BuildSettingsScene();
+            AssetDatabase.SaveAssets();
+
+            if (!string.IsNullOrEmpty(prevPath) && File.Exists(prevPath))
+            {
+                EditorSceneManager.OpenScene(prevPath, OpenSceneMode.Single);
+            }
+
+            Debug.Log("<color=#55FF55>[BramblelumePacingTools] Sync Merged Stages & HUD complete! Run 'Tools/Bramblelume/Validate Stage' on Stages 1-5 to verify.</color>");
+        }
+
+        /// <summary>
+        /// Fast 1-click UI-only rebuild (Menu.unity, Settings.unity, Canvas_GameplayHUD.prefab, and stage HUD links)
+        /// without rebuilding stage terrain.
+        /// </summary>
+        [MenuItem("Tools/Bramblelume/Rebuild UI Only (Menu + Settings + HUD)", false, 60)]
+        public static void RebuildUIOnlyMenu()
+        {
+            if (EditorApplication.isPlayingOrWillChangePlaymode || EditorApplication.isPlaying)
+            {
+                Debug.LogWarning("[BramblelumePacingTools] Stop Play Mode before rebuilding UI.");
+                return;
+            }
+
+            Scene originalScene = SceneManager.GetActiveScene();
+            if (originalScene.isDirty)
+            {
+                EditorUtility.DisplayDialog(
+                    "Unsaved Changes Detected",
+                    $"Scene '{originalScene.name}' has unsaved changes. Save or discard them first.",
+                    "OK");
+                return;
+            }
+
+            string prevPath = originalScene.path;
+            BramblelumeHUDBuilder.ForceRebuildHUDAndAllStages();
+            BramblelumeSettingsBuilder.BuildSettingsScene();
+            BramblelumeMenuBuilder.BuildMenuScene();
+            AssetDatabase.SaveAssets();
+
+            if (!string.IsNullOrEmpty(prevPath) && File.Exists(prevPath))
+            {
+                EditorSceneManager.OpenScene(prevPath, OpenSceneMode.Single);
+            }
+
+            Debug.Log("<color=#55FF55>[BramblelumePacingTools] UI rebuild complete (Menu, Settings, and Gameplay HUD synced)!</color>");
+        }
+
+        /// <summary>
+        /// Explicit CLI / batchmode entry point (-executeMethod Bramblelume.Editor.BramblelumePacingTools.BatchRebuildAllStagesAndHUD).
+        /// Rebuilds Canvas_GameplayHUD.prefab, pacing chunk prefabs, Stage_01..05, and HowToPlay.unity
+        /// cleanly against hydrated LFS assets without modal dialogs. Never auto-runs on Editor load.
+        /// </summary>
+        public static void BatchRebuildAllStagesAndHUD()
+        {
+            BramblelumeHUDBuilder.BuildHUDPrefab();
+
+            // Keep Stage1_Kit HUD copy in sync with the primary shared HUD prefab
+            const string primaryHud = "Assets/Game/Prefabs/UI/Canvas_GameplayHUD.prefab";
+            const string kitHud = "Assets/Game/Prefabs/Stage1_Kit/07_Player_Camera_HUD/Canvas_GameplayHUD.prefab";
+            if (File.Exists(primaryHud) && File.Exists(kitHud))
+            {
+                GameObject hudSource = AssetDatabase.LoadAssetAtPath<GameObject>(primaryHud);
+                if (hudSource != null)
+                {
+                    GameObject tempInst = (GameObject)PrefabUtility.InstantiatePrefab(hudSource);
+                    PrefabUtility.UnpackPrefabInstance(tempInst, PrefabUnpackMode.Completely, InteractionMode.AutomatedAction);
+                    PrefabUtility.SaveAsPrefabAsset(tempInst, kitHud);
+                    UnityEngine.Object.DestroyImmediate(tempInst);
+                }
+            }
+
+            BuildAllPacingChunkPrefabs();
+
+            BramblelumeStage1Builder.BuildStage1();
+            BramblelumeStage2Builder.BuildStage2();
+            BramblelumeStage3Builder.BuildStage3();
+            BramblelumeStage4Builder.BuildStage4();
+            BramblelumeStage5Builder.BuildStage5();
+            BramblelumeHowToPlayBuilder.BuildHowToPlayScene();
+
+            AssetDatabase.SaveAssets();
+            GenerateStagePacingReport();
+
+            Debug.Log("[BramblelumePacingTools] BatchRebuildAllStagesAndHUD completed cleanly for HUD, Stage_01..05, and HowToPlay.");
+        }
+
         // =========================================================================
         // SHARED MATH & HELPERS
         // =========================================================================

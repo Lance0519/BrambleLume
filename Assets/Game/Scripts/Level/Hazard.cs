@@ -40,44 +40,91 @@ namespace Bramblelume.Level
             }
         }
 
+        private void OnTriggerStay2D(Collider2D other)
+        {
+            if (other.CompareTag("Player") || other.transform.root.CompareTag("Player"))
+            {
+                ApplyHazard(other.transform.root.gameObject);
+            }
+        }
+
         private void ApplyHazard(GameObject playerObj)
         {
             var health = playerObj.GetComponent<PlayerHealth>();
             if (health == null || !health.IsAlive) return;
 
-            health.TakeDamage(damage);
+            var pc = playerObj.GetComponent<PlayerController>();
+            if (pc != null && pc.IsRecoveringFromHazard) return;
 
-            if (hazardType == HazardType.KillZonePit)
+            if (hazardType == HazardType.Spikes)
             {
-                // If alive after falling in pit, return to checkpoint
-                if (health.IsAlive && StageManager.Instance != null)
+                // Respect active post-hit or roll invulnerability frames on spikes
+                if (health.IsInvulnerable) return;
+
+                health.TakeDamage(damage);
+
+                if (health.IsAlive)
                 {
-                    Vector3 respawnPos = StageManager.Instance.ActiveRespawnPosition;
-                    var pc = playerObj.GetComponent<PlayerController>();
                     if (pc != null)
                     {
-                        pc.Teleport(respawnPos);
+                        pc.RecoverToLastSafeGround(isSpikeHazard: true, spikeKnockback: spikeKnockback);
                     }
                     else
                     {
-                        playerObj.transform.position = respawnPos;
                         var rb = playerObj.GetComponent<Rigidbody2D>();
-                        if (rb != null) rb.linearVelocity = Vector2.zero;
+                        if (rb != null) rb.linearVelocity = spikeKnockback;
                     }
                 }
                 else
                 {
-                    // If killed by pit fall, freeze velocity so they don't fall forever during death sequence
                     var rb = playerObj.GetComponent<Rigidbody2D>();
                     if (rb != null) rb.linearVelocity = Vector2.zero;
                 }
             }
-            else if (hazardType == HazardType.Spikes)
+            else if (hazardType == HazardType.KillZonePit)
             {
+                TriggerKillZoneFall(playerObj, damage);
+            }
+        }
+
+        /// <summary>
+        /// Universal pit-fall damage and safe-ledge rescue handler shared by KillZone colliders
+        /// and StageManager's hard Y-floor failsafe so the hero can never fall infinitely.
+        /// </summary>
+        public static void TriggerKillZoneFall(GameObject playerObj, int fallDamage = 1)
+        {
+            if (playerObj == null) return;
+
+            var health = playerObj.GetComponent<PlayerHealth>();
+            if (health == null || !health.IsAlive) return;
+
+            var pc = playerObj.GetComponent<PlayerController>();
+            if (pc != null && pc.IsRecoveringFromHazard) return;
+
+            // Deduct 1 heart if vulnerable; still rescue back to last safe ledge even if i-frames or god-mode absorbed damage
+            health.TakeDamage(Mathf.Max(1, fallDamage));
+
+            if (health.IsAlive)
+            {
+                if (pc != null)
+                {
+                    pc.RecoverToLastSafeGround(isSpikeHazard: false);
+                }
+                else if (StageManager.Instance != null)
+                {
+                    playerObj.transform.position = StageManager.Instance.ActiveRespawnPosition;
+                    var rb = playerObj.GetComponent<Rigidbody2D>();
+                    if (rb != null) rb.linearVelocity = Vector2.zero;
+                }
+            }
+            else
+            {
+                // Freeze velocity & gravity on fatal pit fall so the knight doesn't drop off-screen during death anim
                 var rb = playerObj.GetComponent<Rigidbody2D>();
                 if (rb != null)
                 {
-                    rb.linearVelocity = spikeKnockback;
+                    rb.linearVelocity = Vector2.zero;
+                    rb.gravityScale = 0f;
                 }
             }
         }

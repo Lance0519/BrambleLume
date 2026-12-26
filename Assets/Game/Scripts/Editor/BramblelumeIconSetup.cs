@@ -5,8 +5,8 @@ using UnityEngine;
 namespace Bramblelume.Editor
 {
     /// <summary>
-    /// Configures the game logo as the official Android App Icon, Default Application Icon,
-    /// and Splash Screen Logo in Unity PlayerSettings (AGENTS.md & Concept 10).
+    /// Configures the game logo as the official Android App Icon and Default Application Icon
+    /// in Unity PlayerSettings (AGENTS.md & Concept 10). Custom splash screen logos are kept cleared.
     /// </summary>
     [InitializeOnLoad]
     public static class BramblelumeIconSetup
@@ -45,20 +45,15 @@ namespace Bramblelume.Editor
             // 2. Set Android App Icons
             PlayerSettings.SetIcons(UnityEditor.Build.NamedBuildTarget.Android, defaultIcons, IconKind.Application);
 
-            // 3. Set Splash Screen Logo
-            Sprite logoSprite = AssetDatabase.LoadAssetAtPath<Sprite>(LogoPath);
-            if (logoSprite != null)
-            {
-                PlayerSettings.SplashScreenLogo splashLogo = PlayerSettings.SplashScreenLogo.Create(2.5f, logoSprite);
-                PlayerSettings.SplashScreen.logos = new PlayerSettings.SplashScreenLogo[] { splashLogo };
-            }
+            // 3. Keep custom splash screen logos cleared (App Icon only; no custom startup splash logo)
+            PlayerSettings.SplashScreen.logos = System.Array.Empty<PlayerSettings.SplashScreenLogo>();
 
             // 4. Ensure Company & Product Name
             PlayerSettings.companyName = "Justine Martin & Jaron Condes";
             PlayerSettings.productName = "Bramblelume";
 
             AssetDatabase.SaveAssets();
-            Debug.Log("[BramblelumeIconSetup] Successfully applied Logo as Default Icon, Android App Icon, and Splash Screen Logo!");
+            Debug.Log("[BramblelumeIconSetup] Successfully applied Logo as Default Icon and Android App Icon (custom splash logo cleared).");
         }
     }
 }

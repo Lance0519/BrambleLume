@@ -162,7 +162,7 @@ namespace Bramblelume.UI
             sb.Append("HEARTS: ");
             for (int i = 0; i < max; i++)
             {
-                sb.Append(i < current ? "<color=#FF3B30>♥</color> " : "<color=#555555>♡</color> ");
+                sb.Append(i < current ? "<color=#FF3B30>[+]</color> " : "<color=#555555>[-]</color> ");
             }
             heartsText.text = sb.ToString();
         }
@@ -173,10 +173,10 @@ namespace Bramblelume.UI
             lastOrbs = current;
 
             sb.Clear();
-            sb.Append("ORBS: ");
+            sb.Append("ENERGY: ");
             for (int i = 0; i < max; i++)
             {
-                sb.Append(i < current ? "<color=#007AFF>●</color> " : "<color=#555555>○</color> ");
+                sb.Append(i < current ? "<color=#007AFF>[E]</color> " : "<color=#555555>[.]</color> ");
             }
             orbsText.text = sb.ToString();
         }

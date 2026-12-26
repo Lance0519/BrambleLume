@@ -1,0 +1,1602 @@
+fileFormatVersion: 2
+guid: b6c4fd5e297833f45bedb4d3a5b75f1d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3881607411003245397
+    second: Boss_DreadwingBat_0
+  - first:
+      213: 3772319851180536742
+    second: Boss_DreadwingBat_1
+  - first:
+      213: -5704014168350490063
+    second: Boss_DreadwingBat_2
+  - first:
+      213: -779326209315017250
+    second: Boss_DreadwingBat_3
+  - first:
+      213: -2252729922857298891
+    second: Boss_DreadwingBat_4
+  - first:
+      213: -8645704594829325522
+    second: Boss_DreadwingBat_5
+  - first:
+      213: 3792729677406939016
+    second: Boss_DreadwingBat_6
+  - first:
+      213: 1990629183384556239
+    second: Boss_DreadwingBat_7
+  - first:
+      213: 1591491380430952434
+    second: Boss_DreadwingBat_8
+  - first:
+      213: -4228799480459162785
+    second: Boss_DreadwingBat_9
+  - first:
+      213: -242126884593608201
+    second: Boss_DreadwingBat_10
+  - first:
+      213: 705189311641809819
+    second: Boss_DreadwingBat_11
+  - first:
+      213: 3335428515494585934
+    second: Boss_DreadwingBat_12
+  - first:
+      213: 5805060713768530742
+    second: Boss_DreadwingBat_13
+  - first:
+      213: 625620557223388342
+    second: Boss_DreadwingBat_14
+  - first:
+      213: 3357474750673045409
+    second: Boss_DreadwingBat_15
+  - first:
+      213: -7970283674891016929
+    second: Boss_DreadwingBat_16
+  - first:
+      213: 7046010741231815901
+    second: Boss_DreadwingBat_17
+  - first:
+      213: 7122200294826286081
+    second: Boss_DreadwingBat_18
+  - first:
+      213: 8168647281005911705
+    second: Boss_DreadwingBat_19
+  - first:
+      213: 5682781859417399805
+    second: Boss_DreadwingBat_20
+  - first:
+      213: 2521683421471925551
+    second: Boss_DreadwingBat_21
+  - first:
+      213: 2933867389095331757
+    second: Boss_DreadwingBat_22
+  - first:
+      213: -2124940599466917984
+    second: Boss_DreadwingBat_23
+  - first:
+      213: -6991319328077734209
+    second: Boss_DreadwingBat_24
+  - first:
+      213: 292864551856981227
+    second: Boss_DreadwingBat_25
+  - first:
+      213: -6634476334736841184
+    second: Boss_DreadwingBat_26
+  - first:
+      213: 6754229287594663434
+    second: Boss_DreadwingBat_27
+  - first:
+      213: -4827275979968829531
+    second: Boss_DreadwingBat_28
+  - first:
+      213: -4616550557337129201
+    second: Boss_DreadwingBat_29
+  - first:
+      213: 1547383807497087522
+    second: Boss_DreadwingBat_30
+  - first:
+      213: -427609076931680005
+    second: Boss_DreadwingBat_31
+  - first:
+      213: -2922948151030001887
+    second: Boss_DreadwingBat_32
+  - first:
+      213: -8490556540718940327
+    second: Boss_DreadwingBat_33
+  - first:
+      213: -1914331255871942752
+    second: Boss_DreadwingBat_34
+  - first:
+      213: 5370007803286219511
+    second: Boss_DreadwingBat_35
+  - first:
+      213: -4255309587093263471
+    second: Boss_DreadwingBat_36
+  - first:
+      213: 7808976946692072411
+    second: Boss_DreadwingBat_37
+  - first:
+      213: 8751762677599137286
+    second: Boss_DreadwingBat_38
+  - first:
+      213: 8323482361972296471
+    second: Boss_DreadwingBat_39
+  - first:
+      213: -6931964514001998717
+    second: Boss_DreadwingBat_40
+  - first:
+      213: 9042369842503353699
+    second: Boss_DreadwingBat_41
+  - first:
+      213: 5450152016880960841
+    second: Boss_DreadwingBat_42
+  - first:
+      213: 5339854933144192166
+    second: Boss_DreadwingBat_43
+  - first:
+      213: -7614603133064517464
+    second: Boss_DreadwingBat_44
+  - first:
+      213: 4687442788280877984
+    second: Boss_DreadwingBat_45
+  - first:
+      213: -6421994011005654639
+    second: Boss_DreadwingBat_46
+  - first:
+      213: -5878371944369331673
+    second: Boss_DreadwingBat_47
+  - first:
+      213: -8402961563530068770
+    second: Boss_DreadwingBat_48
+  - first:
+      213: 13375194401458181
+    second: Boss_DreadwingBat_49
+  - first:
+      213: 9119934293883037501
+    second: Boss_DreadwingBat_50
+  - first:
+      213: -5256346846608985527
+    second: Boss_DreadwingBat_51
+  - first:
+      213: -7567946078143549606
+    second: Boss_DreadwingBat_52
+  - first:
+      213: 8041149364156134701
+    second: Boss_DreadwingBat_53
+  - first:
+      213: 4698045256253340257
+    second: Boss_DreadwingBat_54
+  - first:
+      213: 7534337818734630881
+    second: Boss_DreadwingBat_55
+  - first:
+      213: 3073732307505239262
+    second: Boss_DreadwingBat_56
+  - first:
+      213: -7466745661389074038
+    second: Boss_DreadwingBat_57
+  - first:
+      213: 1796030461136883309
+    second: Boss_DreadwingBat_58
+  - first:
+      213: -3633994133432296522
+    second: Boss_DreadwingBat_59
+  - first:
+      213: 2795567194327102827
+    second: Boss_DreadwingBat_60
+  - first:
+      213: -7479765616612919376
+    second: Boss_DreadwingBat_61
+  - first:
+      213: 305626133962268273
+    second: Boss_DreadwingBat_62
+  - first:
+      213: -6840060005348267292
+    second: Boss_DreadwingBat_63
+  - first:
+      213: -2334187612375874339
+    second: Boss_DreadwingBat_64
+  - first:
+      213: -5821870246831870888
+    second: Boss_DreadwingBat_65
+  - first:
+      213: -8679738078774114526
+    second: Boss_DreadwingBat_66
+  - first:
+      213: 2890098384546839263
+    second: Boss_DreadwingBat_67
+  - first:
+      213: 8055765461772845697
+    second: Boss_DreadwingBat_68
+  - first:
+      213: 8555819802600435615
+    second: Boss_DreadwingBat_69
+  - first:
+      213: -4292095523742904093
+    second: Boss_DreadwingBat_70
+  - first:
+      213: -5548953455087823338
+    second: Boss_DreadwingBat_71
+  - first:
+      213: 8848833858912294558
+    second: Boss_DreadwingBat_72
+  - first:
+      213: 4205815067971081992
+    second: Boss_DreadwingBat_73
+  - first:
+      213: -4486986733266945969
+    second: Boss_DreadwingBat_74
+  - first:
+      213: 8051982420576313684
+    second: Boss_DreadwingBat_75
+  - first:
+      213: -3425289254927723019
+    second: Boss_DreadwingBat_76
+  - first:
+      213: 5370172518018922676
+    second: Boss_DreadwingBat_77
+  - first:
+      213: 1321816984705417292
+    second: Boss_DreadwingBat_78
+  - first:
+      213: 5421689601029552147
+    second: Boss_DreadwingBat_79
+  - first:
+      213: -4141093131438497010
+    second: Boss_DreadwingBat_80
+  - first:
+      213: 8289924678022259060
+    second: Boss_DreadwingBat_81
+  - first:
+      213: 503679339302922542
+    second: Boss_DreadwingBat_82
+  - first:
+      213: -4587170572696706035
+    second: Boss_DreadwingBat_83
+  - first:
+      213: 8752617152991628628
+    second: Boss_DreadwingBat_84
+  - first:
+      213: -1424909820489177954
+    second: Boss_DreadwingBat_85
+  - first:
+      213: 7825268609189431421
+    second: Boss_DreadwingBat_86
+  - first:
+      213: -7488887022814670526
+    second: Boss_DreadwingBat_87
+  - first:
+      213: -8533155724746341091
+    second: Boss_DreadwingBat_88
+  - first:
+      213: 8114367418454193761
+    second: Boss_DreadwingBat_89
+  - first:
+      213: 6381539021653314184
+    second: Boss_DreadwingBat_90
+  - first:
+      213: -12802357273759410
+    second: Boss_DreadwingBat_91
+  - first:
+      213: -5648410939130916571
+    second: Boss_DreadwingBat_92
+  - first:
+      213: -2992399921754953774
+    second: Boss_DreadwingBat_93
+  - first:
+      213: 4348581940521849385
+    second: Boss_DreadwingBat_94
+  - first:
+      213: -4324462435707060054
+    second: Boss_DreadwingBat_95
+  - first:
+      213: -9186130883531511404
+    second: Boss_DreadwingBat_96
+  - first:
+      213: 3614914454991602979
+    second: Boss_DreadwingBat_97
+  - first:
+      213: -8835512773720558237
+    second: Boss_DreadwingBat_98
+  - first:
+      213: 7838900470982483634
+    second: Boss_DreadwingBat_99
+  - first:
+      213: 2598698416689697759
+    second: Boss_DreadwingBat_100
+  - first:
+      213: 5101745679285961299
+    second: Boss_DreadwingBat_101
+  - first:
+      213: 1390787949723875881
+    second: Boss_DreadwingBat_102
+  - first:
+      213: -3422987778229792415
+    second: Boss_DreadwingBat_103
+  - first:
+      213: -980267402227889977
+    second: Boss_DreadwingBat_104
+  - first:
+      213: -1371982955605664723
+    second: Boss_DreadwingBat_105
+  - first:
+      213: 8378216095926092148
+    second: Boss_DreadwingBat_106
+  - first:
+      213: 6197596174367953864
+    second: Boss_DreadwingBat_107
+  - first:
+      213: 7289584022353625405
+    second: Boss_DreadwingBat_108
+  - first:
+      213: 8287746461221275996
+    second: Boss_DreadwingBat_109
+  - first:
+      213: -1582017113262666664
+    second: Boss_DreadwingBat_110
+  - first:
+      213: -2705326831380634677
+    second: Boss_DreadwingBat_111
+  - first:
+      213: 6977133443009083813
+    second: Boss_DreadwingBat_112
+  - first:
+      213: 8426816784618128393
+    second: Boss_DreadwingBat_113
+  - first:
+      213: 7006179084441216403
+    second: Boss_DreadwingBat_114
+  - first:
+      213: -1345411972378809242
+    second: Boss_DreadwingBat_115
+  - first:
+      213: -1546160978665657394
+    second: Boss_DreadwingBat_116
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 210
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Flight_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1470
+        width: 212
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9b6ddd51614a954ab07d30a961c1a95
+      internalID: -324212450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Flight_1
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 1470
+        width: 218
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09fb21243d0a30840b32b3eb8d5beefa
+      internalID: -1967137293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Flight_2
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 1470
+        width: 216
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c27ac88321e14e4bb5d96cb338470b7
+      internalID: 1677314096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Flight_3
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 1470
+        width: 274
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5e02d0c718b30d46afdd076c321a392
+      internalID: 1367256076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Flight_4
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 1470
+        width: 274
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a49dba6e66df8da47a41062f26d83936
+      internalID: -1169788491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Flight_5
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 1470
+        width: 248
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b3cec96004b15c47bf7eb93b6506119
+      internalID: -2009777623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Flight_6
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 1470
+        width: 198
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f3c4952c42293040ac67831a14f4547
+      internalID: -1101574766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Flight_7
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 1470
+        width: 202
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f9c1e08e1a4f17499b338636157f902
+      internalID: -862668336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Screech_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1196
+        width: 220
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f5854f67c6dd6b4cbd441b9f9bc6e40
+      internalID: -1535946619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Screech_1
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1196
+        width: 134
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d978ed9025088f40b5b1620bd967167
+      internalID: 96737745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Screech_2
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 1196
+        width: 210
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5918fec064323c4d9858e71dfdffcf5
+      internalID: -1078676667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Screech_3
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 1196
+        width: 40
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 892f6d21cc9c96e4d99815f39c4e7ac5
+      internalID: -1362436756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Screech_4
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 1196
+        width: 280
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c16c4db74d6fc8f44b9520299202e6eb
+      internalID: -2079706411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Screech_5
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 1196
+        width: 280
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d92bd352146254b4a97d014af929a245
+      internalID: -378621243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Screech_6
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 1196
+        width: 270
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e63682cab9abd194295350e23c40c9fd
+      internalID: -240075972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Dive_0
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 900
+        width: 194
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41477e42353b4084f8204c5373334b57
+      internalID: -241415133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Dive_1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 900
+        width: 236
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b79866d2b73a6643b3d3815918afbfc
+      internalID: -1022234672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Dive_2
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 900
+        width: 220
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c9eec9c445a3374382973587e38365e
+      internalID: -1442027779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Dive_3
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 900
+        width: 262
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d974abe5f0575134893c3c80c8160dee
+      internalID: 1319812514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Dive_4
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 900
+        width: 272
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d6f1781c0aaaec4291b0f4967691959
+      internalID: 1001841919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Dive_5
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 900
+        width: 282
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebb0b22b887732b49863fc827a647d5e
+      internalID: 1125761652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Dive_6
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 900
+        width: 276
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07c41ab68a80ea343a79962b2f0c3e5c
+      internalID: -321187411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Dive_7
+      rect:
+        serializedVersion: 2
+        x: 2062
+        y: 900
+        width: 250
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32211435425e2564ba85c962e463b1c2
+      internalID: 313829490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Stun_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 598
+        width: 278
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4da1a018a95dd445ba2421852e56be6
+      internalID: 1507537427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Stun_1
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 598
+        width: 274
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41bf099853e057c49be372bccf433ecc
+      internalID: -327205240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Stun_2
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 598
+        width: 246
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d08986db7af3b4e4f918a9a15cfc0090
+      internalID: 1180524496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Stun_3
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 598
+        width: 238
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79007ee1925604c48abd5fb57761a399
+      internalID: -835118211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 324
+        width: 266
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37d421166bfee794bbc0630d302f4dd6
+      internalID: 1015878493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 324
+        width: 256
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b6ba8e1ffbc8be49a4507553c387fe6
+      internalID: -738656387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 324
+        width: 252
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47f901aae59fb3045bc8038cc1dc245f
+      internalID: 496945799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 324
+        width: 276
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02cd778bbc07b40478b583357de96ad9
+      internalID: -182629217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Death_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 16
+        width: 272
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e37bd20f23459c469b7467c84b27b56
+      internalID: 1626727447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Death_1
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 16
+        width: 236
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5228445c43fc9fa46b0d269ff5d25694
+      internalID: -547455004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Death_2
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 16
+        width: 244
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e63b82f26ed90541ac258a306ab7bce
+      internalID: -451814201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Death_3
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 16
+        width: 32
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 280b85d17a023a3499869b090b5a2e61
+      internalID: 949643952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Death_4
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 16
+        width: 216
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3b6c702222c51c48b0a45b6c2d25de1
+      internalID: -2097654899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Death_5
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 16
+        width: 236
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1034ac5ac8a4374a97b459837681f48
+      internalID: 1110034650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Death_6
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 16
+        width: 216
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ce7561d832f2134e86075c91a719ad8
+      internalID: 2110549210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Death_7
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 16
+        width: 98
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7ef147e36747e34bbe4efad5dca3784
+      internalID: 1009118125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Death_8
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 16
+        width: 112
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1d1e1ca4d4b9db418e32ea1657a03f3
+      internalID: -1917360171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Death_9
+      rect:
+        serializedVersion: 2
+        x: 2114
+        y: 16
+        width: 34
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9fb7ebba3b1b384687675999c9364bd
+      internalID: -373053633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Death_10
+      rect:
+        serializedVersion: 2
+        x: 2146
+        y: 16
+        width: 56
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e03696acb470ace458582172e5d877d2
+      internalID: 1374929522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DreadwingBat_Death_11
+      rect:
+        serializedVersion: 2
+        x: 2214
+        y: 16
+        width: 62
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a30d622655956bc45bf09cf5808bc98c
+      internalID: -1808111106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3c210f3093a28a640a70e664493ce98d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_DreadwingBat_0: 3881607411003245397
+      Boss_DreadwingBat_1: 3772319851180536742
+      Boss_DreadwingBat_10: -242126884593608201
+      Boss_DreadwingBat_100: 2598698416689697759
+      Boss_DreadwingBat_101: 5101745679285961299
+      Boss_DreadwingBat_102: 1390787949723875881
+      Boss_DreadwingBat_103: -3422987778229792415
+      Boss_DreadwingBat_104: -980267402227889977
+      Boss_DreadwingBat_105: -1371982955605664723
+      Boss_DreadwingBat_106: 8378216095926092148
+      Boss_DreadwingBat_107: 6197596174367953864
+      Boss_DreadwingBat_108: 7289584022353625405
+      Boss_DreadwingBat_109: 8287746461221275996
+      Boss_DreadwingBat_11: 705189311641809819
+      Boss_DreadwingBat_110: -1582017113262666664
+      Boss_DreadwingBat_111: -2705326831380634677
+      Boss_DreadwingBat_112: 6977133443009083813
+      Boss_DreadwingBat_113: 8426816784618128393
+      Boss_DreadwingBat_114: 7006179084441216403
+      Boss_DreadwingBat_115: -1345411972378809242
+      Boss_DreadwingBat_116: -1546160978665657394
+      Boss_DreadwingBat_12: 3335428515494585934
+      Boss_DreadwingBat_13: 5805060713768530742
+      Boss_DreadwingBat_14: 625620557223388342
+      Boss_DreadwingBat_15: 3357474750673045409
+      Boss_DreadwingBat_16: -7970283674891016929
+      Boss_DreadwingBat_17: 7046010741231815901
+      Boss_DreadwingBat_18: 7122200294826286081
+      Boss_DreadwingBat_19: 8168647281005911705
+      Boss_DreadwingBat_2: -5704014168350490063
+      Boss_DreadwingBat_20: 5682781859417399805
+      Boss_DreadwingBat_21: 2521683421471925551
+      Boss_DreadwingBat_22: 2933867389095331757
+      Boss_DreadwingBat_23: -2124940599466917984
+      Boss_DreadwingBat_24: -6991319328077734209
+      Boss_DreadwingBat_25: 292864551856981227
+      Boss_DreadwingBat_26: -6634476334736841184
+      Boss_DreadwingBat_27: 6754229287594663434
+      Boss_DreadwingBat_28: -4827275979968829531
+      Boss_DreadwingBat_29: -4616550557337129201
+      Boss_DreadwingBat_3: -779326209315017250
+      Boss_DreadwingBat_30: 1547383807497087522
+      Boss_DreadwingBat_31: -427609076931680005
+      Boss_DreadwingBat_32: -2922948151030001887
+      Boss_DreadwingBat_33: -8490556540718940327
+      Boss_DreadwingBat_34: -1914331255871942752
+      Boss_DreadwingBat_35: 5370007803286219511
+      Boss_DreadwingBat_36: -4255309587093263471
+      Boss_DreadwingBat_37: 7808976946692072411
+      Boss_DreadwingBat_38: 8751762677599137286
+      Boss_DreadwingBat_39: 8323482361972296471
+      Boss_DreadwingBat_4: -2252729922857298891
+      Boss_DreadwingBat_40: -6931964514001998717
+      Boss_DreadwingBat_41: 9042369842503353699
+      Boss_DreadwingBat_42: 5450152016880960841
+      Boss_DreadwingBat_43: 5339854933144192166
+      Boss_DreadwingBat_44: -7614603133064517464
+      Boss_DreadwingBat_45: 4687442788280877984
+      Boss_DreadwingBat_46: -6421994011005654639
+      Boss_DreadwingBat_47: -5878371944369331673
+      Boss_DreadwingBat_48: -8402961563530068770
+      Boss_DreadwingBat_49: 13375194401458181
+      Boss_DreadwingBat_5: -8645704594829325522
+      Boss_DreadwingBat_50: 9119934293883037501
+      Boss_DreadwingBat_51: -5256346846608985527
+      Boss_DreadwingBat_52: -7567946078143549606
+      Boss_DreadwingBat_53: 8041149364156134701
+      Boss_DreadwingBat_54: 4698045256253340257
+      Boss_DreadwingBat_55: 7534337818734630881
+      Boss_DreadwingBat_56: 3073732307505239262
+      Boss_DreadwingBat_57: -7466745661389074038
+      Boss_DreadwingBat_58: 1796030461136883309
+      Boss_DreadwingBat_59: -3633994133432296522
+      Boss_DreadwingBat_6: 3792729677406939016
+      Boss_DreadwingBat_60: 2795567194327102827
+      Boss_DreadwingBat_61: -7479765616612919376
+      Boss_DreadwingBat_62: 305626133962268273
+      Boss_DreadwingBat_63: -6840060005348267292
+      Boss_DreadwingBat_64: -2334187612375874339
+      Boss_DreadwingBat_65: -5821870246831870888
+      Boss_DreadwingBat_66: -8679738078774114526
+      Boss_DreadwingBat_67: 2890098384546839263
+      Boss_DreadwingBat_68: 8055765461772845697
+      Boss_DreadwingBat_69: 8555819802600435615
+      Boss_DreadwingBat_7: 1990629183384556239
+      Boss_DreadwingBat_70: -4292095523742904093
+      Boss_DreadwingBat_71: -5548953455087823338
+      Boss_DreadwingBat_72: 8848833858912294558
+      Boss_DreadwingBat_73: 4205815067971081992
+      Boss_DreadwingBat_74: -4486986733266945969
+      Boss_DreadwingBat_75: 8051982420576313684
+      Boss_DreadwingBat_76: -3425289254927723019
+      Boss_DreadwingBat_77: 5370172518018922676
+      Boss_DreadwingBat_78: 1321816984705417292
+      Boss_DreadwingBat_79: 5421689601029552147
+      Boss_DreadwingBat_8: 1591491380430952434
+      Boss_DreadwingBat_80: -4141093131438497010
+      Boss_DreadwingBat_81: 8289924678022259060
+      Boss_DreadwingBat_82: 503679339302922542
+      Boss_DreadwingBat_83: -4587170572696706035
+      Boss_DreadwingBat_84: 8752617152991628628
+      Boss_DreadwingBat_85: -1424909820489177954
+      Boss_DreadwingBat_86: 7825268609189431421
+      Boss_DreadwingBat_87: -7488887022814670526
+      Boss_DreadwingBat_88: -8533155724746341091
+      Boss_DreadwingBat_89: 8114367418454193761
+      Boss_DreadwingBat_9: -4228799480459162785
+      Boss_DreadwingBat_90: 6381539021653314184
+      Boss_DreadwingBat_91: -12802357273759410
+      Boss_DreadwingBat_92: -5648410939130916571
+      Boss_DreadwingBat_93: -2992399921754953774
+      Boss_DreadwingBat_94: 4348581940521849385
+      Boss_DreadwingBat_95: -4324462435707060054
+      Boss_DreadwingBat_96: -9186130883531511404
+      Boss_DreadwingBat_97: 3614914454991602979
+      Boss_DreadwingBat_98: -8835512773720558237
+      Boss_DreadwingBat_99: 7838900470982483634
+      Boss_DreadwingBat_Death_0: 1626727447
+      Boss_DreadwingBat_Death_1: -547455004
+      Boss_DreadwingBat_Death_10: 1374929522
+      Boss_DreadwingBat_Death_11: -1808111106
+      Boss_DreadwingBat_Death_2: -451814201
+      Boss_DreadwingBat_Death_3: 949643952
+      Boss_DreadwingBat_Death_4: -2097654899
+      Boss_DreadwingBat_Death_5: 1110034650
+      Boss_DreadwingBat_Death_6: 2110549210
+      Boss_DreadwingBat_Death_7: 1009118125
+      Boss_DreadwingBat_Death_8: -1917360171
+      Boss_DreadwingBat_Death_9: -373053633
+      Boss_DreadwingBat_Dive_0: -241415133
+      Boss_DreadwingBat_Dive_1: -1022234672
+      Boss_DreadwingBat_Dive_2: -1442027779
+      Boss_DreadwingBat_Dive_3: 1319812514
+      Boss_DreadwingBat_Dive_4: 1001841919
+      Boss_DreadwingBat_Dive_5: 1125761652
+      Boss_DreadwingBat_Dive_6: -321187411
+      Boss_DreadwingBat_Dive_7: 313829490
+      Boss_DreadwingBat_Flight_0: -324212450
+      Boss_DreadwingBat_Flight_1: -1967137293
+      Boss_DreadwingBat_Flight_2: 1677314096
+      Boss_DreadwingBat_Flight_3: 1367256076
+      Boss_DreadwingBat_Flight_4: -1169788491
+      Boss_DreadwingBat_Flight_5: -2009777623
+      Boss_DreadwingBat_Flight_6: -1101574766
+      Boss_DreadwingBat_Flight_7: -862668336
+      Boss_DreadwingBat_Hurt_0: 1015878493
+      Boss_DreadwingBat_Hurt_1: -738656387
+      Boss_DreadwingBat_Hurt_2: 496945799
+      Boss_DreadwingBat_Hurt_3: -182629217
+      Boss_DreadwingBat_Screech_0: -1535946619
+      Boss_DreadwingBat_Screech_1: 96737745
+      Boss_DreadwingBat_Screech_2: -1078676667
+      Boss_DreadwingBat_Screech_3: -1362436756
+      Boss_DreadwingBat_Screech_4: -2079706411
+      Boss_DreadwingBat_Screech_5: -378621243
+      Boss_DreadwingBat_Screech_6: -240075972
+      Boss_DreadwingBat_Stun_0: 1507537427
+      Boss_DreadwingBat_Stun_1: -327205240
+      Boss_DreadwingBat_Stun_2: 1180524496
+      Boss_DreadwingBat_Stun_3: -835118211
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

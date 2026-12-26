@@ -20,8 +20,10 @@ namespace Bramblelume.Audio
         public void OnPointerClick(PointerEventData eventData)
         {
             if (selectable != null && !selectable.IsInteractable()) return;
-            if (AudioManager.Instance == null) return;
 
+            Bramblelume.Save.SettingsManager.TriggerHaptic(Bramblelume.Save.HapticType.Selection);
+
+            if (AudioManager.Instance == null) return;
             AudioManager.Instance.PlayButtonFeedback(gameObject.name);
         }
     }

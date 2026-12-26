@@ -1,0 +1,864 @@
+fileFormatVersion: 2
+guid: 122162937e46c2e4db5f94079d6f647a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -485964316416894041
+    second: Mob_MireCrawler_0
+  - first:
+      213: 4206802839388586526
+    second: Mob_MireCrawler_1
+  - first:
+      213: 2693929057668648176
+    second: Mob_MireCrawler_2
+  - first:
+      213: 33556680745814392
+    second: Mob_MireCrawler_3
+  - first:
+      213: 1638605960679669789
+    second: Mob_MireCrawler_4
+  - first:
+      213: 1166633895519198226
+    second: Mob_MireCrawler_5
+  - first:
+      213: -6931573688143920814
+    second: Mob_MireCrawler_6
+  - first:
+      213: -5661793121119026650
+    second: Mob_MireCrawler_7
+  - first:
+      213: -5580187581655197876
+    second: Mob_MireCrawler_8
+  - first:
+      213: -7660984165213778573
+    second: Mob_MireCrawler_9
+  - first:
+      213: 3700271432140471844
+    second: Mob_MireCrawler_10
+  - first:
+      213: 1251129166262905389
+    second: Mob_MireCrawler_11
+  - first:
+      213: 8916834484744298612
+    second: Mob_MireCrawler_12
+  - first:
+      213: -7274979299463566188
+    second: Mob_MireCrawler_13
+  - first:
+      213: 3530714219911653119
+    second: Mob_MireCrawler_14
+  - first:
+      213: -4194711248506165419
+    second: Mob_MireCrawler_15
+  - first:
+      213: 701520643265713027
+    second: Mob_MireCrawler_16
+  - first:
+      213: -6742772718792800882
+    second: Mob_MireCrawler_17
+  - first:
+      213: -2686559333579958531
+    second: Mob_MireCrawler_18
+  - first:
+      213: 5974731222837008442
+    second: Mob_MireCrawler_19
+  - first:
+      213: 8253377766040133177
+    second: Mob_MireCrawler_20
+  - first:
+      213: -3114259786117964778
+    second: Mob_MireCrawler_21
+  - first:
+      213: 6472183120192530225
+    second: Mob_MireCrawler_22
+  - first:
+      213: -3088631538274404239
+    second: Mob_MireCrawler_23
+  - first:
+      213: -619196442147860104
+    second: Mob_MireCrawler_24
+  - first:
+      213: 5522242425250062253
+    second: Mob_MireCrawler_25
+  - first:
+      213: 388867079503827617
+    second: Mob_MireCrawler_26
+  - first:
+      213: 7472212151195910626
+    second: Mob_MireCrawler_27
+  - first:
+      213: -8304760936191097790
+    second: Mob_MireCrawler_28
+  - first:
+      213: -6684972043429134636
+    second: Mob_MireCrawler_29
+  - first:
+      213: 5644668987480632561
+    second: Mob_MireCrawler_30
+  - first:
+      213: -5005139867795629507
+    second: Mob_MireCrawler_31
+  - first:
+      213: -6841608637452330285
+    second: Mob_MireCrawler_32
+  - first:
+      213: -7667338378512237802
+    second: Mob_MireCrawler_33
+  - first:
+      213: 5317614146447188082
+    second: Mob_MireCrawler_34
+  - first:
+      213: 4353316490485967457
+    second: Mob_MireCrawler_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 250
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MireCrawler_Burrow_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1520
+        width: 348
+        height: 142
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6da567b2dfedcd94cbdda27fc885b4cc
+      internalID: -823992909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Burrow_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1520
+        width: 348
+        height: 142
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3fa2f468edf05145bcda04136184eba
+      internalID: 739474008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Burrow_2
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 1520
+        width: 350
+        height: 142
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaa279f0af6707941ae5929b8e41b185
+      internalID: -941782383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Burrow_3
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 1520
+        width: 346
+        height: 142
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baa06ad2226584745a86d93c94367b07
+      internalID: 516086101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Move_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1146
+        width: 350
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a80bd4e46f974ca4ab86b768b87f83ad
+      internalID: 728641229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Move_1
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1146
+        width: 322
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0f44472b1e22984eba4e67941d4f437
+      internalID: -1724635728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Move_2
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 1146
+        width: 310
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2e43a977be32044a90b38be1de3bd5f
+      internalID: 566653274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Move_3
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 1146
+        width: 334
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af3f234836fb8724e8114639cea6fac3
+      internalID: 2128063771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Move_4
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 1146
+        width: 304
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c01b7a000b1667b4eb909e3f8aabf0dd
+      internalID: -1677116878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Move_5
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 1146
+        width: 316
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e62dfb463ce74b7408cc25837c14b550
+      internalID: 1742738266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Lunge_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 780
+        width: 318
+        height: 214
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 524478082d9cbe34aabb8fc51f05750a
+      internalID: 1433049192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Lunge_1
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 780
+        width: 320
+        height: 214
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43f8b758a2f50c442bd713548c9bc98f
+      internalID: 1000666236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Lunge_2
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 780
+        width: 344
+        height: 214
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba1f42fe25fd29e4a8a53ca1230d6940
+      internalID: 420969605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Lunge_3
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 780
+        width: 360
+        height: 214
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39f4ce8fdb3bc3549b30fe20785a15eb
+      internalID: -1065755848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Lunge_4
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 780
+        width: 320
+        height: 214
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f94c7a9357804140b470f85f2a22c50
+      internalID: -1768164837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Lunge_5
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 780
+        width: 316
+        height: 214
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13f0125107ad0804da4866bae4c9e035
+      internalID: -851098502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 402
+        width: 314
+        height: 260
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5d8c904328e72c47b1a946e039aeadb
+      internalID: -574331534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 402
+        width: 274
+        height: 260
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4792be83edfa3cc4a8e484d52f50c6b4
+      internalID: 983091690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 402
+        width: 284
+        height: 260
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3929b47fb6a6d98488d57cc626501145
+      internalID: -350839434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 402
+        width: 312
+        height: 260
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5319ba699aa97f744952427b98b3ff93
+      internalID: -30403915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Death_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 26
+        width: 298
+        height: 282
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94490e7c3c0d11a41a3fda8e173b3b96
+      internalID: -137522782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Death_1
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 26
+        width: 276
+        height: 282
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb207b550ac238a448ffd7f9f95dcc94
+      internalID: -875999244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Death_2
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 26
+        width: 320
+        height: 282
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7244cb22f5fb3c4b81f65cd72c0e922
+      internalID: -1971371789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Death_3
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 26
+        width: 332
+        height: 282
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c09761fd8b9cd424a8203eb5f4b656c4
+      internalID: -1389473911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MireCrawler_Death_4
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 26
+        width: 332
+        height: 282
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d52e0895d454f414f8eea8004329f5fc
+      internalID: -2126311461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 65dcd0cbccc459e4ab2f074b7652cf7c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MireCrawler_Burrow_0: -823992909
+      MireCrawler_Burrow_1: 739474008
+      MireCrawler_Burrow_2: -941782383
+      MireCrawler_Burrow_3: 516086101
+      MireCrawler_Death_0: -137522782
+      MireCrawler_Death_1: -875999244
+      MireCrawler_Death_2: -1971371789
+      MireCrawler_Death_3: -1389473911
+      MireCrawler_Death_4: -2126311461
+      MireCrawler_Hurt_0: -574331534
+      MireCrawler_Hurt_1: 983091690
+      MireCrawler_Hurt_2: -350839434
+      MireCrawler_Hurt_3: -30403915
+      MireCrawler_Lunge_0: 1433049192
+      MireCrawler_Lunge_1: 1000666236
+      MireCrawler_Lunge_2: 420969605
+      MireCrawler_Lunge_3: -1065755848
+      MireCrawler_Lunge_4: -1768164837
+      MireCrawler_Lunge_5: -851098502
+      MireCrawler_Move_0: 728641229
+      MireCrawler_Move_1: -1724635728
+      MireCrawler_Move_2: 566653274
+      MireCrawler_Move_3: 2128063771
+      MireCrawler_Move_4: -1677116878
+      MireCrawler_Move_5: 1742738266
+      Mob_MireCrawler_0: -485964316416894041
+      Mob_MireCrawler_1: 4206802839388586526
+      Mob_MireCrawler_10: 3700271432140471844
+      Mob_MireCrawler_11: 1251129166262905389
+      Mob_MireCrawler_12: 8916834484744298612
+      Mob_MireCrawler_13: -7274979299463566188
+      Mob_MireCrawler_14: 3530714219911653119
+      Mob_MireCrawler_15: -4194711248506165419
+      Mob_MireCrawler_16: 701520643265713027
+      Mob_MireCrawler_17: -6742772718792800882
+      Mob_MireCrawler_18: -2686559333579958531
+      Mob_MireCrawler_19: 5974731222837008442
+      Mob_MireCrawler_2: 2693929057668648176
+      Mob_MireCrawler_20: 8253377766040133177
+      Mob_MireCrawler_21: -3114259786117964778
+      Mob_MireCrawler_22: 6472183120192530225
+      Mob_MireCrawler_23: -3088631538274404239
+      Mob_MireCrawler_24: -619196442147860104
+      Mob_MireCrawler_25: 5522242425250062253
+      Mob_MireCrawler_26: 388867079503827617
+      Mob_MireCrawler_27: 7472212151195910626
+      Mob_MireCrawler_28: -8304760936191097790
+      Mob_MireCrawler_29: -6684972043429134636
+      Mob_MireCrawler_3: 33556680745814392
+      Mob_MireCrawler_30: 5644668987480632561
+      Mob_MireCrawler_31: -5005139867795629507
+      Mob_MireCrawler_32: -6841608637452330285
+      Mob_MireCrawler_33: -7667338378512237802
+      Mob_MireCrawler_34: 5317614146447188082
+      Mob_MireCrawler_35: 4353316490485967457
+      Mob_MireCrawler_4: 1638605960679669789
+      Mob_MireCrawler_5: 1166633895519198226
+      Mob_MireCrawler_6: -6931573688143920814
+      Mob_MireCrawler_7: -5661793121119026650
+      Mob_MireCrawler_8: -5580187581655197876
+      Mob_MireCrawler_9: -7660984165213778573
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

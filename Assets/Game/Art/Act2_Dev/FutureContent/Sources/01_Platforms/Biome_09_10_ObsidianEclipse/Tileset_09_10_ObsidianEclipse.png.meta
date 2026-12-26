@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: 8e32aa4e72976544897ecef0f52d805e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2017633713105297205
+    second: Tileset_09_10_ObsidianEclipse_0
+  - first:
+      213: 6657167148488789491
+    second: Tileset_09_10_ObsidianEclipse_1
+  - first:
+      213: 5005929556219635692
+    second: Tileset_09_10_ObsidianEclipse_2
+  - first:
+      213: -5531769329790623977
+    second: Tileset_09_10_ObsidianEclipse_3
+  - first:
+      213: 1799995701150883483
+    second: Tileset_09_10_ObsidianEclipse_4
+  - first:
+      213: -4776506294245677108
+    second: Tileset_09_10_ObsidianEclipse_5
+  - first:
+      213: 6256406605609828248
+    second: Tileset_09_10_ObsidianEclipse_6
+  - first:
+      213: 5540504544382201573
+    second: Tileset_09_10_ObsidianEclipse_7
+  - first:
+      213: -292967614023695104
+    second: Tileset_09_10_ObsidianEclipse_8
+  - first:
+      213: 7743144628077738327
+    second: Tileset_09_10_ObsidianEclipse_9
+  - first:
+      213: -6545835986158214928
+    second: Tileset_09_10_ObsidianEclipse_10
+  - first:
+      213: -5650980479582902763
+    second: Tileset_09_10_ObsidianEclipse_11
+  - first:
+      213: -5273617783847560599
+    second: Tileset_09_10_ObsidianEclipse_12
+  - first:
+      213: -4652046127789837685
+    second: Tileset_09_10_ObsidianEclipse_13
+  - first:
+      213: 8701086557671906050
+    second: Tileset_09_10_ObsidianEclipse_14
+  - first:
+      213: 2084661087726102933
+    second: Tileset_09_10_ObsidianEclipse_15
+  - first:
+      213: 8870442468717400626
+    second: Tileset_09_10_ObsidianEclipse_16
+  - first:
+      213: -5239896406876135784
+    second: Tileset_09_10_ObsidianEclipse_17
+  - first:
+      213: -4015948384251423228
+    second: Tileset_09_10_ObsidianEclipse_18
+  - first:
+      213: 4323010786526985402
+    second: Tileset_09_10_ObsidianEclipse_19
+  - first:
+      213: 4314631682865807327
+    second: Tileset_09_10_ObsidianEclipse_20
+  - first:
+      213: 8490428331274632153
+    second: Tileset_09_10_ObsidianEclipse_21
+  - first:
+      213: 6795667090667617939
+    second: Tileset_09_10_ObsidianEclipse_22
+  - first:
+      213: 670829136928689470
+    second: Tileset_09_10_ObsidianEclipse_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 280
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R0_C0
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 2500
+        width: 334
+        height: 310
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4a0ca8d3f5d90b4e8c185d9f8748aea
+      internalID: -1626882292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R0_C1
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 2500
+        width: 366
+        height: 310
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e99ce473f39145c46b2404a89463499f
+      internalID: 159164030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R0_C2
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 2500
+        width: 332
+        height: 310
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eecbf119cc3888a4799c6896b9234e48
+      internalID: 604584410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R1_C0
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 2128
+        width: 312
+        height: 310
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 230914297c554404099f14920751e6fb
+      internalID: -37968555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R1_C1
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 2128
+        width: 366
+        height: 310
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3044444d191929545a02cb1fddcf4e64
+      internalID: 1074261250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R1_C2
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 2128
+        width: 310
+        height: 310
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a1f7890ff8297f43a3ec3bc99d0650e
+      internalID: -2006279758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R2_C0
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1758
+        width: 370
+        height: 310
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 972c2fc207fc1cc449f282a05eff8214
+      internalID: -153290908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R2_C1
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1758
+        width: 366
+        height: 310
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7752fa698c50d34a950cf38d307ad30
+      internalID: -515272267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R2_C2
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 1758
+        width: 370
+        height: 310
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9055191b4bd105e439a8075ebd5687a4
+      internalID: 486751005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R3_C0
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1438
+        width: 370
+        height: 216
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 362da6bb0d7679646995cd4a6ee45395
+      internalID: 291841599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R3_C1
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1438
+        width: 366
+        height: 216
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e039a92cd5ca4a144a0c44498e65236a
+      internalID: -180338649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R3_C2
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 1438
+        width: 370
+        height: 216
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a97219887cd6a34098200709fd6462e
+      internalID: 200354484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R4_C0
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1166
+        width: 370
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c2627da0730e854a9bd51e2a3c6e0f3
+      internalID: 1476231650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R4_C1
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1166
+        width: 366
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcbfc69a77c5a474aab1d43e331b07df
+      internalID: -313467451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R4_C2
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 1166
+        width: 370
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98c4f81842ecd2040a83280bf9df63cd
+      internalID: -1906180090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R5_C0
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 744
+        width: 364
+        height: 342
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b11646d1841b4b14aa2b6866b0699988
+      internalID: -1177115386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R5_C1
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 744
+        width: 330
+        height: 342
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6177ac5789b824946b9dcca2f57b08fa
+      internalID: -428967609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R5_C2
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 744
+        width: 366
+        height: 342
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e589b47c281c472438c1ea8c2d1b5696
+      internalID: -478848551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R6_C0
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 334
+        width: 370
+        height: 342
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffd2f3a9b7b02304f8a8f21d11f80acf
+      internalID: 1852782634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R6_C1
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 334
+        width: 366
+        height: 342
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d8adc11e5104fc4eb6177bdc35d387c
+      internalID: 834820890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R6_C2
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 334
+        width: 370
+        height: 342
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f94a7df1873b0174194f1163f4fae2a0
+      internalID: -623082071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R7_C0
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 68
+        width: 370
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fb26a3aae31fb64da221a48e9373adf
+      internalID: 879985466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R7_C1
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 68
+        width: 366
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eff164dd9d62254468e841256231b82a
+      internalID: 1243781143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome09_10_ObsidianEclipse_R7_C2
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 68
+        width: 370
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af991e7e845080742a847a87512ed902
+      internalID: -339145019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 76e542b8062b8be4bbd88293fa7d4b45
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Biome09_10_ObsidianEclipse_R0_C0: -1626882292
+      Biome09_10_ObsidianEclipse_R0_C1: 159164030
+      Biome09_10_ObsidianEclipse_R0_C2: 604584410
+      Biome09_10_ObsidianEclipse_R1_C0: -37968555
+      Biome09_10_ObsidianEclipse_R1_C1: 1074261250
+      Biome09_10_ObsidianEclipse_R1_C2: -2006279758
+      Biome09_10_ObsidianEclipse_R2_C0: -153290908
+      Biome09_10_ObsidianEclipse_R2_C1: -515272267
+      Biome09_10_ObsidianEclipse_R2_C2: 486751005
+      Biome09_10_ObsidianEclipse_R3_C0: 291841599
+      Biome09_10_ObsidianEclipse_R3_C1: -180338649
+      Biome09_10_ObsidianEclipse_R3_C2: 200354484
+      Biome09_10_ObsidianEclipse_R4_C0: 1476231650
+      Biome09_10_ObsidianEclipse_R4_C1: -313467451
+      Biome09_10_ObsidianEclipse_R4_C2: -1906180090
+      Biome09_10_ObsidianEclipse_R5_C0: -1177115386
+      Biome09_10_ObsidianEclipse_R5_C1: -428967609
+      Biome09_10_ObsidianEclipse_R5_C2: -478848551
+      Biome09_10_ObsidianEclipse_R6_C0: 1852782634
+      Biome09_10_ObsidianEclipse_R6_C1: 834820890
+      Biome09_10_ObsidianEclipse_R6_C2: -623082071
+      Biome09_10_ObsidianEclipse_R7_C0: 879985466
+      Biome09_10_ObsidianEclipse_R7_C1: 1243781143
+      Biome09_10_ObsidianEclipse_R7_C2: -339145019
+      Tileset_09_10_ObsidianEclipse_0: -2017633713105297205
+      Tileset_09_10_ObsidianEclipse_1: 6657167148488789491
+      Tileset_09_10_ObsidianEclipse_10: -6545835986158214928
+      Tileset_09_10_ObsidianEclipse_11: -5650980479582902763
+      Tileset_09_10_ObsidianEclipse_12: -5273617783847560599
+      Tileset_09_10_ObsidianEclipse_13: -4652046127789837685
+      Tileset_09_10_ObsidianEclipse_14: 8701086557671906050
+      Tileset_09_10_ObsidianEclipse_15: 2084661087726102933
+      Tileset_09_10_ObsidianEclipse_16: 8870442468717400626
+      Tileset_09_10_ObsidianEclipse_17: -5239896406876135784
+      Tileset_09_10_ObsidianEclipse_18: -4015948384251423228
+      Tileset_09_10_ObsidianEclipse_19: 4323010786526985402
+      Tileset_09_10_ObsidianEclipse_2: 5005929556219635692
+      Tileset_09_10_ObsidianEclipse_20: 4314631682865807327
+      Tileset_09_10_ObsidianEclipse_21: 8490428331274632153
+      Tileset_09_10_ObsidianEclipse_22: 6795667090667617939
+      Tileset_09_10_ObsidianEclipse_23: 670829136928689470
+      Tileset_09_10_ObsidianEclipse_3: -5531769329790623977
+      Tileset_09_10_ObsidianEclipse_4: 1799995701150883483
+      Tileset_09_10_ObsidianEclipse_5: -4776506294245677108
+      Tileset_09_10_ObsidianEclipse_6: 6256406605609828248
+      Tileset_09_10_ObsidianEclipse_7: 5540504544382201573
+      Tileset_09_10_ObsidianEclipse_8: -292967614023695104
+      Tileset_09_10_ObsidianEclipse_9: 7743144628077738327
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

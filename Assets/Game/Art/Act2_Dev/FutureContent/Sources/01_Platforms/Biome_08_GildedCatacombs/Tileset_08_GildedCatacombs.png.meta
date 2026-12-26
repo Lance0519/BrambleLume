@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: 8329e6ef134862141bc6d02b9234000f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1837001300382664640
+    second: Tileset_08_GildedCatacombs_0
+  - first:
+      213: 1506452770881746865
+    second: Tileset_08_GildedCatacombs_1
+  - first:
+      213: -4647695883859569645
+    second: Tileset_08_GildedCatacombs_2
+  - first:
+      213: 1678034500710042678
+    second: Tileset_08_GildedCatacombs_3
+  - first:
+      213: -7552057176512211278
+    second: Tileset_08_GildedCatacombs_4
+  - first:
+      213: -6838851204421895108
+    second: Tileset_08_GildedCatacombs_5
+  - first:
+      213: 4528054389885292135
+    second: Tileset_08_GildedCatacombs_6
+  - first:
+      213: -6279322228739275458
+    second: Tileset_08_GildedCatacombs_7
+  - first:
+      213: 3098393162705369767
+    second: Tileset_08_GildedCatacombs_8
+  - first:
+      213: 8975324169249813520
+    second: Tileset_08_GildedCatacombs_9
+  - first:
+      213: -7750910782186155935
+    second: Tileset_08_GildedCatacombs_10
+  - first:
+      213: 1400122382692721644
+    second: Tileset_08_GildedCatacombs_11
+  - first:
+      213: -651882448374283689
+    second: Tileset_08_GildedCatacombs_12
+  - first:
+      213: -3735438785832110088
+    second: Tileset_08_GildedCatacombs_13
+  - first:
+      213: 3826885624839833743
+    second: Tileset_08_GildedCatacombs_14
+  - first:
+      213: -2779628730506543991
+    second: Tileset_08_GildedCatacombs_15
+  - first:
+      213: -3206693940102567239
+    second: Tileset_08_GildedCatacombs_16
+  - first:
+      213: 1029070606993747911
+    second: Tileset_08_GildedCatacombs_17
+  - first:
+      213: 4284673682586661349
+    second: Tileset_08_GildedCatacombs_18
+  - first:
+      213: -1476413629853971527
+    second: Tileset_08_GildedCatacombs_19
+  - first:
+      213: 5742539229995715000
+    second: Tileset_08_GildedCatacombs_20
+  - first:
+      213: -6860435409727064408
+    second: Tileset_08_GildedCatacombs_21
+  - first:
+      213: -2104543992076392717
+    second: Tileset_08_GildedCatacombs_22
+  - first:
+      213: 2580824201820753364
+    second: Tileset_08_GildedCatacombs_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 280
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R0_C0
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 2504
+        width: 306
+        height: 306
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b93e99e5ac9c1da4986f50bc37943655
+      internalID: 1420125131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R0_C1
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 2504
+        width: 306
+        height: 306
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84556d8bb44a75740b11f5113cb9fd72
+      internalID: -1423988984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R0_C2
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 2504
+        width: 304
+        height: 306
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdbbd5bddfc20f64aa6a6f0edfa42fe0
+      internalID: 727213361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R1_C0
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 2156
+        width: 304
+        height: 306
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba6412e63f85a2b449fad081dbc74aa5
+      internalID: -577284891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R1_C1
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 2156
+        width: 306
+        height: 306
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a39a7bef2e96824ebd626106880c10f
+      internalID: 2140867941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R1_C2
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 2156
+        width: 304
+        height: 306
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80f4d9554702ec0488ff687a75e35ec4
+      internalID: 551788739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R2_C0
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1810
+        width: 306
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef983d943d89f45459cb6b172f054516
+      internalID: 757160614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R2_C1
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 1810
+        width: 306
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 908bb6274427cdf4289fe261c9b96556
+      internalID: 812279023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R2_C2
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1810
+        width: 304
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73b6191ff02640043b7e290537977949
+      internalID: -1227792920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R3_C0
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1462
+        width: 306
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3d0737ad499e5f41b0ab4619b8afcc2
+      internalID: -1375990190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R3_C1
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 1462
+        width: 306
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed4be73f72dd8eb42801d5e3cff8bc4e
+      internalID: -1446468001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R3_C2
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1462
+        width: 306
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e116b61cbbe7f0c45bc964d12dd538d2
+      internalID: -819718418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R4_C0
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1122
+        width: 306
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c060a55e24d98514ca4dd8a0555141d7
+      internalID: -1318904137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R4_C1
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 1122
+        width: 306
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d907203826f642a46945f53ad2ad95d3
+      internalID: -1582935016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R4_C2
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1122
+        width: 304
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1455f8f0fda82df4d89d929ca432bccb
+      internalID: 1483860465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R5_C0
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 766
+        width: 306
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a2317a2b7e294e41a43ee5efebfab68
+      internalID: 927760543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R5_C1
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 766
+        width: 306
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67efd01a8f24137469abf0d402e66396
+      internalID: 2128630232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R5_C2
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 766
+        width: 306
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23068ccf7a42f4c4984ccf64460e4228
+      internalID: 754624804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R6_C0
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 416
+        width: 306
+        height: 306
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c9f3e50daa61204fb5c0ba39a873fa8
+      internalID: 892680570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R6_C1
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 416
+        width: 186
+        height: 306
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de12ae513d2d28546a21662a9490cf95
+      internalID: 1623150317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R6_C2
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 416
+        width: 294
+        height: 306
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a91a2e4df850771449dbf1c52b956efe
+      internalID: 2106385147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R7_C0
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 70
+        width: 306
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ce7c9380c1c66042851f7543103dcfb
+      internalID: -1621988156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R7_C1
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 70
+        width: 306
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da942660ac1218346a37d81d699d5ecc
+      internalID: -1448928869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome08_GildedCatacombs_R7_C2
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 70
+        width: 304
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a93cc2813403ed4c88ccf6e24c83936
+      internalID: 1145078062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0b090a99d4d09e644910204e8d2e27a5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Biome08_GildedCatacombs_R0_C0: 1420125131
+      Biome08_GildedCatacombs_R0_C1: -1423988984
+      Biome08_GildedCatacombs_R0_C2: 727213361
+      Biome08_GildedCatacombs_R1_C0: -577284891
+      Biome08_GildedCatacombs_R1_C1: 2140867941
+      Biome08_GildedCatacombs_R1_C2: 551788739
+      Biome08_GildedCatacombs_R2_C0: 757160614
+      Biome08_GildedCatacombs_R2_C1: 812279023
+      Biome08_GildedCatacombs_R2_C2: -1227792920
+      Biome08_GildedCatacombs_R3_C0: -1375990190
+      Biome08_GildedCatacombs_R3_C1: -1446468001
+      Biome08_GildedCatacombs_R3_C2: -819718418
+      Biome08_GildedCatacombs_R4_C0: -1318904137
+      Biome08_GildedCatacombs_R4_C1: -1582935016
+      Biome08_GildedCatacombs_R4_C2: 1483860465
+      Biome08_GildedCatacombs_R5_C0: 927760543
+      Biome08_GildedCatacombs_R5_C1: 2128630232
+      Biome08_GildedCatacombs_R5_C2: 754624804
+      Biome08_GildedCatacombs_R6_C0: 892680570
+      Biome08_GildedCatacombs_R6_C1: 1623150317
+      Biome08_GildedCatacombs_R6_C2: 2106385147
+      Biome08_GildedCatacombs_R7_C0: -1621988156
+      Biome08_GildedCatacombs_R7_C1: -1448928869
+      Biome08_GildedCatacombs_R7_C2: 1145078062
+      Tileset_08_GildedCatacombs_0: 1837001300382664640
+      Tileset_08_GildedCatacombs_1: 1506452770881746865
+      Tileset_08_GildedCatacombs_10: -7750910782186155935
+      Tileset_08_GildedCatacombs_11: 1400122382692721644
+      Tileset_08_GildedCatacombs_12: -651882448374283689
+      Tileset_08_GildedCatacombs_13: -3735438785832110088
+      Tileset_08_GildedCatacombs_14: 3826885624839833743
+      Tileset_08_GildedCatacombs_15: -2779628730506543991
+      Tileset_08_GildedCatacombs_16: -3206693940102567239
+      Tileset_08_GildedCatacombs_17: 1029070606993747911
+      Tileset_08_GildedCatacombs_18: 4284673682586661349
+      Tileset_08_GildedCatacombs_19: -1476413629853971527
+      Tileset_08_GildedCatacombs_2: -4647695883859569645
+      Tileset_08_GildedCatacombs_20: 5742539229995715000
+      Tileset_08_GildedCatacombs_21: -6860435409727064408
+      Tileset_08_GildedCatacombs_22: -2104543992076392717
+      Tileset_08_GildedCatacombs_23: 2580824201820753364
+      Tileset_08_GildedCatacombs_3: 1678034500710042678
+      Tileset_08_GildedCatacombs_4: -7552057176512211278
+      Tileset_08_GildedCatacombs_5: -6838851204421895108
+      Tileset_08_GildedCatacombs_6: 4528054389885292135
+      Tileset_08_GildedCatacombs_7: -6279322228739275458
+      Tileset_08_GildedCatacombs_8: 3098393162705369767
+      Tileset_08_GildedCatacombs_9: 8975324169249813520
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

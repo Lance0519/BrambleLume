@@ -6,11 +6,20 @@ namespace Bramblelume.Save
 {
     public enum HapticType
     {
-        Selection,     // UI clicks, toggle ON
-        LightImpact,   // Sword strike hit on enemy
-        HeavyImpact,   // Hero takes damage
-        Parry,         // Perfect block counter
-        Failure        // Hero defeated / pit fall
+        Selection = 0,     // UI clicks, toggle ON, tab switch
+        LightImpact = 1,   // Sword strike hit, regular block, roll, wall jump
+        HeavyImpact = 2,   // Hero takes damage, hazard hit, boss slam
+        Parry = 3,         // Perfect block counter, shield break, checkpoint rest, settings test pulse
+        Failure = 4,       // Hero defeated
+        Pickup = 5,        // Coins, gems, apples, keys, Sacred Torch
+        Victory = 6        // Lantern Post lit, stage complete, boss defeated
+    }
+
+    public enum HapticStrength
+    {
+        Off = 0,
+        Low = 1,
+        High = 2
     }
 
     /// <summary>
@@ -21,14 +30,14 @@ namespace Bramblelume.Save
     [Serializable]
     public class GameSettingsData
     {
-        public int version = 3;
+        public int version = 7;
 
         // --- Controls Settings ---
         public bool useDynamicJoystick = true;
         public bool isLeftHanded = false;
         public float buttonSize = 100f;              // 80% to 130%
         public float touchControlsOpacity = 80f;     // 20% to 100%
-        public int attackMode = 0;                   // 0 = TapCombo, 1 = HoldAutoCombo
+        public int attackMode = 1;                   // 0 = TapOnly, 1 = TapAndHold (Default)
         public bool hasCustomLayout = false;
         public Vector2 dpadCustomOffset = Vector2.zero;
         public Vector2 actionCustomOffset = Vector2.zero;
@@ -36,9 +45,11 @@ namespace Bramblelume.Save
         // --- HUD & Display Settings ---
         public float statusHudOpacity = 100f;        // 40% to 100%
         public float hudScale = 100f;                // 80% to 115%
+        public float brightness = 100f;              // 70% to 160% (Accessibility low-vision brightness boost)
         public bool showHealthHud = true;
         public bool showStaminaHud = true;
         public bool showCollectiblesHud = true;
+        public bool showDamageText = true;
         public bool screenShake = true;
         public bool target60Fps = true;
         public bool pixelPerfect = true;
@@ -50,13 +61,15 @@ namespace Bramblelume.Save
         public float sfxVolume = 100f;               // 0 to 100
         public bool muteAllAudio = false;            // Preserves sliders when unmuted
         public bool hapticsEnabled = true;
+        public int hapticsStrength = 2;              // 0 = Off, 1 = Low, 2 = High (Default High so tactile feedback is clear)
         public string selectedMusicTrack = "auto";   // "auto" = scene/stage theme, or specific BGM trackId
 
-        // --- Gameplay Settings ---
+        // --- Gameplay & Atmosphere Settings ---
         public int difficulty = 1;                   // 0 = Story, 1 = Normal, 2 = Hard
         public bool adaptiveAssist = true;
         public bool reducedFlashing = false;
         public bool showTutorialTips = true;
+        public bool atmosphericLighting = true;      // Dim twilight lantern atmosphere (turn OFF for bright outdoor visibility)
     }
 
     /// <summary>
@@ -119,6 +132,7 @@ namespace Bramblelume.Save
         public event Action<float> OnSFXVolumeChanged;
         public event Action<bool> OnMuteAllAudioChanged;
         public event Action<bool> OnHapticsChanged;
+        public event Action<int> OnHapticsStrengthChanged;
         public event Action<string> OnSelectedMusicTrackChanged;
 
         // Controls Events
@@ -132,9 +146,11 @@ namespace Bramblelume.Save
         // HUD & Display Events
         public event Action<float> OnStatusHudOpacityChanged;
         public event Action<float> OnHudScaleChanged;
+        public event Action<float> OnBrightnessChanged;
         public event Action<bool> OnShowHealthHudChanged;
         public event Action<bool> OnShowStaminaHudChanged;
         public event Action<bool> OnShowCollectiblesHudChanged;
+        public event Action<bool> OnShowDamageTextChanged;
         public event Action<bool> OnScreenShakeChanged;
         public event Action<bool> OnTarget60FpsChanged;
         public event Action<bool> OnPixelPerfectChanged;
@@ -145,13 +161,15 @@ namespace Bramblelume.Save
         public event Action<bool> OnAdaptiveAssistChanged;
         public event Action<bool> OnReducedFlashingChanged;
         public event Action<bool> OnShowTutorialTipsChanged;
+        public event Action<bool> OnAtmosphericLightingChanged;
 
         // Getters
         public float MasterVolume => settings.masterVolume;
         public float MusicVolume => settings.musicVolume;
         public float SFXVolume => settings.sfxVolume;
         public bool MuteAllAudio => settings.muteAllAudio;
-        public bool HapticsEnabled => settings.hapticsEnabled;
+        public bool HapticsEnabled => settings.hapticsEnabled && settings.hapticsStrength > 0;
+        public int HapticsStrength => settings.hapticsEnabled ? Mathf.Clamp(settings.hapticsStrength, 0, 2) : 0;
         public string SelectedMusicTrack => string.IsNullOrEmpty(settings.selectedMusicTrack) ? "auto" : settings.selectedMusicTrack;
 
         public bool UseDynamicJoystick => settings.useDynamicJoystick;
@@ -165,9 +183,11 @@ namespace Bramblelume.Save
 
         public float StatusHudOpacity => settings.statusHudOpacity;
         public float HudScale => settings.hudScale;
+        public float Brightness => Mathf.Clamp(settings.brightness, 70f, 160f);
         public bool ShowHealthHud => settings.showHealthHud;
         public bool ShowStaminaHud => settings.showStaminaHud;
         public bool ShowCollectiblesHud => settings.showCollectiblesHud;
+        public bool ShowDamageText => settings.showDamageText;
         public bool ScreenShake => settings.screenShake;
         public bool Target60Fps => settings.target60Fps;
         public bool PixelPerfect => settings.pixelPerfect;
@@ -177,6 +197,7 @@ namespace Bramblelume.Save
         public bool AdaptiveAssist => settings.adaptiveAssist;
         public bool ReducedFlashing => settings.reducedFlashing;
         public bool ShowTutorialTips => settings.showTutorialTips;
+        public bool AtmosphericLighting => settings.atmosphericLighting;
 
         private string SettingsFilePath => Path.Combine(Application.persistentDataPath, SettingsFileName);
 
@@ -236,32 +257,46 @@ namespace Bramblelume.Save
         public void SetHaptics(bool enabled)
         {
             settings.hapticsEnabled = enabled;
-            OnHapticsChanged?.Invoke(enabled);
-            if (enabled)
+            settings.hapticsStrength = enabled
+                ? (settings.hapticsStrength > 0 ? Mathf.Clamp(settings.hapticsStrength, 1, 2) : 2)
+                : 0;
+            OnHapticsChanged?.Invoke(HapticsEnabled);
+            OnHapticsStrengthChanged?.Invoke(HapticsStrength);
+            if (HapticsEnabled)
             {
-                TriggerHaptic(HapticType.Selection);
+                // Distinct double-pulse test confirmation so the player immediately feels haptics turn ON
+                TriggerHaptic(HapticType.Parry, bypassCooldown: true);
             }
             Save();
         }
 
         /// <summary>
-        /// Fires hardware haptic feedback on Android if Haptics is enabled in settings.
-        /// Safe across all platforms (try-catch guarded, no-op in editor).
+        /// Sets standardized haptic strength (0 = Off, 1 = Low, 2 = High) and fires a live test pulse.
         /// </summary>
-        public static void TriggerHaptic(HapticType type = HapticType.LightImpact)
+        public void SetHapticsStrength(int strength)
         {
-            if (Instance != null && !Instance.HapticsEnabled) return;
+            int clamped = Mathf.Clamp(strength, 0, 2);
+            settings.hapticsStrength = clamped;
+            settings.hapticsEnabled = clamped > 0;
+            OnHapticsChanged?.Invoke(HapticsEnabled);
+            OnHapticsStrengthChanged?.Invoke(clamped);
+            if (clamped > 0)
+            {
+                TriggerHaptic(HapticType.Parry, bypassCooldown: true);
+            }
+            Save();
+        }
 
-            #if UNITY_ANDROID && !UNITY_EDITOR
-            try
-            {
-                Handheld.Vibrate();
-            }
-            catch (Exception ex)
-            {
-                Debug.LogWarning($"[SettingsManager] Haptic trigger error: {ex.Message}");
-            }
-            #endif
+        /// <summary>
+        /// Fires standardized Android VibrationEffect tactile feedback when Haptics is enabled.
+        /// Safe across all platforms (cooldown-guarded, zero per-call GC allocations, no-op in editor).
+        /// </summary>
+        public static void TriggerHaptic(HapticType type = HapticType.LightImpact, bool bypassCooldown = false)
+        {
+            int strength = Instance != null ? Instance.HapticsStrength : Bramblelume.Audio.HapticFeedbackSystem.StrengthHigh;
+            if (strength <= 0) return;
+
+            Bramblelume.Audio.HapticFeedbackSystem.Trigger(type, strength, bypassCooldown);
         }
 
         public void SetMuteAllAudio(bool enabled)
@@ -358,6 +393,13 @@ namespace Bramblelume.Save
             Save();
         }
 
+        public void SetBrightness(float value)
+        {
+            settings.brightness = Mathf.Clamp(value, 70f, 160f);
+            OnBrightnessChanged?.Invoke(settings.brightness);
+            Save();
+        }
+
         public void SetShowHealthHud(bool enabled)
         {
             settings.showHealthHud = enabled;
@@ -376,6 +418,13 @@ namespace Bramblelume.Save
         {
             settings.showCollectiblesHud = enabled;
             OnShowCollectiblesHudChanged?.Invoke(enabled);
+            Save();
+        }
+
+        public void SetShowDamageText(bool enabled)
+        {
+            settings.showDamageText = enabled;
+            OnShowDamageTextChanged?.Invoke(enabled);
             Save();
         }
 
@@ -438,13 +487,20 @@ namespace Bramblelume.Save
             Save();
         }
 
+        public void SetAtmosphericLighting(bool enabled)
+        {
+            settings.atmosphericLighting = enabled;
+            OnAtmosphericLightingChanged?.Invoke(enabled);
+            Save();
+        }
+
         public void ResetControlSettings()
         {
             settings.useDynamicJoystick = true;
             settings.isLeftHanded = false;
             settings.buttonSize = 100f;
             settings.touchControlsOpacity = 80f;
-            settings.attackMode = 0;
+            settings.attackMode = 1;
             settings.hasCustomLayout = false;
             settings.dpadCustomOffset = Vector2.zero;
             settings.actionCustomOffset = Vector2.zero;
@@ -469,6 +525,8 @@ namespace Bramblelume.Save
             settings.screenShake = true;
             settings.target60Fps = true;
             settings.pixelPerfect = true;
+            settings.atmosphericLighting = true;
+            settings.brightness = 100f;
 
             OnDifficultyChanged?.Invoke(settings.difficulty);
             OnAdaptiveAssistChanged?.Invoke(settings.adaptiveAssist);
@@ -477,6 +535,8 @@ namespace Bramblelume.Save
             OnScreenShakeChanged?.Invoke(settings.screenShake);
             OnTarget60FpsChanged?.Invoke(settings.target60Fps);
             OnPixelPerfectChanged?.Invoke(settings.pixelPerfect);
+            OnAtmosphericLightingChanged?.Invoke(settings.atmosphericLighting);
+            OnBrightnessChanged?.Invoke(settings.brightness);
 
             Save();
             Debug.Log("[SettingsManager] Gameplay settings restored to defaults.");
@@ -491,7 +551,8 @@ namespace Bramblelume.Save
             OnMusicVolumeChanged?.Invoke(settings.musicVolume);
             OnSFXVolumeChanged?.Invoke(settings.sfxVolume);
             OnMuteAllAudioChanged?.Invoke(settings.muteAllAudio);
-            OnHapticsChanged?.Invoke(settings.hapticsEnabled);
+            OnHapticsChanged?.Invoke(HapticsEnabled);
+            OnHapticsStrengthChanged?.Invoke(HapticsStrength);
             OnSelectedMusicTrackChanged?.Invoke(SelectedMusicTrack);
 
             OnDynamicJoystickChanged?.Invoke(settings.useDynamicJoystick);
@@ -503,9 +564,11 @@ namespace Bramblelume.Save
 
             OnStatusHudOpacityChanged?.Invoke(settings.statusHudOpacity);
             OnHudScaleChanged?.Invoke(settings.hudScale);
+            OnBrightnessChanged?.Invoke(Brightness);
             OnShowHealthHudChanged?.Invoke(settings.showHealthHud);
             OnShowStaminaHudChanged?.Invoke(settings.showStaminaHud);
             OnShowCollectiblesHudChanged?.Invoke(settings.showCollectiblesHud);
+            OnShowDamageTextChanged?.Invoke(settings.showDamageText);
             OnScreenShakeChanged?.Invoke(settings.screenShake);
             OnTarget60FpsChanged?.Invoke(settings.target60Fps);
             OnPixelPerfectChanged?.Invoke(settings.pixelPerfect);
@@ -515,6 +578,7 @@ namespace Bramblelume.Save
             OnAdaptiveAssistChanged?.Invoke(settings.adaptiveAssist);
             OnReducedFlashingChanged?.Invoke(settings.reducedFlashing);
             OnShowTutorialTipsChanged?.Invoke(settings.showTutorialTips);
+            OnAtmosphericLightingChanged?.Invoke(settings.atmosphericLighting);
         }
 
         public void ResetSettings()
@@ -551,11 +615,35 @@ namespace Bramblelume.Save
                     {
                         settings = new GameSettingsData();
                     }
-                    else if (string.IsNullOrEmpty(settings.selectedMusicTrack))
+                    else
                     {
-                        settings.selectedMusicTrack = "auto";
+                        if (string.IsNullOrEmpty(settings.selectedMusicTrack))
+                        {
+                            settings.selectedMusicTrack = "auto";
+                        }
+                        if (settings.version < 4)
+                        {
+                            // Preserve existing settings while defaulting new Damage Text toggle ON
+                            settings.showDamageText = true;
+                        }
+                        if (settings.version < 5)
+                        {
+                            // Enable Tap & Hold to Attack accessibility by default
+                            settings.attackMode = 1;
+                        }
+                        if (settings.version < 6)
+                        {
+                            // Upgrade legacy boolean haptics to High strength and enable dim lantern atmosphere by default
+                            settings.hapticsStrength = settings.hapticsEnabled ? 2 : 0;
+                            settings.atmosphericLighting = true;
+                        }
+                        if (settings.version < 7)
+                        {
+                            // Default accessibility brightness slider to neutral 100%
+                            settings.brightness = 100f;
+                        }
                     }
-                    settings.version = 3;
+                    settings.version = 7;
                 }
                 else
                 {

@@ -53,6 +53,48 @@ namespace Bramblelume.Enemies
         public float shieldRange = 3f;
         public float shieldBrokenSeconds = 1.2f;
 
+        [Header("Smart AI & Perception")]
+        [Tooltip("Require unobstructed line-of-sight on Ground layer before spotting player.")]
+        public bool requireLineOfSight = true;
+        [Tooltip("For land monsters (MovementType.Ground): only detect the player when they are on the same continuous ground elevation (ignores elevated/lower platforms).")]
+        public bool requireSameGroundElevation = true;
+        [Tooltip("Maximum vertical difference (tiles) between enemy ground and player ground to count as the same ground surface.")]
+        [Range(0.15f, 1.5f)] public float sameGroundTolerance = 0.65f;
+        [Tooltip("Brief reaction delay (! alert pop) before committing to chase so mobile play feels fair.")]
+        [Range(0f, 0.8f)] public float alertReactionSeconds = 0.25f;
+        [Tooltip("Seconds to remember and pursue player's last known position after losing sight.")]
+        [Range(0f, 6f)] public float memorySeconds = 2.2f;
+        [Tooltip("Seconds spent searching (? look left/right) at last known position before patrolling again.")]
+        [Range(0f, 4f)] public float searchDuration = 1.4f;
+        [Tooltip("Radius (tiles) within which spotting or taking damage alerts nearby allied monsters.")]
+        [Range(0f, 12f)] public float calloutRadius = 5.0f;
+        [Tooltip("Allow grounded enemies to hop over 1-tile steps instead of stalling at walls.")]
+        public bool canStepHop = true;
+        [Tooltip("Upward velocity impulse used when hopping a 1-tile step.")]
+        public float stepHopVelocityY = 5.4f;
+        [Tooltip("Soft horizontal separation distance (tiles) so allied enemies do not stack on one pixel.")]
+        [Range(0f, 3f)] public float allySeparationRadius = 1.15f;
+        [Tooltip("Strength of ally separation steering (0 = off, 1 = strong spread).")]
+        [Range(0f, 1.5f)] public float allySeparationWeight = 0.65f;
+        [Tooltip("Preferred distance to pace/circle around during attack cooldown.")]
+        public float preferredSpacingRange = 1.9f;
+        [Tooltip("Reaction delay (seconds) before a shielded enemy turns around when flanked from behind.")]
+        [Range(0f, 0.8f)] public float flankTurnDelay = 0.30f;
+        [Tooltip("Number of consecutive blocked frontal hits before a shielded Mimic launches a counter-bash.")]
+        [Range(1, 5)] public int shieldBlocksBeforeCounter = 2;
+        [Tooltip("Show crisp floating ! (alert) and ? (searching) pixel indicators above the monster.")]
+        public bool showIntentIndicator = true;
+
+        [Header("Boss Phases (King Slime / Elite Bosses)")]
+        [Tooltip("HP fraction (0.65 = 65%, e.g. 13/20 HP) at which the boss enters enraged Phase 2.")]
+        [Range(0.35f, 0.85f)] public float bossPhase2HealthRatio = 0.65f;
+        [Tooltip("HP fraction (0.30 = 30%, e.g. 6/20 HP) at which the boss enters desperate Phase 3 Royal Frenzy.")]
+        [Range(0.10f, 0.55f)] public float bossPhase3HealthRatio = 0.30f;
+        [Tooltip("Upward jump velocity for King Slime's telegraphed Sky Slam.")]
+        public float bossSkySlamJumpY = 10.5f;
+        [Tooltip("Damage (in hearts) dealt by King Slime's heavy Sky Slam.")]
+        [Min(1)] public int bossSkySlamDamage = 2;
+
         [Header("Hit reaction (when damaged)")]
         public float staggerTime = 0.33f;
         public float flashDuration = 0.10f;

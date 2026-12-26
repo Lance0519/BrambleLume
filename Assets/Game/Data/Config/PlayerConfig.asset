@@ -27,7 +27,7 @@ MonoBehaviour:
   rollCooldown: 0.25
   groundCheckRadius: 0.05
   wallCheckDistance: 0.25
-  maxHearts: 5
+  maxHearts: 3
   maxOrbs: 3
   orbRegenDelay: 0.6
   orbRegenInterval: 2
@@ -41,5 +41,7 @@ MonoBehaviour:
   attack1Damage: 1
   attack2Damage: 1
   attack3Damage: 2
-  attack3Knockback: {x: 4.5, y: 2.5}
+  attack1Knockback: {x: 4, y: 1.8}
+  attack2Knockback: {x: 4.5, y: 2}
+  attack3Knockback: {x: 6.8, y: 2.8}
   guardBreakStunDuration: 0.6

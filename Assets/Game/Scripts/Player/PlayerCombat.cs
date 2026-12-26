@@ -158,8 +158,14 @@ namespace Bramblelume.Player
             // Configure hitbox for the active combo step
             if (swordHitbox != null)
             {
-                int dmg = config != null ? (comboStep == 3 ? config.Attack3Damage : config.Attack1Damage) : (comboStep == 3 ? 2 : 1);
-                Vector2 knockback = config != null ? (comboStep == 3 ? config.Attack3Knockback : new Vector2(2f, 1f)) : new Vector2(2f, 1f);
+                int dmg = comboStep == 3
+                    ? (config != null ? config.Attack3Damage : 2)
+                    : (comboStep == 2 ? (config != null ? config.Attack2Damage : 1) : (config != null ? config.Attack1Damage : 1));
+                Vector2 knockback = comboStep == 3
+                    ? (config != null ? config.Attack3Knockback : new Vector2(6.8f, 2.8f))
+                    : (comboStep == 2
+                        ? (config != null ? config.Attack2Knockback : new Vector2(4.5f, 2.0f))
+                        : (config != null ? config.Attack1Knockback : new Vector2(4.0f, 1.8f)));
                 bool breaksShield = (comboStep == 3);
 
                 swordHitbox.Configure(dmg, knockback, breaksShield);

@@ -1,0 +1,268 @@
+fileFormatVersion: 2
+guid: 12352f4889a922d4ebea7fe5f584962d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6310774545354388376
+    second: Icons_Utilities_Sheet_0
+  - first:
+      213: 5771423729531408886
+    second: Icons_Utilities_Sheet_1
+  - first:
+      213: 6914698853077400839
+    second: Icons_Utilities_Sheet_2
+  - first:
+      213: -1089697542091125463
+    second: Icons_Utilities_Sheet_3
+  - first:
+      213: 7613454178445944518
+    second: Icons_Utilities_Sheet_4
+  - first:
+      213: -7299577175553113108
+    second: Icons_Utilities_Sheet_5
+  - first:
+      213: 6919352866036671000
+    second: Icons_Utilities_Sheet_6
+  - first:
+      213: -226160027495972511
+    second: Icons_Utilities_Sheet_7
+  - first:
+      213: -8945930067733976744
+    second: Icons_Utilities_Sheet_8
+  - first:
+      213: -5867511770792027391
+    second: Icons_Utilities_Sheet_9
+  - first:
+      213: 9053213150194738904
+    second: Icons_Utilities_Sheet_10
+  - first:
+      213: 1514471911599821039
+    second: Icons_Utilities_Sheet_11
+  - first:
+      213: 8784104728978494831
+    second: Icons_Utilities_Sheet_12
+  - first:
+      213: 892353030232330085
+    second: Icons_Utilities_Sheet_13
+  - first:
+      213: 4737007393258979106
+    second: Icons_Utilities_Sheet_14
+  - first:
+      213: -8129113457427908991
+    second: Icons_Utilities_Sheet_15
+  - first:
+      213: 7279644260805603903
+    second: Icons_Utilities_Sheet_16
+  - first:
+      213: 8178574416050711810
+    second: Icons_Utilities_Sheet_17
+  - first:
+      213: -7134276622132400852
+    second: Icons_Utilities_Sheet_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 700
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Item_JukeboxPack
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 298
+        width: 820
+        height: 844
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32242cb80d3ba9040b1dd6f575a28601
+      internalID: 374897160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item_GemstoneCompass
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 298
+        width: 676
+        height: 844
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 207b77f8796ab5740aa46eff4f01510d
+      internalID: 361710849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fd894eeac55e06a43bd42072f017cada
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Icon_0_1: 226485875
+      Icons_Utilities_Sheet_0: 6310774545354388376
+      Icons_Utilities_Sheet_1: 5771423729531408886
+      Icons_Utilities_Sheet_10: 9053213150194738904
+      Icons_Utilities_Sheet_11: 1514471911599821039
+      Icons_Utilities_Sheet_12: 8784104728978494831
+      Icons_Utilities_Sheet_13: 892353030232330085
+      Icons_Utilities_Sheet_14: 4737007393258979106
+      Icons_Utilities_Sheet_15: -8129113457427908991
+      Icons_Utilities_Sheet_16: 7279644260805603903
+      Icons_Utilities_Sheet_17: 8178574416050711810
+      Icons_Utilities_Sheet_18: -7134276622132400852
+      Icons_Utilities_Sheet_2: 6914698853077400839
+      Icons_Utilities_Sheet_3: -1089697542091125463
+      Icons_Utilities_Sheet_4: 7613454178445944518
+      Icons_Utilities_Sheet_5: -7299577175553113108
+      Icons_Utilities_Sheet_6: 6919352866036671000
+      Icons_Utilities_Sheet_7: -226160027495972511
+      Icons_Utilities_Sheet_8: -8945930067733976744
+      Icons_Utilities_Sheet_9: -5867511770792027391
+      Item_GemstoneCompass: 361710849
+      Item_JukeboxPack: 374897160
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

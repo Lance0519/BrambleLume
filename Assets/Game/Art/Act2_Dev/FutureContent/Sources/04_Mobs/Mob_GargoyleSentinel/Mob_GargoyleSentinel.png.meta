@@ -1,0 +1,1067 @@
+fileFormatVersion: 2
+guid: d425a888256c4464e9313eef078dd15f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1652203921624017300
+    second: Mob_GargoyleSentinel_0
+  - first:
+      213: 278139852792660825
+    second: Mob_GargoyleSentinel_1
+  - first:
+      213: -224647759755970137
+    second: Mob_GargoyleSentinel_2
+  - first:
+      213: -6824252841789247152
+    second: Mob_GargoyleSentinel_3
+  - first:
+      213: 5353823020172306651
+    second: Mob_GargoyleSentinel_4
+  - first:
+      213: 7435951371206697271
+    second: Mob_GargoyleSentinel_5
+  - first:
+      213: -5189679109898435232
+    second: Mob_GargoyleSentinel_6
+  - first:
+      213: 5658942272746256104
+    second: Mob_GargoyleSentinel_7
+  - first:
+      213: -7213033387623001908
+    second: Mob_GargoyleSentinel_8
+  - first:
+      213: -1017069936109855967
+    second: Mob_GargoyleSentinel_9
+  - first:
+      213: -6821404316689841504
+    second: Mob_GargoyleSentinel_10
+  - first:
+      213: -2987435653277999204
+    second: Mob_GargoyleSentinel_11
+  - first:
+      213: -2299829411060979978
+    second: Mob_GargoyleSentinel_12
+  - first:
+      213: -7230309615018067357
+    second: Mob_GargoyleSentinel_13
+  - first:
+      213: 540032741306906893
+    second: Mob_GargoyleSentinel_14
+  - first:
+      213: -1903135893511259762
+    second: Mob_GargoyleSentinel_15
+  - first:
+      213: -8504688425428368436
+    second: Mob_GargoyleSentinel_16
+  - first:
+      213: -8503773793202062612
+    second: Mob_GargoyleSentinel_17
+  - first:
+      213: 749499068223746558
+    second: Mob_GargoyleSentinel_18
+  - first:
+      213: 7864249567074110670
+    second: Mob_GargoyleSentinel_19
+  - first:
+      213: -4018125554267952973
+    second: Mob_GargoyleSentinel_20
+  - first:
+      213: 8136246211666898339
+    second: Mob_GargoyleSentinel_21
+  - first:
+      213: 3874216477638926438
+    second: Mob_GargoyleSentinel_22
+  - first:
+      213: 5943055196743148280
+    second: Mob_GargoyleSentinel_23
+  - first:
+      213: 7624043604997984756
+    second: Mob_GargoyleSentinel_24
+  - first:
+      213: -721868542573568974
+    second: Mob_GargoyleSentinel_25
+  - first:
+      213: 6574701676094847735
+    second: Mob_GargoyleSentinel_26
+  - first:
+      213: 2637046064554900755
+    second: Mob_GargoyleSentinel_27
+  - first:
+      213: -7575297913110044068
+    second: Mob_GargoyleSentinel_28
+  - first:
+      213: -7568897845981935384
+    second: Mob_GargoyleSentinel_29
+  - first:
+      213: 5025426244004989764
+    second: Mob_GargoyleSentinel_30
+  - first:
+      213: 8650044689786936374
+    second: Mob_GargoyleSentinel_31
+  - first:
+      213: -77667548727167606
+    second: Mob_GargoyleSentinel_32
+  - first:
+      213: -3510559427129445343
+    second: Mob_GargoyleSentinel_33
+  - first:
+      213: -7045050105527538400
+    second: Mob_GargoyleSentinel_34
+  - first:
+      213: -6645805188186913588
+    second: Mob_GargoyleSentinel_35
+  - first:
+      213: 1852615131330182893
+    second: Mob_GargoyleSentinel_36
+  - first:
+      213: -3660256240552784621
+    second: Mob_GargoyleSentinel_37
+  - first:
+      213: -8251005873965075139
+    second: Mob_GargoyleSentinel_38
+  - first:
+      213: 2254239069798690631
+    second: Mob_GargoyleSentinel_39
+  - first:
+      213: -5830147080492194500
+    second: Mob_GargoyleSentinel_40
+  - first:
+      213: 1707968721553288988
+    second: Mob_GargoyleSentinel_41
+  - first:
+      213: -5188677072173921265
+    second: Mob_GargoyleSentinel_42
+  - first:
+      213: 4203850383171494926
+    second: Mob_GargoyleSentinel_43
+  - first:
+      213: -4906657189773955582
+    second: Mob_GargoyleSentinel_44
+  - first:
+      213: -3924563874900484032
+    second: Mob_GargoyleSentinel_45
+  - first:
+      213: 4109839286060998750
+    second: Mob_GargoyleSentinel_46
+  - first:
+      213: 3389247661390068333
+    second: Mob_GargoyleSentinel_47
+  - first:
+      213: 1821384207825544233
+    second: Mob_GargoyleSentinel_48
+  - first:
+      213: -6314971610315872376
+    second: Mob_GargoyleSentinel_49
+  - first:
+      213: -6305565712895863943
+    second: Mob_GargoyleSentinel_50
+  - first:
+      213: -561451161727844145
+    second: Mob_GargoyleSentinel_51
+  - first:
+      213: 5128978775219368293
+    second: Mob_GargoyleSentinel_52
+  - first:
+      213: 6416341129639330627
+    second: Mob_GargoyleSentinel_53
+  - first:
+      213: 4257696470217848410
+    second: Mob_GargoyleSentinel_54
+  - first:
+      213: -2041215194556631674
+    second: Mob_GargoyleSentinel_55
+  - first:
+      213: 2048138247538592066
+    second: Mob_GargoyleSentinel_56
+  - first:
+      213: 1042712169204406251
+    second: Mob_GargoyleSentinel_57
+  - first:
+      213: -3695216565524894885
+    second: Mob_GargoyleSentinel_58
+  - first:
+      213: -4107385418636615688
+    second: Mob_GargoyleSentinel_59
+  - first:
+      213: -8987147797712222675
+    second: Mob_GargoyleSentinel_60
+  - first:
+      213: 6003809346730715299
+    second: Mob_GargoyleSentinel_61
+  - first:
+      213: 7685519731358607788
+    second: Mob_GargoyleSentinel_62
+  - first:
+      213: -6468182242934284714
+    second: Mob_GargoyleSentinel_63
+  - first:
+      213: -3209309909079638648
+    second: Mob_GargoyleSentinel_64
+  - first:
+      213: 3468943337044546191
+    second: Mob_GargoyleSentinel_65
+  - first:
+      213: -5807827046910528060
+    second: Mob_GargoyleSentinel_66
+  - first:
+      213: 1966559875780485834
+    second: Mob_GargoyleSentinel_67
+  - first:
+      213: -1094833267291873804
+    second: Mob_GargoyleSentinel_68
+  - first:
+      213: -7474572491025977867
+    second: Mob_GargoyleSentinel_69
+  - first:
+      213: 651464080383058471
+    second: Mob_GargoyleSentinel_70
+  - first:
+      213: -1318046062837000639
+    second: Mob_GargoyleSentinel_71
+  - first:
+      213: -7165359874599018580
+    second: Mob_GargoyleSentinel_72
+  - first:
+      213: -2252390091629175697
+    second: Mob_GargoyleSentinel_73
+  - first:
+      213: 3853431135506673243
+    second: Mob_GargoyleSentinel_74
+  - first:
+      213: 1285954169282448698
+    second: Mob_GargoyleSentinel_75
+  - first:
+      213: -2312499925976811578
+    second: Mob_GargoyleSentinel_76
+  - first:
+      213: -1026300421708819785
+    second: Mob_GargoyleSentinel_77
+  - first:
+      213: -6133598838376188731
+    second: Mob_GargoyleSentinel_78
+  - first:
+      213: -3643061498351405998
+    second: Mob_GargoyleSentinel_79
+  - first:
+      213: -3436071457839862207
+    second: Mob_GargoyleSentinel_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 240
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1328
+        width: 198
+        height: 286
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a55f7ca45218b03489b2af0099583ea0
+      internalID: -868919762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1328
+        width: 198
+        height: 286
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56b00de11cfac4a4c8d1ceea77b0a50b
+      internalID: 629928715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Fly_0
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 996
+        width: 226
+        height: 318
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63ac9ca54603ce04abd423324a37d559
+      internalID: 872683820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Fly_1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 996
+        width: 288
+        height: 318
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb534887cfca8104db2b1404a3f0f8db
+      internalID: -747918948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Fly_2
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 996
+        width: 284
+        height: 318
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67178de56f2b2b049bd227367e59208c
+      internalID: -187417094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Fly_3
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 996
+        width: 280
+        height: 318
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec0fabacd37e92a4187077ec4277a15c
+      internalID: -89249454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Fly_4
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 996
+        width: 280
+        height: 318
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2327c935f350df94b9c67986d445c004
+      internalID: -788495505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Fly_5
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 996
+        width: 288
+        height: 318
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e4a62b8dbaa3bf439e4ded896109b4f
+      internalID: -1835726061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 692
+        width: 240
+        height: 292
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dd93bdd2820f7d4d86bcf759a612411
+      internalID: 827312914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 692
+        width: 246
+        height: 292
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05af9b6f14bf80e4f85757f17a862239
+      internalID: -1763806643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 692
+        width: 272
+        height: 292
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f8449ccd2fefe9438fbd4b5a145201f
+      internalID: -1974026864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 692
+        width: 290
+        height: 292
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ec18fc6aed76f742b45b8d0674695b9
+      internalID: 441524643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 692
+        width: 306
+        height: 292
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93cf309e3763080469253a0f4e3caa26
+      internalID: -2004526324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 692
+        width: 298
+        height: 292
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 560f2e3d2fcd01e4993a4156996f8934
+      internalID: 1114695887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Attack_6
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 692
+        width: 268
+        height: 292
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e7871cb2ddda214aaa8fd568c4928f7
+      internalID: -625149464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Attack_7
+      rect:
+        serializedVersion: 2
+        x: 2192
+        y: 692
+        width: 276
+        height: 292
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e8986d7396a6544a8007cd382aef073
+      internalID: 2139571506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 356
+        width: 272
+        height: 286
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bff477e5257efd479232072d3a66ca3
+      internalID: 257633429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 356
+        width: 288
+        height: 286
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c8373685cb23674d9fa39c979ce3b30
+      internalID: 1350924126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 356
+        width: 274
+        height: 286
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e57885a60b6512499e7b5f8f593dac9
+      internalID: -1631820664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 356
+        width: 278
+        height: 286
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa32473ea59e8474aaff28024c76249c
+      internalID: 1353466567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Death_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 12
+        width: 282
+        height: 304
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7602a6a04406fcc42b246859c66dcd81
+      internalID: -1644642015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Death_1
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 12
+        width: 288
+        height: 304
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba88d3c6435a693488072a3969a834ef
+      internalID: -1249315459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Death_2
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 12
+        width: 250
+        height: 304
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aa8fcf5a70966540bf4aee881e5961d
+      internalID: 605047722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Death_3
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 12
+        width: 254
+        height: 304
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c80a96d0ec592341a6d51bc75e10bc1
+      internalID: 532518667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Death_4
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 12
+        width: 286
+        height: 304
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb8bb11688e0ecf4b8e7b3d088272274
+      internalID: 1147222636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_GargoyleSentinel_Death_5
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 12
+        width: 288
+        height: 304
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18102c634241cdc4d90034203ece9a69
+      internalID: 564741259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 355260d627f4804468b8105f2d756b01
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mob_GargoyleSentinel_0: -1652203921624017300
+      Mob_GargoyleSentinel_1: 278139852792660825
+      Mob_GargoyleSentinel_10: -6821404316689841504
+      Mob_GargoyleSentinel_11: -2987435653277999204
+      Mob_GargoyleSentinel_12: -2299829411060979978
+      Mob_GargoyleSentinel_13: -7230309615018067357
+      Mob_GargoyleSentinel_14: 540032741306906893
+      Mob_GargoyleSentinel_15: -1903135893511259762
+      Mob_GargoyleSentinel_16: -8504688425428368436
+      Mob_GargoyleSentinel_17: -8503773793202062612
+      Mob_GargoyleSentinel_18: 749499068223746558
+      Mob_GargoyleSentinel_19: 7864249567074110670
+      Mob_GargoyleSentinel_2: -224647759755970137
+      Mob_GargoyleSentinel_20: -4018125554267952973
+      Mob_GargoyleSentinel_21: 8136246211666898339
+      Mob_GargoyleSentinel_22: 3874216477638926438
+      Mob_GargoyleSentinel_23: 5943055196743148280
+      Mob_GargoyleSentinel_24: 7624043604997984756
+      Mob_GargoyleSentinel_25: -721868542573568974
+      Mob_GargoyleSentinel_26: 6574701676094847735
+      Mob_GargoyleSentinel_27: 2637046064554900755
+      Mob_GargoyleSentinel_28: -7575297913110044068
+      Mob_GargoyleSentinel_29: -7568897845981935384
+      Mob_GargoyleSentinel_3: -6824252841789247152
+      Mob_GargoyleSentinel_30: 5025426244004989764
+      Mob_GargoyleSentinel_31: 8650044689786936374
+      Mob_GargoyleSentinel_32: -77667548727167606
+      Mob_GargoyleSentinel_33: -3510559427129445343
+      Mob_GargoyleSentinel_34: -7045050105527538400
+      Mob_GargoyleSentinel_35: -6645805188186913588
+      Mob_GargoyleSentinel_36: 1852615131330182893
+      Mob_GargoyleSentinel_37: -3660256240552784621
+      Mob_GargoyleSentinel_38: -8251005873965075139
+      Mob_GargoyleSentinel_39: 2254239069798690631
+      Mob_GargoyleSentinel_4: 5353823020172306651
+      Mob_GargoyleSentinel_40: -5830147080492194500
+      Mob_GargoyleSentinel_41: 1707968721553288988
+      Mob_GargoyleSentinel_42: -5188677072173921265
+      Mob_GargoyleSentinel_43: 4203850383171494926
+      Mob_GargoyleSentinel_44: -4906657189773955582
+      Mob_GargoyleSentinel_45: -3924563874900484032
+      Mob_GargoyleSentinel_46: 4109839286060998750
+      Mob_GargoyleSentinel_47: 3389247661390068333
+      Mob_GargoyleSentinel_48: 1821384207825544233
+      Mob_GargoyleSentinel_49: -6314971610315872376
+      Mob_GargoyleSentinel_5: 7435951371206697271
+      Mob_GargoyleSentinel_50: -6305565712895863943
+      Mob_GargoyleSentinel_51: -561451161727844145
+      Mob_GargoyleSentinel_52: 5128978775219368293
+      Mob_GargoyleSentinel_53: 6416341129639330627
+      Mob_GargoyleSentinel_54: 4257696470217848410
+      Mob_GargoyleSentinel_55: -2041215194556631674
+      Mob_GargoyleSentinel_56: 2048138247538592066
+      Mob_GargoyleSentinel_57: 1042712169204406251
+      Mob_GargoyleSentinel_58: -3695216565524894885
+      Mob_GargoyleSentinel_59: -4107385418636615688
+      Mob_GargoyleSentinel_6: -5189679109898435232
+      Mob_GargoyleSentinel_60: -8987147797712222675
+      Mob_GargoyleSentinel_61: 6003809346730715299
+      Mob_GargoyleSentinel_62: 7685519731358607788
+      Mob_GargoyleSentinel_63: -6468182242934284714
+      Mob_GargoyleSentinel_64: -3209309909079638648
+      Mob_GargoyleSentinel_65: 3468943337044546191
+      Mob_GargoyleSentinel_66: -5807827046910528060
+      Mob_GargoyleSentinel_67: 1966559875780485834
+      Mob_GargoyleSentinel_68: -1094833267291873804
+      Mob_GargoyleSentinel_69: -7474572491025977867
+      Mob_GargoyleSentinel_7: 5658942272746256104
+      Mob_GargoyleSentinel_70: 651464080383058471
+      Mob_GargoyleSentinel_71: -1318046062837000639
+      Mob_GargoyleSentinel_72: -7165359874599018580
+      Mob_GargoyleSentinel_73: -2252390091629175697
+      Mob_GargoyleSentinel_74: 3853431135506673243
+      Mob_GargoyleSentinel_75: 1285954169282448698
+      Mob_GargoyleSentinel_76: -2312499925976811578
+      Mob_GargoyleSentinel_77: -1026300421708819785
+      Mob_GargoyleSentinel_78: -6133598838376188731
+      Mob_GargoyleSentinel_79: -3643061498351405998
+      Mob_GargoyleSentinel_8: -7213033387623001908
+      Mob_GargoyleSentinel_80: -3436071457839862207
+      Mob_GargoyleSentinel_9: -1017069936109855967
+      Mob_GargoyleSentinel_Attack_0: 827312914
+      Mob_GargoyleSentinel_Attack_1: -1763806643
+      Mob_GargoyleSentinel_Attack_2: -1974026864
+      Mob_GargoyleSentinel_Attack_3: 441524643
+      Mob_GargoyleSentinel_Attack_4: -2004526324
+      Mob_GargoyleSentinel_Attack_5: 1114695887
+      Mob_GargoyleSentinel_Attack_6: -625149464
+      Mob_GargoyleSentinel_Attack_7: 2139571506
+      Mob_GargoyleSentinel_Death_0: -1644642015
+      Mob_GargoyleSentinel_Death_1: -1249315459
+      Mob_GargoyleSentinel_Death_2: 605047722
+      Mob_GargoyleSentinel_Death_3: 532518667
+      Mob_GargoyleSentinel_Death_4: 1147222636
+      Mob_GargoyleSentinel_Death_5: 564741259
+      Mob_GargoyleSentinel_Fly_0: 872683820
+      Mob_GargoyleSentinel_Fly_1: -747918948
+      Mob_GargoyleSentinel_Fly_2: -187417094
+      Mob_GargoyleSentinel_Fly_3: -89249454
+      Mob_GargoyleSentinel_Fly_4: -788495505
+      Mob_GargoyleSentinel_Fly_5: -1835726061
+      Mob_GargoyleSentinel_Hurt_0: 257633429
+      Mob_GargoyleSentinel_Hurt_1: 1350924126
+      Mob_GargoyleSentinel_Hurt_2: -1631820664
+      Mob_GargoyleSentinel_Hurt_3: 1353466567
+      Mob_GargoyleSentinel_Idle_0: -868919762
+      Mob_GargoyleSentinel_Idle_1: 629928715
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,446 @@
+fileFormatVersion: 2
+guid: 45256606678b2d54ea38f4bdd2f69c3d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2022183953929040937
+    second: Icons_Consumables_Sheet_0
+  - first:
+      213: 5130208471087920584
+    second: Icons_Consumables_Sheet_1
+  - first:
+      213: 103047961154069699
+    second: Icons_Consumables_Sheet_2
+  - first:
+      213: 5988828189664261139
+    second: Icons_Consumables_Sheet_3
+  - first:
+      213: -3579021214895065513
+    second: Icons_Consumables_Sheet_4
+  - first:
+      213: -7594062393194555131
+    second: Icons_Consumables_Sheet_5
+  - first:
+      213: -9103494423777347234
+    second: Icons_Consumables_Sheet_6
+  - first:
+      213: -7512771821756485536
+    second: Icons_Consumables_Sheet_7
+  - first:
+      213: -6018914229017128172
+    second: Icons_Consumables_Sheet_8
+  - first:
+      213: 5803471328890511879
+    second: Icons_Consumables_Sheet_9
+  - first:
+      213: -1235974851571444095
+    second: Icons_Consumables_Sheet_10
+  - first:
+      213: 5712244404411139551
+    second: Icons_Consumables_Sheet_11
+  - first:
+      213: -5996963367589051617
+    second: Icons_Consumables_Sheet_12
+  - first:
+      213: 644076985123457595
+    second: Icons_Consumables_Sheet_13
+  - first:
+      213: 6400360888573463379
+    second: Icons_Consumables_Sheet_14
+  - first:
+      213: -5476859885108919217
+    second: Icons_Consumables_Sheet_15
+  - first:
+      213: 3786113939328734399
+    second: Icons_Consumables_Sheet_16
+  - first:
+      213: -3337450402891921592
+    second: Icons_Consumables_Sheet_17
+  - first:
+      213: 531308532663241877
+    second: Icons_Consumables_Sheet_18
+  - first:
+      213: -1760485868977848151
+    second: Icons_Consumables_Sheet_19
+  - first:
+      213: -7032239863960256002
+    second: Icons_Consumables_Sheet_20
+  - first:
+      213: 3903994683005867829
+    second: Icons_Consumables_Sheet_21
+  - first:
+      213: 7084676258926985275
+    second: Icons_Consumables_Sheet_22
+  - first:
+      213: 6703828307102562058
+    second: Icons_Consumables_Sheet_23
+  - first:
+      213: -7928865595045666511
+    second: Icons_Consumables_Sheet_24
+  - first:
+      213: 5213391317390682241
+    second: Icons_Consumables_Sheet_25
+  - first:
+      213: -3552189139069040755
+    second: Icons_Consumables_Sheet_26
+  - first:
+      213: -2751384532490533224
+    second: Icons_Consumables_Sheet_27
+  - first:
+      213: 8953190614587136861
+    second: Icons_Consumables_Sheet_28
+  - first:
+      213: -8611553900413207556
+    second: Icons_Consumables_Sheet_29
+  - first:
+      213: -2828076820216520833
+    second: Icons_Consumables_Sheet_30
+  - first:
+      213: 5729412542570377570
+    second: Icons_Consumables_Sheet_31
+  - first:
+      213: -9160209112245116773
+    second: Icons_Consumables_Sheet_32
+  - first:
+      213: -3365759196683454414
+    second: Icons_Consumables_Sheet_33
+  - first:
+      213: 2303064006891606837
+    second: Icons_Consumables_Sheet_34
+  - first:
+      213: 6932022234378193140
+    second: Icons_Consumables_Sheet_35
+  - first:
+      213: -3344607949161381127
+    second: Icons_Consumables_Sheet_36
+  - first:
+      213: 6679496255272747569
+    second: Icons_Consumables_Sheet_37
+  - first:
+      213: -2095455834092076322
+    second: Icons_Consumables_Sheet_38
+  - first:
+      213: 1902509302072895070
+    second: Icons_Consumables_Sheet_39
+  - first:
+      213: 765286590518219278
+    second: Icons_Consumables_Sheet_40
+  - first:
+      213: 8793176581698237036
+    second: Icons_Consumables_Sheet_41
+  - first:
+      213: 4683852451428819805
+    second: Icons_Consumables_Sheet_42
+  - first:
+      213: 4766777891520754499
+    second: Icons_Consumables_Sheet_43
+  - first:
+      213: 4121661207206034495
+    second: Icons_Consumables_Sheet_44
+  - first:
+      213: 6745376869061864493
+    second: Icons_Consumables_Sheet_45
+  - first:
+      213: -4733282419331632341
+    second: Icons_Consumables_Sheet_46
+  - first:
+      213: 2883867977802544637
+    second: Icons_Consumables_Sheet_47
+  - first:
+      213: -6903703586711797486
+    second: Icons_Consumables_Sheet_48
+  - first:
+      213: -6544387549817001220
+    second: Icons_Consumables_Sheet_49
+  - first:
+      213: 1272764170744962716
+    second: Icons_Consumables_Sheet_50
+  - first:
+      213: 8104311821314939397
+    second: Icons_Consumables_Sheet_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 650
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Item_AetherVial
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 1152
+        width: 346
+        height: 760
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f94e4c2d31d311c47ae1b1c3162db40f
+      internalID: 1129458970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item_IronbarkWard
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 134
+        width: 622
+        height: 754
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90cd88d3289a0f34997284c12622d1a6
+      internalID: -632759160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item_BrightoilBottle
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 134
+        width: 414
+        height: 754
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96bf4b8151ed7154196c615e6e136d69
+      internalID: -243728773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item_EmberFlask
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 1152
+        width: 518
+        height: 760
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4afe5de4ec20826429f0d1fabadc40ef
+      internalID: -290449173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 00e814c8227ad7249874032e95a9267f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Icon_1_1: 1240725389
+      Icons_Consumables_Sheet_0: 2022183953929040937
+      Icons_Consumables_Sheet_1: 5130208471087920584
+      Icons_Consumables_Sheet_10: -1235974851571444095
+      Icons_Consumables_Sheet_11: 5712244404411139551
+      Icons_Consumables_Sheet_12: -5996963367589051617
+      Icons_Consumables_Sheet_13: 644076985123457595
+      Icons_Consumables_Sheet_14: 6400360888573463379
+      Icons_Consumables_Sheet_15: -5476859885108919217
+      Icons_Consumables_Sheet_16: 3786113939328734399
+      Icons_Consumables_Sheet_17: -3337450402891921592
+      Icons_Consumables_Sheet_18: 531308532663241877
+      Icons_Consumables_Sheet_19: -1760485868977848151
+      Icons_Consumables_Sheet_2: 103047961154069699
+      Icons_Consumables_Sheet_20: -7032239863960256002
+      Icons_Consumables_Sheet_21: 3903994683005867829
+      Icons_Consumables_Sheet_22: 7084676258926985275
+      Icons_Consumables_Sheet_23: 6703828307102562058
+      Icons_Consumables_Sheet_24: -7928865595045666511
+      Icons_Consumables_Sheet_25: 5213391317390682241
+      Icons_Consumables_Sheet_26: -3552189139069040755
+      Icons_Consumables_Sheet_27: -2751384532490533224
+      Icons_Consumables_Sheet_28: 8953190614587136861
+      Icons_Consumables_Sheet_29: -8611553900413207556
+      Icons_Consumables_Sheet_3: 5988828189664261139
+      Icons_Consumables_Sheet_30: -2828076820216520833
+      Icons_Consumables_Sheet_31: 5729412542570377570
+      Icons_Consumables_Sheet_32: -9160209112245116773
+      Icons_Consumables_Sheet_33: -3365759196683454414
+      Icons_Consumables_Sheet_34: 2303064006891606837
+      Icons_Consumables_Sheet_35: 6932022234378193140
+      Icons_Consumables_Sheet_36: -3344607949161381127
+      Icons_Consumables_Sheet_37: 6679496255272747569
+      Icons_Consumables_Sheet_38: -2095455834092076322
+      Icons_Consumables_Sheet_39: 1902509302072895070
+      Icons_Consumables_Sheet_4: -3579021214895065513
+      Icons_Consumables_Sheet_40: 765286590518219278
+      Icons_Consumables_Sheet_41: 8793176581698237036
+      Icons_Consumables_Sheet_42: 4683852451428819805
+      Icons_Consumables_Sheet_43: 4766777891520754499
+      Icons_Consumables_Sheet_44: 4121661207206034495
+      Icons_Consumables_Sheet_45: 6745376869061864493
+      Icons_Consumables_Sheet_46: -4733282419331632341
+      Icons_Consumables_Sheet_47: 2883867977802544637
+      Icons_Consumables_Sheet_48: -6903703586711797486
+      Icons_Consumables_Sheet_49: -6544387549817001220
+      Icons_Consumables_Sheet_5: -7594062393194555131
+      Icons_Consumables_Sheet_50: 1272764170744962716
+      Icons_Consumables_Sheet_51: 8104311821314939397
+      Icons_Consumables_Sheet_6: -9103494423777347234
+      Icons_Consumables_Sheet_7: -7512771821756485536
+      Icons_Consumables_Sheet_8: -6018914229017128172
+      Icons_Consumables_Sheet_9: 5803471328890511879
+      Item_AetherVial: 1129458970
+      Item_BrightoilBottle: -243728773
+      Item_EmberFlask: -290449173
+      Item_IronbarkWard: -632759160
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

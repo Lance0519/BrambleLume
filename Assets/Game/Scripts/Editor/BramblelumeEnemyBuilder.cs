@@ -26,12 +26,12 @@ namespace Bramblelume.Editor
         private const string MimicControllerPath = "Assets/Game/Art/Animations/Enemies/Mimic_Controller.controller";
         private const string BatControllerPath = "Assets/Game/Art/Animations/Enemies/Bat_Controller.controller";
 
-        // Default balanced display scales (normalized to 16 PPU tiles & Hero Knight)
-        public static readonly Vector3 SlimeScale = new Vector3(2.2f, 2.2f, 1f);
-        public static readonly Vector3 RatScale = new Vector3(2.2f, 2.2f, 1f);
-        public static readonly Vector3 MimicScale = new Vector3(2.2f, 2.2f, 1f);
-        public static readonly Vector3 BatScale = new Vector3(1.5f, 1.5f, 1f);
-        public static readonly Vector3 WardenScale = new Vector3(3.0f, 3.0f, 1f);
+        // Default balanced display scales (normalized to 16 PPU tiles & 1.94-tile Hero Knight for clear mobile readability)
+        public static readonly Vector3 SlimeScale = new Vector3(3.6f, 3.6f, 1f);
+        public static readonly Vector3 RatScale = new Vector3(3.5f, 3.5f, 1f);
+        public static readonly Vector3 MimicScale = new Vector3(2.8f, 2.8f, 1f);
+        public static readonly Vector3 BatScale = new Vector3(1.9f, 1.9f, 1f);
+        public static readonly Vector3 WardenScale = new Vector3(3.5f, 3.5f, 1f);
 
         [InitializeOnLoadMethod]
         private static void AutoUpdateEnemyPrefabs()
@@ -77,30 +77,46 @@ namespace Bramblelume.Editor
             int attackLayer = LayerMask.NameToLayer("EnemyAttack");
             if (attackLayer == -1) attackLayer = 16;
 
-            // Sprites
+            // Sprites & Animators (prefer replacement mimic.png 7-state suite when present)
             Sprite slimeSprite = LoadFirstSprite("Assets/Monsters Creatures Fantasy 2/Sprites/Slime/idle.png");
             Sprite ratSprite = LoadFirstSprite("Assets/Monsters Creatures Fantasy 2/Sprites/Rat/idle.png");
             Sprite mimicClosedSprite = LoadFirstSprite("Assets/Monsters Creatures Fantasy 2/Sprites/Mimic/Idle_closed.png");
             Sprite mimicOpenSprite = LoadFirstSprite("Assets/Monsters Creatures Fantasy 2/Sprites/Mimic/idle_open.png");
             Sprite batSprite = LoadFirstSprite("Assets/Monsters Creatures Fantasy 2/Sprites/Bat/fly.png");
 
-            // Animators
             RuntimeAnimatorController slimeCtrl = AssetDatabase.LoadAssetAtPath<RuntimeAnimatorController>(SlimeControllerPath);
             RuntimeAnimatorController ratCtrl = AssetDatabase.LoadAssetAtPath<RuntimeAnimatorController>(RatControllerPath);
             RuntimeAnimatorController mimicCtrl = AssetDatabase.LoadAssetAtPath<RuntimeAnimatorController>(MimicControllerPath);
             RuntimeAnimatorController batCtrl = AssetDatabase.LoadAssetAtPath<RuntimeAnimatorController>(BatControllerPath);
 
-            // A) Slime Prefab (Scaled ~1.65x for readable platformer size)
+            bool usingNewMimic = false;
+            if (BramblelumeMimicAndMonsterTestSetup.EnsureNewMimicAssets(out UnityEditor.Animations.AnimatorController newMimicCtrl, out Sprite newMimicIdle, out Sprite newMimicShield))
+            {
+                mimicCtrl = newMimicCtrl;
+                mimicOpenSprite = newMimicIdle;
+                mimicClosedSprite = newMimicShield ?? newMimicIdle;
+                usingNewMimic = true;
+            }
+
+            bool usingNewBat = false;
+            if (BramblelumeBatTestSetup.EnsureNewBatAssets(out UnityEditor.Animations.AnimatorController newBatCtrl, out Sprite newBatFlight))
+            {
+                batCtrl = newBatCtrl;
+                batSprite = newBatFlight;
+                usingNewBat = true;
+            }
+
+            // A) Slime Prefab (2.8x for crisp mobile visibility)
             BuildSlimePrefab(slimeData, slimeSprite, slimeCtrl, enemyLayer, attackLayer, SlimeScale);
 
-            // B) Rat Prefab (Scaled ~1.6x)
+            // B) Rat Prefab (2.8x)
             BuildRatPrefab(ratData, ratSprite, ratCtrl, enemyLayer, attackLayer, RatScale);
 
-            // C) Mimic Prefab (Scaled ~1.75x)
-            BuildMimicPrefab(mimicData, mimicClosedSprite, mimicOpenSprite, mimicCtrl, enemyLayer, attackLayer, MimicScale);
+            // C) Mimic Prefab (2.8x, using 600-PPU mimic.png when present)
+            BuildMimicPrefab(mimicData, mimicClosedSprite, mimicOpenSprite, mimicCtrl, enemyLayer, attackLayer, MimicScale, usingNewMimic);
 
-            // D) Bat Prefab (Scaled ~1.65x)
-            BuildBatPrefab(batData, batSprite, batCtrl, enemyLayer, attackLayer, BatScale);
+            // D) Bat Prefab (1.9x, using 312-PPU BAT.png 5-state suite when present)
+            BuildBatPrefab(batData, batSprite, batCtrl, enemyLayer, attackLayer, BatScale, usingNewBat);
 
             // E) Warden Prefab (Scaled ~2.4x Boss scale)
             BuildWardenPrefab(wardenData, mimicClosedSprite, mimicOpenSprite, mimicCtrl, enemyLayer, attackLayer, WardenScale);
@@ -340,7 +356,7 @@ namespace Bramblelume.Editor
             // Horizontal Capsule Collider: size (0.44, 0.18), offset (0, 0.09) -> bottom sits perfectly at 0.09 - 0.09 = 0.000f!
             GameObject root = CreateBaseEnemyObject("Slime", enemyLayer, sprite, ctrl,
                 new Vector2(0.44f, 0.18f), new Vector2(0f, 0.09f),
-                new Color(0.45f, 0.85f, 0.5f), scale, 0.080f);
+                new Color(0.58f, 1f, 0.68f), scale, 0.080f);
 
             SetupHurtboxAndHitbox(root, enemyLayer, attackLayer,
                 new Vector2(0.46f, 0.20f), new Vector2(0f, 0.10f),
@@ -355,10 +371,10 @@ namespace Bramblelume.Editor
             WireEnemyBase(enemy, root, data);
 
             SerializedObject so = new SerializedObject(enemy);
-            so.FindProperty("ledgeCheckForward").floatValue = 0.25f;
+            so.FindProperty("ledgeCheckForward").floatValue = 0.78f;
             so.FindProperty("ledgeProbeDistance").floatValue = 0.45f;
-            so.FindProperty("wallCheckHeight").floatValue = 0.12f;
-            so.FindProperty("wallProbeDistance").floatValue = 0.25f;
+            so.FindProperty("wallCheckHeight").floatValue = 0.14f;
+            so.FindProperty("wallProbeDistance").floatValue = 0.88f;
             so.ApplyModifiedProperties();
 
             SaveAndDestroy(root, $"{EnemyPrefabDir}/Slime.prefab");
@@ -385,25 +401,31 @@ namespace Bramblelume.Editor
             WireEnemyBase(enemy, root, data);
 
             SerializedObject so = new SerializedObject(enemy);
-            so.FindProperty("ledgeCheckForward").floatValue = 0.24f;
+            so.FindProperty("ledgeCheckForward").floatValue = 0.72f;
             so.FindProperty("ledgeProbeDistance").floatValue = 0.35f;
-            so.FindProperty("wallCheckHeight").floatValue = 0.10f;
-            so.FindProperty("wallProbeDistance").floatValue = 0.25f;
+            so.FindProperty("wallCheckHeight").floatValue = 0.14f;
+            so.FindProperty("wallProbeDistance").floatValue = 0.82f;
             so.ApplyModifiedProperties();
 
             SaveAndDestroy(root, $"{EnemyPrefabDir}/Rat.prefab");
         }
 
-        private static void BuildMimicPrefab(EnemyData data, Sprite closedSprite, Sprite openSprite, RuntimeAnimatorController ctrl, int enemyLayer, int attackLayer, Vector3 scale)
+        private static void BuildMimicPrefab(EnemyData data, Sprite closedSprite, Sprite openSprite, RuntimeAnimatorController ctrl, int enemyLayer, int attackLayer, Vector3 scale, bool usingNewMimic = false)
         {
-            // Mimic: feet at y=0, bottom of collider at y=0 (0.29 - 0.29 = 0)
+            // Calibrate body & trigger colliders to match the replacement 600-PPU mimic.png (feet baseline already at pivot y=0)
+            Vector2 bodySize   = usingNewMimic ? new Vector2(0.36f, 0.26f) : new Vector2(0.70f, 0.58f);
+            Vector2 bodyOffset = usingNewMimic ? new Vector2(0f, 0.13f)    : new Vector2(0f, 0.29f);
+            float visualOffset = usingNewMimic ? 0f : 0.050f;
+
             GameObject root = CreateBaseEnemyObject("Mimic", enemyLayer, openSprite, ctrl,
-                new Vector2(0.70f, 0.58f), new Vector2(0f, 0.29f),
-                Color.white, scale, 0.050f);
+                bodySize, bodyOffset,
+                Color.white, scale, visualOffset);
 
             SetupHurtboxAndHitbox(root, enemyLayer, attackLayer,
-                new Vector2(0.75f, 0.62f), new Vector2(0f, 0.30f),
-                new Vector2(0.75f, 0.55f), new Vector2(0.48f, 0.28f));
+                usingNewMimic ? new Vector2(0.40f, 0.28f) : new Vector2(0.75f, 0.62f),
+                usingNewMimic ? new Vector2(0f, 0.14f)    : new Vector2(0f, 0.30f),
+                usingNewMimic ? new Vector2(0.44f, 0.28f) : new Vector2(0.75f, 0.55f),
+                usingNewMimic ? new Vector2(0.28f, 0.14f) : new Vector2(0.48f, 0.28f));
 
             EnemyShield shield = root.AddComponent<EnemyShield>();
             shield.SetRaised(false);
@@ -421,28 +443,47 @@ namespace Bramblelume.Editor
             so.FindProperty("closedShieldSprite").objectReferenceValue = closedSprite;
             so.FindProperty("openTeethSprite").objectReferenceValue = openSprite;
             so.FindProperty("shield").objectReferenceValue = shield;
+            if (usingNewMimic)
+            {
+                so.FindProperty("ledgeCheckForward").floatValue = 0.46f;
+                so.FindProperty("wallCheckHeight").floatValue = 0.14f;
+                so.FindProperty("wallProbeDistance").floatValue = 0.56f;
+            }
             so.ApplyModifiedProperties();
 
             SaveAndDestroy(root, $"{EnemyPrefabDir}/Mimic.prefab");
         }
 
-        private static void BuildBatPrefab(EnemyData data, Sprite sprite, RuntimeAnimatorController ctrl, int enemyLayer, int attackLayer, Vector3 scale)
+        private static void BuildBatPrefab(EnemyData data, Sprite sprite, RuntimeAnimatorController ctrl, int enemyLayer, int attackLayer, Vector3 scale, bool usingNewBat = false)
         {
-            // Bat: flying aerial enemy centered on root (Visual offset 0f because pivot is at center 0.5, 0.5)
-            // Calibrated Capsule collider to match bat visual body (0.50 x 0.35)
+            // Bat: flying aerial enemy centered on root (Visual offset 0f because pivot is centered)
+            Vector2 bodySize = usingNewBat ? new Vector2(0.50f, 0.36f) : new Vector2(0.50f, 0.35f);
             GameObject root = CreateBaseEnemyObject("Bat", enemyLayer, sprite, ctrl,
-                new Vector2(0.50f, 0.35f), Vector2.zero,
+                bodySize, Vector2.zero,
                 Color.white, scale, 0f);
 
             Rigidbody2D rb = root.GetComponent<Rigidbody2D>();
             rb.gravityScale = 0f;
 
-            // Calibrated Hurtbox and AttackHitbox:
-            // Hurtbox (0.75 x 0.55): fair target for player's sword without creating an oversized damage area
-            // AttackHitbox (0.55 x 0.38), offset (0.20, -0.05): focused forward on diving claws/fangs
+            SpriteRenderer sr = root.GetComponentInChildren<SpriteRenderer>();
+            if (sr != null && usingNewBat) sr.sortingOrder = 2;
+
+            // Calibrated Hurtbox and AttackHitbox (matches crimson crescent slash on new BAT.png frames 2..4)
             SetupHurtboxAndHitbox(root, enemyLayer, attackLayer,
-                new Vector2(0.75f, 0.55f), Vector2.zero,
-                new Vector2(0.55f, 0.38f), new Vector2(0.20f, -0.05f));
+                usingNewBat ? new Vector2(0.76f, 0.56f) : new Vector2(0.75f, 0.55f),
+                Vector2.zero,
+                usingNewBat ? new Vector2(0.52f, 0.52f) : new Vector2(0.55f, 0.38f),
+                usingNewBat ? new Vector2(0.30f, -0.02f) : new Vector2(0.20f, -0.05f));
+
+            if (usingNewBat)
+            {
+                Transform contactTr = root.transform.Find("ContactDamage");
+                if (contactTr != null && contactTr.TryGetComponent<BoxCollider2D>(out BoxCollider2D contactCol))
+                {
+                    contactCol.size = new Vector2(0.48f, 0.34f);
+                    contactCol.offset = Vector2.zero;
+                }
+            }
 
             EnemyHealth health = root.AddComponent<EnemyHealth>();
             health.Configure(data);

@@ -29,8 +29,14 @@ namespace Bramblelume.UI
         [Tooltip("Fade transition duration for appearance and disappearance.")]
         [SerializeField] private float fadeDuration = 0.35f;
 
+        private static readonly Color Phase1BarColor = new Color(0.92f, 0.20f, 0.20f, 1f);
+        private static readonly Color Phase2BarColor = new Color(1.00f, 0.45f, 0.12f, 1f);
+        private static readonly Color Phase3BarColor = new Color(0.84f, 0.22f, 0.92f, 1f);
+
         private EnemyHealth activeBoss;
+        private EnemyKingSlimeBoss activePhaseBoss;
         private string activeBossName = "BOSS";
+        private int activeBossPhase = 1;
         private float targetFill = 1f;
         private float currentFill = 1f;
         private float ghostFill = 1f;
@@ -51,17 +57,25 @@ namespace Bramblelume.UI
         {
             if (canvasGroup == null || canvasGroup.alpha <= 0.01f) return;
 
-            // Smooth fill transition (uses RectTransform anchorMax so it works even when Image.sprite is null!)
-            if (healthFill != null)
+            // Only mutate RectTransform anchors while actually animating (avoids rebuilding
+            // the entire Canvas_GameplayHUD mesh every single frame when HP is steady!)
+            if (healthFill != null && !Mathf.Approximately(currentFill, targetFill))
             {
                 currentFill = Mathf.Lerp(currentFill, targetFill, Time.unscaledDeltaTime * fillLerpSpeed);
+                if (Mathf.Abs(currentFill - targetFill) <= 0.0008f)
+                {
+                    currentFill = targetFill;
+                }
                 ApplyFillVisual(healthFill, currentFill);
             }
 
-            // Delayed ghost bar transition for impact weight
-            if (damageGhostFill != null)
+            if (damageGhostFill != null && !Mathf.Approximately(ghostFill, targetFill))
             {
                 ghostFill = Mathf.Lerp(ghostFill, targetFill, Time.unscaledDeltaTime * ghostLerpSpeed);
+                if (Mathf.Abs(ghostFill - targetFill) <= 0.0008f)
+                {
+                    ghostFill = targetFill;
+                }
                 ApplyFillVisual(damageGhostFill, ghostFill);
             }
         }
@@ -99,6 +113,18 @@ namespace Bramblelume.UI
             activeBoss.OnHealthChanged += HandleBossHealthChanged;
             activeBoss.OnDied += HandleBossDied;
 
+            activePhaseBoss = bossHealth.GetComponent<EnemyKingSlimeBoss>();
+            if (activePhaseBoss != null)
+            {
+                activeBossPhase = activePhaseBoss.CurrentPhase;
+                activePhaseBoss.OnPhaseChanged += HandleBossPhaseChanged;
+            }
+            else
+            {
+                activeBossPhase = 0;
+            }
+
+            ApplyPhaseBarColor();
             UpdateBossNameHeader(activeBoss.Current, activeBoss.Max);
 
             float initialRatio = activeBoss.Max > 0 ? (float)activeBoss.Current / activeBoss.Max : 1f;
@@ -112,16 +138,35 @@ namespace Bramblelume.UI
             FadeTo(1f);
         }
 
+        private void HandleBossPhaseChanged(int newPhase)
+        {
+            activeBossPhase = newPhase;
+            ApplyPhaseBarColor();
+            if (activeBoss != null)
+            {
+                UpdateBossNameHeader(activeBoss.Current, activeBoss.Max);
+            }
+        }
+
+        private void ApplyPhaseBarColor()
+        {
+            if (healthFill == null) return;
+            if (activeBossPhase >= 3) healthFill.color = Phase3BarColor;
+            else if (activeBossPhase == 2) healthFill.color = Phase2BarColor;
+            else healthFill.color = Phase1BarColor;
+        }
+
         private void UpdateBossNameHeader(int current, int max)
         {
             if (bossNameText == null) return;
+            string phaseTag = activeBossPhase > 0 ? $" [P{activeBossPhase}/3]" : string.Empty;
             if (max > 0)
             {
-                bossNameText.text = $"{activeBossName}  ({Mathf.Max(0, current)}/{max})";
+                bossNameText.text = $"{activeBossName}{phaseTag}  ({Mathf.Max(0, current)}/{max})";
             }
             else
             {
-                bossNameText.text = activeBossName;
+                bossNameText.text = $"{activeBossName}{phaseTag}";
             }
         }
 
@@ -156,6 +201,13 @@ namespace Bramblelume.UI
 
         private void UnsubscribeFromBoss()
         {
+            if (activePhaseBoss != null)
+            {
+                activePhaseBoss.OnPhaseChanged -= HandleBossPhaseChanged;
+                activePhaseBoss = null;
+            }
+            activeBossPhase = 0;
+
             if (activeBoss != null)
             {
                 activeBoss.OnHealthChanged -= HandleBossHealthChanged;

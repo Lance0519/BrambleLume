@@ -307,7 +307,8 @@ namespace Bramblelume.Editor
             rtHearts.sizeDelta = new Vector2(150f, 20f);
             TextMeshProUGUI heartsText = heartsObj.AddComponent<TextMeshProUGUI>();
             heartsText.fontSize = 12f;
-            heartsText.text = "HEARTS: ♥ ♥ ♥ ♥ ♥";
+            heartsText.font = BramblelumeUITheme.LoadHearthFont();
+            heartsText.text = "HEARTS: [+] [+] [+] [+] [+]";
 
             GameObject orbsObj = new GameObject("OrbsText");
             orbsObj.transform.SetParent(statusPanel.transform, false);
@@ -319,7 +320,8 @@ namespace Bramblelume.Editor
             rtOrbs.sizeDelta = new Vector2(150f, 20f);
             TextMeshProUGUI orbsText = orbsObj.AddComponent<TextMeshProUGUI>();
             orbsText.fontSize = 12f;
-            orbsText.text = "ORBS: ● ● ●";
+            orbsText.font = BramblelumeUITheme.LoadHearthFont();
+            orbsText.text = "ENERGY: [E] [E] [E]";
 
             // Top-Right Debug Panel
             GameObject debugPanel = new GameObject("DebugPanel");

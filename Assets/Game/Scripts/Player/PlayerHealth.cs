@@ -3,6 +3,7 @@ using System.Collections;
 using Bramblelume.Audio;
 using Bramblelume.Core;
 using Bramblelume.Save;
+using Bramblelume.UI;
 using UnityEngine;
 
 namespace Bramblelume.Player
@@ -41,23 +42,7 @@ namespace Bramblelume.Player
         public event Action OnDefeated;
 
         public int CurrentHearts => currentHearts;
-        public int MaxHearts
-        {
-            get
-            {
-                if (SettingsManager.Instance != null)
-                {
-                    switch (SettingsManager.Instance.Difficulty)
-                    {
-                        case 0: return 5; // Story
-                        case 1: return 3; // Normal
-                        case 2: return 2; // Hard
-                        default: return 3;
-                    }
-                }
-                return config != null ? config.MaxHearts : 5;
-            }
-        }
+        public int MaxHearts => config != null ? Mathf.Max(1, config.MaxHearts) : 3;
         public bool IsAlive => currentHearts > 0;
         public bool IsInvulnerable => isInvulnerable;
         public bool IsGodMode { get => isGodMode; set => isGodMode = value; }
@@ -193,6 +178,7 @@ namespace Bramblelume.Player
             if (currentHearts > before)
             {
                 AudioManager.Instance?.PlayHeal();
+                DamageNumberPopup.Spawn(transform.position, $"+{currentHearts - before}", new Color(0.35f, 0.95f, 0.5f, 1f));
             }
             OnHealthChanged?.Invoke(currentHearts, MaxHearts);
         }
@@ -205,6 +191,7 @@ namespace Bramblelume.Player
             if (!IsAlive || isInvulnerable || isGodMode || amount <= 0) return;
 
             currentHearts = Mathf.Max(0, currentHearts - amount);
+            DamageNumberPopup.Spawn(transform.position, $"-{amount}", new Color(1f, 0.28f, 0.25f, 1f), emphasized: amount >= 2);
             OnHealthChanged?.Invoke(currentHearts, MaxHearts);
 
             if (playerController != null && knockback > 0.01f)

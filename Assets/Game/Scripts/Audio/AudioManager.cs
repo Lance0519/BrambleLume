@@ -58,6 +58,7 @@ namespace Bramblelume.Audio
 
         [Header("Audio Channels")]
         [SerializeField] private AudioSource musicSource;
+        [SerializeField] private AudioSource stingerSource;
         [SerializeField] private List<AudioSource> sfxSources = new List<AudioSource>();
 
         [Header("Runtime State")]
@@ -71,8 +72,10 @@ namespace Bramblelume.Audio
         private readonly Dictionary<string, int> lastGroupClipIndices = new Dictionary<string, int>();
 
         private float activeTrackScale = 0.85f;
+        private float activeStingerVolumeScale = 0.9f;
         private float duckFactor = 1.0f;
         private float pauseMusicFactor = 1.0f;
+        private float musicFadeFactor = 1.0f;
         private bool isPausedMuffled = false;
         private bool isBackgroundMuted = false;
         private bool isInBossArena = false;
@@ -80,6 +83,7 @@ namespace Bramblelume.Audio
         private string activeStageMusicId;
         private string currentTrackId = string.Empty;
         private Coroutine duckCoroutine;
+        private Coroutine musicFadeCoroutine;
         private float lastSliderSampleTime = -10f;
 
         // Lightweight procedural fallbacks (used only when no catalog clip exists for a sound, e.g. Coins / short ticks)
@@ -101,6 +105,8 @@ namespace Bramblelume.Audio
         {
             if (instance != null && instance != this)
             {
+                if (musicSource != null) musicSource.Stop();
+                if (stingerSource != null) stingerSource.Stop();
                 Destroy(this);
                 return;
             }
@@ -179,6 +185,17 @@ namespace Bramblelume.Audio
             }
             musicLowPassFilter.cutoffFrequency = NormalLowPassCutoff;
             musicLowPassFilter.lowpassResonanceQ = 1f;
+
+            if (stingerSource == null)
+            {
+                GameObject stingerObj = new GameObject("Stinger_Channel");
+                stingerObj.transform.SetParent(transform, false);
+                stingerSource = stingerObj.AddComponent<AudioSource>();
+                stingerSource.loop = false;
+                stingerSource.playOnAwake = false;
+                stingerSource.spatialBlend = 0f;
+                stingerSource.ignoreListenerPause = false;
+            }
 
             // Clean null gaps if serialized externally
             for (int i = sfxSources.Count - 1; i >= 0; i--)
@@ -274,6 +291,9 @@ namespace Bramblelume.Audio
 
         private void HandleSceneLoaded(Scene scene, LoadSceneMode mode)
         {
+            // Stop any lingering musical fanfare (victory/defeat/lantern) so it never bleeds over the next stage's BGM
+            StopStinger();
+
             isPausedMuffled = false;
             isInBossArena = false;
             isShowingCredits = false;
@@ -368,7 +388,14 @@ namespace Bramblelume.Audio
 
             if (musicSource != null)
             {
-                musicSource.volume = Mathf.Clamp01(currentMusicVolume * activeTrackScale * duckFactor * pauseMusicFactor);
+                musicSource.volume = Mathf.Clamp01(currentMusicVolume * activeTrackScale * duckFactor * pauseMusicFactor * musicFadeFactor);
+            }
+
+            if (stingerSource != null)
+            {
+                stingerSource.volume = (isMuted || isBackgroundMuted)
+                    ? 0f
+                    : Mathf.Clamp01(currentSfxVolume * activeStingerVolumeScale);
             }
         }
 
@@ -612,16 +639,50 @@ namespace Bramblelume.Audio
         }
 
         /// <summary>
-        /// Plays a musical fanfare/stinger while softly ducking active background music (Concept 9).
+        /// Stops any active musical stinger/fanfare and immediately restores full music ducking factor.
         /// </summary>
-        public void PlayStinger(AudioClip clip, float volumeScale = 0.9f, float duckRatio = 0.25f)
+        public void StopStinger()
+        {
+            if (stingerSource != null && stingerSource.isPlaying)
+            {
+                stingerSource.Stop();
+            }
+
+            if (duckCoroutine != null)
+            {
+                StopCoroutine(duckCoroutine);
+                duckCoroutine = null;
+            }
+
+            duckFactor = 1.0f;
+            ApplyVolumes();
+        }
+
+        /// <summary>
+        /// Plays a musical fanfare/stinger exclusively on the dedicated Stinger_Channel while ducking
+        /// active background music so two melodies never clash or stack (Concept 9).
+        /// </summary>
+        public void PlayStinger(AudioClip clip, float volumeScale = 0.9f, float duckRatio = 0.12f)
         {
             if (clip == null || isMuted || isBackgroundMuted || currentMasterVolume <= 0.001f || currentSfxVolume <= 0.001f)
             {
                 return;
             }
 
-            PlaySFX(clip, volumeScale, 1.0f, $"stinger_{clip.name}", 0.1f);
+            if (stingerSource == null)
+            {
+                InitializeAudioSources();
+            }
+
+            if (stingerSource != null)
+            {
+                stingerSource.Stop();
+                stingerSource.clip = clip;
+                stingerSource.pitch = 1.0f;
+                activeStingerVolumeScale = Mathf.Clamp01(volumeScale);
+                stingerSource.volume = Mathf.Clamp01(currentSfxVolume * activeStingerVolumeScale);
+                stingerSource.Play();
+            }
 
             if (duckCoroutine != null)
             {
@@ -632,10 +693,10 @@ namespace Bramblelume.Audio
 
         private IEnumerator DuckMusicRoutine(float holdSeconds, float duckRatio)
         {
-            duckFactor = Mathf.Clamp(duckRatio, 0.1f, 0.9f);
+            duckFactor = Mathf.Clamp(duckRatio, 0f, 0.9f);
             ApplyVolumes();
 
-            yield return new WaitForSecondsRealtime(Mathf.Max(0.25f, holdSeconds * 0.75f));
+            yield return Bramblelume.Core.WaitCache.GetRealtime(Mathf.Max(0.25f, holdSeconds * 0.75f));
 
             float restoreDuration = 0.6f;
             float elapsed = 0f;
@@ -663,14 +724,47 @@ namespace Bramblelume.Audio
                 return;
             }
 
+            musicSource.Stop();
+            if (musicFadeCoroutine != null)
+            {
+                StopCoroutine(musicFadeCoroutine);
+                musicFadeCoroutine = null;
+            }
+
             musicSource.clip = clip;
             musicSource.loop = loop;
+            musicFadeFactor = 0f;
             ApplyVolumes();
             musicSource.Play();
+
+            musicFadeCoroutine = StartCoroutine(FadeInMusicRoutine(0.35f));
+        }
+
+        private IEnumerator FadeInMusicRoutine(float duration)
+        {
+            float safeDuration = Mathf.Max(0.05f, duration);
+            float elapsed = 0f;
+            while (elapsed < safeDuration)
+            {
+                elapsed += Time.unscaledDeltaTime;
+                musicFadeFactor = Mathf.Clamp01(elapsed / safeDuration);
+                ApplyVolumes();
+                yield return null;
+            }
+
+            musicFadeFactor = 1.0f;
+            ApplyVolumes();
+            musicFadeCoroutine = null;
         }
 
         public void StopMusic()
         {
+            if (musicFadeCoroutine != null)
+            {
+                StopCoroutine(musicFadeCoroutine);
+                musicFadeCoroutine = null;
+            }
+            musicFadeFactor = 1.0f;
             if (musicSource != null) musicSource.Stop();
         }
 
@@ -828,7 +922,7 @@ namespace Bramblelume.Audio
             PlayRandomSFX(Catalog.playerDeathCues, "player_death_sfx", 0.85f, 0f, 0.25f);
             if (Catalog.defeatGameOver != null)
             {
-                PlayStinger(Catalog.defeatGameOver, 0.80f, 0.20f);
+                PlayStinger(Catalog.defeatGameOver, 0.80f, 0.0f);
             }
         }
 
@@ -938,7 +1032,7 @@ namespace Bramblelume.Audio
         {
             if (Catalog != null && Catalog.torchCollectFanfare != null)
             {
-                PlayStinger(Catalog.torchCollectFanfare, 0.85f, 0.35f);
+                PlayStinger(Catalog.torchCollectFanfare, 0.85f, 0.15f);
             }
             else
             {
@@ -950,7 +1044,7 @@ namespace Bramblelume.Audio
         {
             if (Catalog != null && Catalog.lanternLitFanfare != null)
             {
-                PlayStinger(Catalog.lanternLitFanfare, 0.90f, 0.25f);
+                PlayStinger(Catalog.lanternLitFanfare, 0.90f, 0.08f);
             }
             else
             {
@@ -968,11 +1062,11 @@ namespace Bramblelume.Audio
 
         public void PlayBossEntrance()
         {
+            SetBossArenaMusicActive(true);
             if (Catalog != null && Catalog.bossEntranceFanfare != null)
             {
-                PlayStinger(Catalog.bossEntranceFanfare, 0.90f, 0.25f);
+                PlayStinger(Catalog.bossEntranceFanfare, 0.90f, 0.10f);
             }
-            SetBossArenaMusicActive(true);
         }
 
         public void PlayBossVictory()
@@ -980,7 +1074,7 @@ namespace Bramblelume.Audio
             SetBossArenaMusicActive(false);
             if (Catalog != null && Catalog.bossVictoryFanfare != null)
             {
-                PlayStinger(Catalog.bossVictoryFanfare, 0.90f, 0.25f);
+                PlayStinger(Catalog.bossVictoryFanfare, 0.90f, 0.08f);
             }
             else
             {
@@ -990,10 +1084,8 @@ namespace Bramblelume.Audio
 
         public void PlayStageIntro()
         {
-            if (Catalog != null && Catalog.introDiscovery != null)
-            {
-                PlayStinger(Catalog.introDiscovery, 0.55f, 0.55f);
-            }
+            // Intentionally avoid playing the multi-second orchestral discovery track on top of stage BGM;
+            // stage music fades in cleanly on its own without two melodies overlapping.
         }
 
         public void PlayStageComplete(bool isFinalStage)
@@ -1005,7 +1097,7 @@ namespace Bramblelume.Audio
                     : Catalog.victoryStageClear;
                 if (clip != null)
                 {
-                    PlayStinger(clip, 0.90f, 0.22f);
+                    PlayStinger(clip, 0.90f, 0.0f);
                     return;
                 }
             }

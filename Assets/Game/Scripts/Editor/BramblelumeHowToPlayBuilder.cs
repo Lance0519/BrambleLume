@@ -40,9 +40,8 @@ namespace Bramblelume.Editor
         private const string CameraRigPath = "Assets/Game/Prefabs/Stage1_Kit/07_Player_Camera_HUD/CameraRig.prefab";
         private const string PlayerPath = "Assets/Game/Prefabs/Stage1_Kit/07_Player_Camera_HUD/Player.prefab";
         private const string ParallaxPath = "Assets/Game/Prefabs/Stage1_Kit/08_Stage_Foundation/Parallax_Grasslands_5Layers.prefab";
-        private const string CanvasHudPath = "Assets/Game/Prefabs/Stage1_Kit/07_Player_Camera_HUD/Canvas_GameplayHUD.prefab";
+        private const string CanvasHudPath = "Assets/Game/Prefabs/UI/Canvas_GameplayHUD.prefab";
         private const string MenuBtnPath = "Assets/UI button pack 2/Black/Menu-Black.png";
-        private const string FontPath = "Assets/HearthPixelFont/Hearth/Hearth TMP.asset";
 
         [InitializeOnLoadMethod]
         private static void AutoRunOnCompile()
@@ -51,10 +50,24 @@ namespace Bramblelume.Editor
             {
                 if (EditorApplication.isPlayingOrWillChangePlaymode || EditorApplication.isPlaying) return;
 
-                if (!File.Exists(HowToPlayScenePath) || !EditorPrefs.GetBool("Bramblelume_HowToPlayScene_Built_V9_LitDojo", false))
+                const string builtKey = "Bramblelume_HowToPlayScene_Built_V12_UnifiedButtons";
+                if (!File.Exists(HowToPlayScenePath) || !EditorPrefs.GetBool(builtKey, false))
                 {
-                    EditorPrefs.SetBool("Bramblelume_HowToPlayScene_Built_V9_LitDojo", true);
+                    var activeScene = EditorSceneManager.GetActiveScene();
+                    if (activeScene.isDirty)
+                    {
+                        Debug.LogWarning("[BramblelumeHowToPlayBuilder] Skipped auto-rebuild of HowToPlay.unity because the active scene has unsaved changes. Save your scene or run Tools > Bramblelume > Build How To Play Scene (HowToPlay.unity).");
+                        return;
+                    }
+
+                    string prevScenePath = activeScene.path;
+                    EditorPrefs.SetBool(builtKey, true);
                     BuildHowToPlayScene();
+
+                    if (!string.IsNullOrEmpty(prevScenePath) && prevScenePath != HowToPlayScenePath && File.Exists(prevScenePath))
+                    {
+                        EditorSceneManager.OpenScene(prevScenePath, OpenSceneMode.Single);
+                    }
                 }
             };
         }
@@ -67,7 +80,7 @@ namespace Bramblelume.Editor
             Undo.SetCurrentGroupName("Build How To Play Scene");
             int undoGroup = Undo.GetCurrentGroup();
 
-            TMP_FontAsset font = AssetDatabase.LoadAssetAtPath<TMP_FontAsset>(FontPath);
+            TMP_FontAsset font = BramblelumeUITheme.LoadHearthFont();
 
             int groundLayer = LayerMask.NameToLayer("Ground");
             int enemyLayer = LayerMask.NameToLayer("Enemy");
@@ -110,7 +123,7 @@ namespace Bramblelume.Editor
             st1.transform.SetParent(courseGO.transform);
             SpawnPrefab(Platform12Path, st1, "Platform_StartRun_12x1", new Vector3(6f, 0f, 0f));
             SpawnPrefab(Platform1Path, st1, "Obstacle_Hurdle_1x1", new Vector3(7.5f, 0.5f, 0f));
-            CreateTutorialSignpost(st1, "Sign_Lesson1", new Vector3(2f, 0f, 0f), "MOVE & JUMP", "Move: Joystick\nJump: Tap Jump", font);
+            CreateTutorialSignpost(st1, "Sign_Lesson1", new Vector3(2f, 0f, 0f), "MOVE & JUMP", "Hold a direction to move. Tap Jump; release early for a shorter hop.", font);
             // 2.5 tile pit gap between X=12 and X=14.5
             SpawnPrefab(Platform8Path, st1, "Platform_LandingRun_8x1", new Vector3(18.5f, 0f, 0f));
             CreateStationTrigger(st1, "Trigger_Station1", new Vector3(2f, 1f, 0f), new Vector2(4f, 4f), 0);
@@ -119,7 +132,7 @@ namespace Bramblelume.Editor
             GameObject st2 = new GameObject("Station2_Combat");
             st2.transform.SetParent(courseGO.transform);
             SpawnPrefab(Platform12Path, st2, "Platform_CombatRun_12x1", new Vector3(28.5f, 0f, 0f));
-            CreateTutorialSignpost(st2, "Sign_Lesson2", new Vector3(24.5f, 0f, 0f), "ATTACK COMBO", "Attack: Tap Attack\n3-hit combo knocks back.", font);
+            CreateTutorialSignpost(st2, "Sign_Lesson2", new Vector3(24.5f, 0f, 0f), "ATTACK COMBO", "Tap Attack up to 3 times. Keep the combo within 0.35 seconds.", font);
             SpawnPrefab(Bush1Path, st2, "Bush_Decor_St2", new Vector3(33f, 0f, 0f));
             GameObject punchDummy = CreateTargetDummy(st2, "TargetDummy_PunchingBag", new Vector3(29f, 0f, 0f),
                 TargetDummy.DummyType.PassivePunchingBag, enemyLayer, attackLayer);
@@ -129,7 +142,7 @@ namespace Bramblelume.Editor
             GameObject st3 = new GameObject("Station3_Defense");
             st3.transform.SetParent(courseGO.transform);
             SpawnPrefab(Platform12Path, st3, "Platform_DefenseRun_12x1", new Vector3(42.5f, 0f, 0f));
-            CreateTutorialSignpost(st3, "Sign_Lesson3", new Vector3(38.5f, 0f, 0f), "BLOCK & PARRY", "Block: Hold Block\nGuard before hit to parry.", font);
+            CreateTutorialSignpost(st3, "Sign_Lesson3", new Vector3(38.5f, 0f, 0f), "BLOCK & PARRY", "Hold Block to guard. Press just before a hit to parry for free.", font);
             SpawnPrefab(Rock1Path, st3, "Rock_Decor_St3", new Vector3(47f, 0f, 0f));
             GameObject strikeDummy = CreateTargetDummy(st3, "TargetDummy_Striker", new Vector3(43f, 0f, 0f),
                 TargetDummy.DummyType.StrikingDummy, enemyLayer, attackLayer);
@@ -139,7 +152,7 @@ namespace Bramblelume.Editor
             GameObject st4 = new GameObject("Station4_Evasion");
             st4.transform.SetParent(courseGO.transform);
             SpawnPrefab(Platform12Path, st4, "Platform_EvasionRun_12x1", new Vector3(56.5f, 0f, 0f));
-            CreateTutorialSignpost(st4, "Sign_Lesson4", new Vector3(52.5f, 0f, 0f), "ROLL EVASION", "Roll: Tap Roll\nPass through enemies safely.", font);
+            CreateTutorialSignpost(st4, "Sign_Lesson4", new Vector3(52.5f, 0f, 0f), "ROLL EVASION", "Hold a direction and tap Roll. Costs 1 Energy; practice refills fast.", font);
             SpawnPrefab(SlimePath, st4, "Practice_Slime", new Vector3(57f, 0f, 0f));
             CreateStationTrigger(st4, "Trigger_Station4", new Vector3(52f, 1f, 0f), new Vector2(4f, 4f), 3);
 
@@ -148,7 +161,8 @@ namespace Bramblelume.Editor
             st5.transform.SetParent(courseGO.transform);
             SpawnPrefab(Platform12Path, st5, "Platform_GoalRun_12x1", new Vector3(70.5f, 0f, 0f));
             SpawnPrefab(Platform5Path, st5, "Platform_GoalEnd_5x1", new Vector3(79f, 0f, 0f));
-            CreateTutorialSignpost(st5, "Sign_Lesson5", new Vector3(66.5f, 0f, 0f), "STAGE GOAL", "Collect the Torch, stand by\nthe Lantern & tap LIGHT!", font);
+            CreateTutorialSignpost(st5, "Sign_Lesson5", new Vector3(66.5f, 0f, 0f), "STAGE GOAL", "Defeat foes until the Torch drops. Pick it up, then tap LIGHT by the Post.", font);
+            CreateTutorialSignpost(st5, "Sign_ItemsGuide", new Vector3(71.2f, 0f, 0f), "ITEMS & SYMBOLS", "Coins = Score | 3 Gems = Star 2 | Energy = Roll/Block | Torch = Light Lantern!", font);
 
             // Pickups: 3 Coins + 1 Gem + Practice Torch
             SpawnPrefab(CoinPath, st5, "Dojo_Coin_1", new Vector3(68.5f, 0.4f, 0f));
@@ -250,7 +264,7 @@ namespace Bramblelume.Editor
             canvasHTP.AddComponent<GraphicRaycaster>();
 
             // Small, compact top-left < BACK button (does not cover the screen)
-            Button btnBack = CreateMenuButton(canvasHTP, "Btn_Back", "< BACK", new Vector2(10f, -8f), font, new Vector2(44f, 16f),
+            Button btnBack = CreateMenuButton(canvasHTP, "Btn_Back", "< BACK", new Vector2(10f, -14f), font, new Vector2(44f, 16f),
                 new Color(0.18f, 0.22f, 0.28f, 0.95f), anchorMin: new Vector2(0f, 1f), anchorMax: new Vector2(0f, 1f), pivot: new Vector2(0f, 1f));
 
             // Top-right Menu icon button (Menu-Black.png hamburger icon, non-intrusive)
@@ -259,7 +273,7 @@ namespace Bramblelume.Editor
             bmr.anchorMin = new Vector2(1f, 1f);
             bmr.anchorMax = new Vector2(1f, 1f);
             bmr.pivot = new Vector2(1f, 1f);
-            bmr.anchoredPosition = new Vector2(-10f, -8f);
+            bmr.anchoredPosition = new Vector2(-10f, -14f);
             bmr.sizeDelta = new Vector2(20f, 20f);
 
             Image bmImg = btnMenuGO.AddComponent<Image>();
@@ -277,6 +291,52 @@ namespace Bramblelume.Editor
             cbMenu.highlightedColor = new Color(0.9f, 0.9f, 0.9f, 1f);
             cbMenu.pressedColor = new Color(0.7f, 0.7f, 0.7f, 1f);
             btnMenu.colors = cbMenu;
+
+            // Top-Center Readable HUD Lesson Banner (updates live per station for crystal-clear mobile readability)
+            GameObject lessonBannerGO = CreateUIObject("Banner_Lesson", canvasHTP.transform);
+            RectTransform lbr = lessonBannerGO.GetComponent<RectTransform>();
+            lbr.anchorMin = new Vector2(0.5f, 1f);
+            lbr.anchorMax = new Vector2(0.5f, 1f);
+            lbr.pivot = new Vector2(0.5f, 1f);
+            lbr.anchoredPosition = new Vector2(0f, -6f);
+            lbr.sizeDelta = new Vector2(276f, 36f);
+            Image lbBorder = lessonBannerGO.AddComponent<Image>();
+            lbBorder.color = new Color(1f, 0.85f, 0.25f, 0.52f);
+            lbBorder.raycastTarget = false;
+
+            GameObject lessonInnerGO = CreateUIObject("Inner", lessonBannerGO.transform);
+            RectTransform lir = lessonInnerGO.GetComponent<RectTransform>();
+            lir.anchorMin = Vector2.zero;
+            lir.anchorMax = Vector2.one;
+            lir.offsetMin = new Vector2(1.5f, 1.5f);
+            lir.offsetMax = new Vector2(-1.5f, -1.5f);
+            Image liBg = lessonInnerGO.AddComponent<Image>();
+            liBg.color = new Color(0.06f, 0.08f, 0.13f, 0.55f);
+            liBg.raycastTarget = false;
+
+            TextMeshProUGUI txtStepTitle = CreateText(
+                lessonInnerGO,
+                "Txt_StepTitle",
+                "MOVE & JUMP",
+                new Vector2(0f, 9f),
+                font,
+                6.8f,
+                BramblelumeUITheme.TitleGold,
+                new Vector2(262f, 12f));
+            txtStepTitle.fontStyle = FontStyles.Bold;
+            BramblelumeUITheme.ConfigureReadableText(txtStepTitle, 6.8f, 4.6f, TextAlignmentOptions.Center, wrap: false);
+
+            TextMeshProUGUI txtStepInstructions = CreateText(
+                lessonInnerGO,
+                "Txt_StepInstructions",
+                "HOLD LEFT/RIGHT TO MOVE.\nTAP JUMP; RELEASE EARLY FOR A SHORT HOP.",
+                new Vector2(0f, -6f),
+                font,
+                5.2f,
+                Color.white,
+                new Vector2(262f, 20f));
+            txtStepInstructions.lineSpacing = 4f;
+            BramblelumeUITheme.ConfigureReadableText(txtStepInstructions, 5.2f, 3.8f, TextAlignmentOptions.Center, wrap: true);
 
             // Live FPS Counter Badge
             GameObject fpsGO = CreateUIObject("Badge_FPS", canvasHTP.transform);
@@ -296,52 +356,73 @@ namespace Bramblelume.Editor
 
             fpsGO.AddComponent<FpsCounter>();
 
-            // Pause & Menu Modal Dialog (Centered, hidden by default until menu button or Escape is tapped)
+            // Pause & Menu Modal Dialog (Unified full-screen dim backdrop + centered Panel_Frame matching Stage Pause)
             GameObject pauseModalGO = CreateUIObject("Modal_Pause", canvasHTP.transform);
-            RectTransform pmr = pauseModalGO.GetComponent<RectTransform>();
+            RectTransform pmBackdropRt = pauseModalGO.GetComponent<RectTransform>();
+            pmBackdropRt.anchorMin = Vector2.zero;
+            pmBackdropRt.anchorMax = Vector2.one;
+            pmBackdropRt.sizeDelta = Vector2.zero;
+            Image pauseBackdropImg = pauseModalGO.AddComponent<Image>();
+            pauseBackdropImg.color = BramblelumeUITheme.BackdropColor;
+
+            GameObject pauseFrameGO = CreateUIObject("Panel_Frame", pauseModalGO.transform);
+            RectTransform pmr = pauseFrameGO.GetComponent<RectTransform>();
             pmr.anchorMin = new Vector2(0.5f, 0.5f);
             pmr.anchorMax = new Vector2(0.5f, 0.5f);
             pmr.pivot = new Vector2(0.5f, 0.5f);
             pmr.anchoredPosition = Vector2.zero;
-            pmr.sizeDelta = new Vector2(180f, 140f);
+            pmr.sizeDelta = new Vector2(180f, 148f);
 
-            Image pauseModalBg = pauseModalGO.AddComponent<Image>();
-            pauseModalBg.color = new Color(0.08f, 0.11f, 0.16f, 0.98f);
+            Image pauseModalBg = pauseFrameGO.AddComponent<Image>();
+            pauseModalBg.color = BramblelumeUITheme.ModalFrameColor;
 
-            TextMeshProUGUI pauseTitle = CreateText(pauseModalGO, "Title", "PAUSED", new Vector2(0f, 48f), font, 9f, new Color(1f, 0.85f, 0.2f), new Vector2(160f, 16f));
+            TextMeshProUGUI pauseTitle = CreateText(pauseFrameGO, "Title", "PAUSED", new Vector2(0f, 54f), font, 10f, BramblelumeUITheme.TitleGold, new Vector2(160f, 18f));
             pauseTitle.alignment = TextAlignmentOptions.Center;
+            pauseTitle.fontStyle = FontStyles.Bold;
+            pauseTitle.textWrappingMode = TextWrappingModes.NoWrap;
 
-            TextMeshProUGUI pauseSubtitle = CreateText(pauseModalGO, "Subtitle", "TRAINING GROUNDS", new Vector2(0f, 34f), font, 5.5f, new Color(0.65f, 0.70f, 0.78f), new Vector2(160f, 12f));
+            TextMeshProUGUI pauseSubtitle = CreateText(pauseFrameGO, "Subtitle", "TRAINING GROUNDS", new Vector2(0f, 38f), font, 5.5f, BramblelumeUITheme.SubtitleMuted, new Vector2(160f, 12f));
             pauseSubtitle.alignment = TextAlignmentOptions.Center;
+            pauseSubtitle.textWrappingMode = TextWrappingModes.NoWrap;
 
-            Button btnPauseResume = CreateMenuButton(pauseModalGO, "Btn_Resume", "RESUME", new Vector2(0f, 14f), font, new Vector2(110f, 16f), new Color(0.18f, 0.55f, 0.32f));
-            Button btnPauseSettings = CreateMenuButton(pauseModalGO, "Btn_Settings", "SETTINGS", new Vector2(0f, -8f), font, new Vector2(110f, 16f), new Color(0.22f, 0.35f, 0.52f));
-            Button btnPauseRestart = CreateMenuButton(pauseModalGO, "Btn_Restart", "RETRY DOJO", new Vector2(0f, -30f), font, new Vector2(110f, 16f), new Color(0.28f, 0.32f, 0.40f));
-            Button btnPauseMainMenu = CreateMenuButton(pauseModalGO, "Btn_MainMenu", "MAIN MENU", new Vector2(0f, -52f), font, new Vector2(110f, 16f), new Color(0.38f, 0.22f, 0.24f));
+            Button btnPauseResume = CreateMenuButton(pauseFrameGO, "Btn_Resume", "RESUME", new Vector2(0f, 18f), font, new Vector2(126f, 18f), BramblelumeUITheme.ButtonPrimary);
+            Button btnPauseSettings = CreateMenuButton(pauseFrameGO, "Btn_Settings", "SETTINGS", new Vector2(0f, -5f), font, new Vector2(126f, 18f), BramblelumeUITheme.ButtonSecondary);
+            Button btnPauseRestart = CreateMenuButton(pauseFrameGO, "Btn_Restart", "RETRY DOJO", new Vector2(0f, -28f), font, new Vector2(126f, 18f), BramblelumeUITheme.ButtonNeutral);
+            Button btnPauseMainMenu = CreateMenuButton(pauseFrameGO, "Btn_MainMenu", "MAIN MENU", new Vector2(0f, -51f), font, new Vector2(126f, 18f), BramblelumeUITheme.ButtonDestructive);
 
             pauseModalGO.SetActive(false);
 
-            // Dojo Complete Modal Dialog (Centered, hidden by default until lantern is touched)
+            // Dojo Complete Modal Dialog (Unified full-screen dim backdrop + centered Panel_Frame matching Stage Complete)
             GameObject modalGO = CreateUIObject("Modal_DojoComplete", canvasHTP.transform);
-            RectTransform mr = modalGO.GetComponent<RectTransform>();
+            RectTransform mBackdropRt = modalGO.GetComponent<RectTransform>();
+            mBackdropRt.anchorMin = Vector2.zero;
+            mBackdropRt.anchorMax = Vector2.one;
+            mBackdropRt.sizeDelta = Vector2.zero;
+            Image mBackdropImg = modalGO.AddComponent<Image>();
+            mBackdropImg.color = BramblelumeUITheme.BackdropColor;
+
+            GameObject modalFrameGO = CreateUIObject("Panel_Frame", modalGO.transform);
+            RectTransform mr = modalFrameGO.GetComponent<RectTransform>();
             mr.anchorMin = new Vector2(0.5f, 0.5f);
             mr.anchorMax = new Vector2(0.5f, 0.5f);
             mr.pivot = new Vector2(0.5f, 0.5f);
             mr.anchoredPosition = Vector2.zero;
-            mr.sizeDelta = new Vector2(210f, 105f);
+            mr.sizeDelta = new Vector2(215f, 118f);
 
-            Image modalBg = modalGO.AddComponent<Image>();
-            modalBg.color = new Color(0.08f, 0.11f, 0.16f, 0.98f);
+            Image modalBg = modalFrameGO.AddComponent<Image>();
+            modalBg.color = BramblelumeUITheme.ModalFrameColor;
 
-            TextMeshProUGUI modalTitle = CreateText(modalGO, "Title", "TRAINING COMPLETE", new Vector2(0f, 34f), font, 8.5f, new Color(1f, 0.85f, 0.2f), new Vector2(190f, 16f));
+            TextMeshProUGUI modalTitle = CreateText(modalFrameGO, "Title", "TRAINING COMPLETE", new Vector2(0f, 38f), font, 9.5f, BramblelumeUITheme.TitleGold, new Vector2(196f, 18f));
             modalTitle.alignment = TextAlignmentOptions.Center;
+            modalTitle.fontStyle = FontStyles.Bold;
+            modalTitle.textWrappingMode = TextWrappingModes.NoWrap;
 
-            TextMeshProUGUI modalBody = CreateText(modalGO, "Body", "Ready for Stage 1?", new Vector2(0f, 14f), font, 5.5f, Color.white, new Vector2(190f, 16f));
+            TextMeshProUGUI modalBody = CreateText(modalFrameGO, "Body", "Ready for Stage 1?", new Vector2(0f, 16f), font, 6.2f, Color.white, new Vector2(196f, 16f));
             modalBody.alignment = TextAlignmentOptions.Center;
 
-            Button btnStartStage1 = CreateMenuButton(modalGO, "Btn_StartStage1", "PLAY STAGE 1", new Vector2(0f, -10f), font, new Vector2(110f, 16f), new Color(0.18f, 0.55f, 0.32f));
-            Button btnRetryDojo = CreateMenuButton(modalGO, "Btn_RetryDojo", "TRY AGAIN", new Vector2(-52f, -32f), font, new Vector2(80f, 14f), new Color(0.25f, 0.35f, 0.50f));
-            Button btnMainMenu = CreateMenuButton(modalGO, "Btn_MainMenu", "MENU", new Vector2(52f, -32f), font, new Vector2(80f, 14f), new Color(0.32f, 0.36f, 0.44f));
+            Button btnStartStage1 = CreateMenuButton(modalFrameGO, "Btn_StartStage1", "PLAY STAGE 1", new Vector2(0f, -10f), font, new Vector2(120f, 18f), BramblelumeUITheme.ButtonPrimary);
+            Button btnRetryDojo = CreateMenuButton(modalFrameGO, "Btn_RetryDojo", "TRY AGAIN", new Vector2(-46f, -36f), font, new Vector2(82f, 18f), BramblelumeUITheme.ButtonSecondary);
+            Button btnMainMenu = CreateMenuButton(modalFrameGO, "Btn_MainMenu", "MAIN MENU", new Vector2(46f, -36f), font, new Vector2(82f, 18f), BramblelumeUITheme.ButtonNeutral);
 
             modalGO.SetActive(false);
 
@@ -354,6 +435,9 @@ namespace Bramblelume.Editor
                 soCtrl.FindProperty("playerStamina").objectReferenceValue = player.GetComponent<PlayerStamina>();
             }
 
+            soCtrl.FindProperty("bannerPanel").objectReferenceValue = lessonBannerGO;
+            soCtrl.FindProperty("txtStepTitle").objectReferenceValue = txtStepTitle;
+            soCtrl.FindProperty("txtStepInstructions").objectReferenceValue = txtStepInstructions;
             soCtrl.FindProperty("btnBack").objectReferenceValue = btnBack;
             soCtrl.FindProperty("btnMenu").objectReferenceValue = btnMenu;
             soCtrl.FindProperty("panelPause").objectReferenceValue = pauseModalGO;
@@ -406,36 +490,47 @@ namespace Bramblelume.Editor
 
             GameObject boardGO = new GameObject($"{name}_Board");
             boardGO.transform.SetParent(parent.transform);
-            boardGO.transform.position = new Vector3(pos.x, pos.y + 1.45f, 0f);
+            boardGO.transform.position = new Vector3(pos.x, pos.y + 1.85f, 0f);
 
             Canvas canvas = boardGO.AddComponent<Canvas>();
             canvas.renderMode = RenderMode.WorldSpace;
-            canvas.sortingLayerName = "UI";
+            canvas.sortingLayerName = "Decor";
             canvas.sortingOrder = 10;
 
             RectTransform rtr = boardGO.GetComponent<RectTransform>();
-            rtr.sizeDelta = new Vector2(175f, 50f);
-            boardGO.transform.localScale = new Vector3(0.018f, 0.018f, 1f);
+            rtr.sizeDelta = new Vector2(226f, 68f);
+            boardGO.transform.localScale = new Vector3(0.021f, 0.021f, 1f);
 
-            Image bg = boardGO.AddComponent<Image>();
-            bg.color = new Color(0.07f, 0.09f, 0.14f, 0.92f);
+            // Translucent gold outer border + low-opacity dark slate inner panel behind the hero
+            Image borderImg = boardGO.AddComponent<Image>();
+            borderImg.color = new Color(1f, 0.85f, 0.25f, 0.50f);
+            borderImg.raycastTarget = false;
 
-            GameObject textGO = CreateUIObject("Text", boardGO.transform);
+            GameObject innerGO = CreateUIObject("Inner", boardGO.transform);
+            RectTransform ir = innerGO.GetComponent<RectTransform>();
+            ir.anchorMin = Vector2.zero;
+            ir.anchorMax = Vector2.one;
+            ir.offsetMin = new Vector2(2f, 2f);
+            ir.offsetMax = new Vector2(-2f, -2f);
+            Image bg = innerGO.AddComponent<Image>();
+            bg.color = new Color(0.05f, 0.07f, 0.12f, 0.42f);
+            bg.raycastTarget = false;
+
+            GameObject textGO = CreateUIObject("Text", innerGO.transform);
             RectTransform tr = textGO.GetComponent<RectTransform>();
             tr.anchorMin = Vector2.zero;
             tr.anchorMax = Vector2.one;
-            tr.sizeDelta = new Vector2(-6f, -4f);
-            tr.anchoredPosition = Vector2.zero;
+            tr.offsetMin = new Vector2(8f, 5f);
+            tr.offsetMax = new Vector2(-8f, -5f);
 
             TextMeshProUGUI tmp = textGO.AddComponent<TextMeshProUGUI>();
             if (font != null) tmp.font = font;
-            tmp.text = $"<color=#FFD700>{title}</color>\n{body}";
-            tmp.fontSize = 8.0f;
+            tmp.text = $"<color=#FFD700><b>{title}</b></color>\n{body}";
             tmp.color = Color.white;
-            tmp.alignment = TextAlignmentOptions.Center;
-            tmp.lineSpacing = 6f;
-            tmp.textWrappingMode = TextWrappingModes.Normal;
-            tmp.raycastTarget = false;
+            tmp.outlineWidth = 0.22f;
+            tmp.outlineColor = new Color32(10, 12, 18, 255);
+            tmp.lineSpacing = 8f;
+            BramblelumeUITheme.ConfigureReadableText(tmp, 10.2f, 6.5f, TextAlignmentOptions.Center, wrap: true);
         }
 
         private static void CreateStationTrigger(GameObject parent, string name, Vector3 pos, Vector2 size, int stationIndex)
@@ -611,32 +706,24 @@ namespace Bramblelume.Editor
         private static Button CreateMenuButton(GameObject parent, string name, string label, Vector2 pos, TMP_FontAsset font, Vector2 size,
             Color? normalColor = null, Vector2? anchorMin = null, Vector2? anchorMax = null, Vector2? pivot = null)
         {
-            GameObject btnGO = CreateUIObject(name, parent.transform);
-            RectTransform br = btnGO.GetComponent<RectTransform>();
-            if (anchorMin.HasValue) br.anchorMin = anchorMin.Value;
-            if (anchorMax.HasValue) br.anchorMax = anchorMax.Value;
-            if (pivot.HasValue) br.pivot = pivot.Value;
-            br.anchoredPosition = pos;
-            br.sizeDelta = size;
+            ButtonStyleVariant variant = normalColor.HasValue
+                ? BramblelumeButtonStyle.InferVariantFromColor(normalColor.Value)
+                : ButtonStyleVariant.Neutral;
 
-            Image img = btnGO.AddComponent<Image>();
-            Color baseCol = normalColor ?? new Color(0.18f, 0.22f, 0.28f, 0.95f);
-            img.color = baseCol;
-
-            Button btn = btnGO.AddComponent<Button>();
-            btn.targetGraphic = img;
-
-            ColorBlock cb = btn.colors;
-            cb.normalColor = baseCol;
-            cb.highlightedColor = baseCol * 1.2f;
-            cb.pressedColor = baseCol * 0.8f;
-            cb.selectedColor = baseCol * 1.1f;
-            btn.colors = cb;
-
-            TextMeshProUGUI txt = CreateText(btnGO, "Label", label, Vector2.zero, font, 5.2f, Color.white, size);
-            txt.alignment = TextAlignmentOptions.Center;
-
-            return btn;
+            return BramblelumeUITheme.CreateStyledButton(
+                parent.transform,
+                name,
+                label,
+                pos,
+                size,
+                font,
+                variant,
+                iconSprite: null,
+                maxFontSize: 6.2f,
+                minFontSize: 3.6f,
+                anchorMin: anchorMin,
+                anchorMax: anchorMax,
+                pivot: pivot);
         }
 
         #endregion
