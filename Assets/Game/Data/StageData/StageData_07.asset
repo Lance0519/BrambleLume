@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c4e1cc0787e59f4ebae32a91baa3004, type: 3}
+  m_Name: StageData_07
+  m_EditorClassIdentifier: Assembly-CSharp::Bramblelume.Level.StageData
+  stageNumber: 7
+  displayName: Galewatch Spire
+  sceneName: Stage_07
+  biome: Galewatch Spire
+  lengthTiles: 690
+  checkpointCount: 0
+  gemCount: 3
+  parTimeSeconds: 660
+  previewSprite: {fileID: 0}
+  musicId: music_cavern
+  introBannerText: 'STAGE 7: GALEWATCH SPIRE'
+  tips:
+  - Tap Attack three times for a strong finishing blow.
+  - Press Block just before an enemy hit to trigger a Perfect Block.
+  - Defeat enemies to find a Torch, then light the Lantern atop the peak.
+  - Find all 3 hidden gems to earn the second stage star.
+  requireTorchToLightLantern: 1
+  firstKillTorchDropChance: 0.04
+  maxNonFinalTorchDropChance: 0.72
+  dropCurveExponent: 2.4
+  killFloorY: -10.5
+  useDimAtmosphere: 1
+  dimAmbientColor: {r: 0.5, g: 0.58, b: 0.76, a: 1}
+  dimAmbientIntensity: 0.55
+  litAmbientColor: {r: 1, g: 0.95, b: 0.85, a: 1}
+  litAmbientIntensity: 0.98
+  lanternBloomDuration: 0.85

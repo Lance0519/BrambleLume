@@ -1,0 +1,1148 @@
+fileFormatVersion: 2
+guid: fcb3db3c4e8bcb847bc73ed82727d2da
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7985901607396626603
+    second: Mob_BrimstoneBeetle_0
+  - first:
+      213: -3646808494039548676
+    second: Mob_BrimstoneBeetle_1
+  - first:
+      213: 3728661027245323534
+    second: Mob_BrimstoneBeetle_2
+  - first:
+      213: -3341133021643768932
+    second: Mob_BrimstoneBeetle_3
+  - first:
+      213: -9204411863255244296
+    second: Mob_BrimstoneBeetle_4
+  - first:
+      213: 7099095517172467759
+    second: Mob_BrimstoneBeetle_5
+  - first:
+      213: 162478865205421604
+    second: Mob_BrimstoneBeetle_6
+  - first:
+      213: -5758609741234238269
+    second: Mob_BrimstoneBeetle_7
+  - first:
+      213: 8169271894800415207
+    second: Mob_BrimstoneBeetle_8
+  - first:
+      213: 1715575532792773681
+    second: Mob_BrimstoneBeetle_9
+  - first:
+      213: 2838563995684995845
+    second: Mob_BrimstoneBeetle_10
+  - first:
+      213: -6847269930601082967
+    second: Mob_BrimstoneBeetle_11
+  - first:
+      213: 3505903266921715861
+    second: Mob_BrimstoneBeetle_12
+  - first:
+      213: 6386591637923845226
+    second: Mob_BrimstoneBeetle_13
+  - first:
+      213: -4464562011673037759
+    second: Mob_BrimstoneBeetle_14
+  - first:
+      213: -1706617488825314978
+    second: Mob_BrimstoneBeetle_15
+  - first:
+      213: 9023255017396048944
+    second: Mob_BrimstoneBeetle_16
+  - first:
+      213: -5861988818231189425
+    second: Mob_BrimstoneBeetle_17
+  - first:
+      213: -7989020801220882593
+    second: Mob_BrimstoneBeetle_18
+  - first:
+      213: 3664759974438320697
+    second: Mob_BrimstoneBeetle_19
+  - first:
+      213: -4082279732898948388
+    second: Mob_BrimstoneBeetle_20
+  - first:
+      213: -7923616198669776231
+    second: Mob_BrimstoneBeetle_21
+  - first:
+      213: -2938526400257942025
+    second: Mob_BrimstoneBeetle_22
+  - first:
+      213: -2664815760201900748
+    second: Mob_BrimstoneBeetle_23
+  - first:
+      213: -6351593661137490176
+    second: Mob_BrimstoneBeetle_24
+  - first:
+      213: 1671643285089272440
+    second: Mob_BrimstoneBeetle_25
+  - first:
+      213: -2380262448039623403
+    second: Mob_BrimstoneBeetle_26
+  - first:
+      213: 6404879656903837610
+    second: Mob_BrimstoneBeetle_27
+  - first:
+      213: 4862885383607683283
+    second: Mob_BrimstoneBeetle_28
+  - first:
+      213: 7728752423422160184
+    second: Mob_BrimstoneBeetle_29
+  - first:
+      213: 300609401658323258
+    second: Mob_BrimstoneBeetle_30
+  - first:
+      213: 8136679558410591873
+    second: Mob_BrimstoneBeetle_31
+  - first:
+      213: 9194967589881244362
+    second: Mob_BrimstoneBeetle_32
+  - first:
+      213: 9090761616021159118
+    second: Mob_BrimstoneBeetle_33
+  - first:
+      213: 5259718472880304052
+    second: Mob_BrimstoneBeetle_34
+  - first:
+      213: 7225973403424310024
+    second: Mob_BrimstoneBeetle_35
+  - first:
+      213: 1162529963213942091
+    second: Mob_BrimstoneBeetle_36
+  - first:
+      213: -1425561730076915172
+    second: Mob_BrimstoneBeetle_37
+  - first:
+      213: 6971307390193422041
+    second: Mob_BrimstoneBeetle_38
+  - first:
+      213: -6718673797160966333
+    second: Mob_BrimstoneBeetle_39
+  - first:
+      213: 4620928795849407002
+    second: Mob_BrimstoneBeetle_40
+  - first:
+      213: 5527481700585160274
+    second: Mob_BrimstoneBeetle_41
+  - first:
+      213: -6786154756638342165
+    second: Mob_BrimstoneBeetle_42
+  - first:
+      213: 3258380977929566020
+    second: Mob_BrimstoneBeetle_43
+  - first:
+      213: 2113653040365752560
+    second: Mob_BrimstoneBeetle_44
+  - first:
+      213: -471677929048776902
+    second: Mob_BrimstoneBeetle_45
+  - first:
+      213: -2981001820561178459
+    second: Mob_BrimstoneBeetle_46
+  - first:
+      213: 277233001403728365
+    second: Mob_BrimstoneBeetle_47
+  - first:
+      213: 7864605326156125774
+    second: Mob_BrimstoneBeetle_48
+  - first:
+      213: -2730218134712261975
+    second: Mob_BrimstoneBeetle_49
+  - first:
+      213: -3663244308952587217
+    second: Mob_BrimstoneBeetle_50
+  - first:
+      213: -7402310331439346524
+    second: Mob_BrimstoneBeetle_51
+  - first:
+      213: -52165664038063095
+    second: Mob_BrimstoneBeetle_52
+  - first:
+      213: -8897152710510948818
+    second: Mob_BrimstoneBeetle_53
+  - first:
+      213: 2790797656173256882
+    second: Mob_BrimstoneBeetle_54
+  - first:
+      213: 3438657381544393736
+    second: Mob_BrimstoneBeetle_55
+  - first:
+      213: 458422295621710857
+    second: Mob_BrimstoneBeetle_56
+  - first:
+      213: -872569594564046253
+    second: Mob_BrimstoneBeetle_57
+  - first:
+      213: -836918832842869983
+    second: Mob_BrimstoneBeetle_58
+  - first:
+      213: -3045086778374935655
+    second: Mob_BrimstoneBeetle_59
+  - first:
+      213: 7517217845054482135
+    second: Mob_BrimstoneBeetle_60
+  - first:
+      213: -4217690090191134915
+    second: Mob_BrimstoneBeetle_61
+  - first:
+      213: -7598895543318235982
+    second: Mob_BrimstoneBeetle_62
+  - first:
+      213: -543045336899164156
+    second: Mob_BrimstoneBeetle_63
+  - first:
+      213: 2576242717635368569
+    second: Mob_BrimstoneBeetle_64
+  - first:
+      213: 4365471659941840428
+    second: Mob_BrimstoneBeetle_65
+  - first:
+      213: 7634711857207178673
+    second: Mob_BrimstoneBeetle_66
+  - first:
+      213: -451990733092651795
+    second: Mob_BrimstoneBeetle_67
+  - first:
+      213: -6671761584148694813
+    second: Mob_BrimstoneBeetle_68
+  - first:
+      213: 2614765927939561162
+    second: Mob_BrimstoneBeetle_69
+  - first:
+      213: 6736675972025858044
+    second: Mob_BrimstoneBeetle_70
+  - first:
+      213: -5363358372301672696
+    second: Mob_BrimstoneBeetle_71
+  - first:
+      213: -2261373331014899164
+    second: Mob_BrimstoneBeetle_72
+  - first:
+      213: -5951922165947190448
+    second: Mob_BrimstoneBeetle_73
+  - first:
+      213: -5392751524188678919
+    second: Mob_BrimstoneBeetle_74
+  - first:
+      213: 458820277412695487
+    second: Mob_BrimstoneBeetle_75
+  - first:
+      213: -3264295762898109012
+    second: Mob_BrimstoneBeetle_76
+  - first:
+      213: -2464660358966892984
+    second: Mob_BrimstoneBeetle_77
+  - first:
+      213: 3324262494751354104
+    second: Mob_BrimstoneBeetle_78
+  - first:
+      213: 2869993724380126350
+    second: Mob_BrimstoneBeetle_79
+  - first:
+      213: 4409201397963594221
+    second: Mob_BrimstoneBeetle_80
+  - first:
+      213: -4226012258530362967
+    second: Mob_BrimstoneBeetle_81
+  - first:
+      213: 8826993965615710725
+    second: Mob_BrimstoneBeetle_82
+  - first:
+      213: 5888828067444982813
+    second: Mob_BrimstoneBeetle_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 240
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1750
+        width: 298
+        height: 210
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7323ad019916b4844a7a9a8fc549141d
+      internalID: 760112618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 1750
+        width: 300
+        height: 210
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e10d0e20ce64d9a46a7caf2089421bc1
+      internalID: 1431128684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1750
+        width: 296
+        height: 210
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afdef8c15125e0240abd2aac78b6c9a4
+      internalID: 915435416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 1750
+        width: 298
+        height: 210
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3ec7ccc2a3872540b0917bc0d143d41
+      internalID: -1777442320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Crawl_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1408
+        width: 296
+        height: 204
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7af99d0df5012fd4191461c9ad5fc5f4
+      internalID: -1872272805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Crawl_1
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 1408
+        width: 276
+        height: 204
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47337ef9b9f496740a943c7195470b66
+      internalID: 414656750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Crawl_2
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1408
+        width: 278
+        height: 204
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4ea3f027e9fe8a42a54b0c65f0dc982
+      internalID: -1302276718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Crawl_3
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 1408
+        width: 296
+        height: 204
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abb7fa391915f374c91a596bacfd7d82
+      internalID: 803923093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Crawl_4
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 1408
+        width: 288
+        height: 204
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 637eaa58df9be2f4297341924333126c
+      internalID: 513328453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Crawl_5
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 1408
+        width: 292
+        height: 204
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4afc9f949a142f54b941657f0f019e42
+      internalID: 645154858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Roll_0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1062
+        width: 242
+        height: 238
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b05b04c981f247f48a4fd023e4fd2e24
+      internalID: 555000809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Roll_1
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 1062
+        width: 218
+        height: 238
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f26fc9903a2dcd42b98ae16c8fe9abc
+      internalID: -1376946164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Roll_2
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 1062
+        width: 246
+        height: 238
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efe7924665d5fe1409fb87d7351f83d0
+      internalID: 1838646451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Roll_3
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1062
+        width: 306
+        height: 238
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f1da33169e71cf4793a276ade721455
+      internalID: -650224044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Roll_4
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 1062
+        width: 322
+        height: 238
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 839bc33b24125c243808a05dd8f7acad
+      internalID: 1922122256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Roll_5
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 1062
+        width: 314
+        height: 238
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dcb6356eefb5a64aa9c00d049f0a6a7
+      internalID: -190996783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Stun_0
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 722
+        width: 260
+        height: 258
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 779af4e553fcdb746857b8b5a9ea2e3b
+      internalID: 75222074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Stun_1
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 722
+        width: 280
+        height: 258
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33253befba9a87a4087160a8d8ea5ae8
+      internalID: 1869924369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Stun_2
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 722
+        width: 296
+        height: 258
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fb9042bbf08cae40ba14e89c89a53db
+      internalID: -47273046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Stun_3
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 722
+        width: 292
+        height: 258
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b43477f4069c7641a0109f90bc7edab
+      internalID: -611147971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 378
+        width: 296
+        height: 264
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc3a2f601031d934e9a8f5373c94ce50
+      internalID: -580029283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 378
+        width: 268
+        height: 264
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7028bad7897854a44af59ae68505dd8a
+      internalID: 1710847167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 378
+        width: 258
+        height: 264
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7af367bb46a0d44ebb21c2de14219bc
+      internalID: -1522228006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 378
+        width: 296
+        height: 264
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6f21f0973e341a428848cc8fc0eddfb
+      internalID: 1470799916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Death_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 26
+        width: 296
+        height: 214
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ef06af69c559394eb55485654137fd4
+      internalID: 1636911824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Death_1
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 26
+        width: 316
+        height: 214
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e256344734394604085ac9fc7d50784c
+      internalID: 1121536394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Death_2
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 26
+        width: 312
+        height: 214
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3b21304bb41b73449893ff84a5b3428
+      internalID: 548864498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Death_3
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 26
+        width: 312
+        height: 214
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56fc3b2321700b04f856f4f56b78428d
+      internalID: 552020622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BrimstoneBeetle_Death_4
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 26
+        width: 256
+        height: 214
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39db997165d5cbe49aea8fbfa8b29ff3
+      internalID: 844449214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cb4fe5731e56e7943b8e1d65c2c6bc3f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mob_BrimstoneBeetle_0: -7985901607396626603
+      Mob_BrimstoneBeetle_1: -3646808494039548676
+      Mob_BrimstoneBeetle_10: 2838563995684995845
+      Mob_BrimstoneBeetle_11: -6847269930601082967
+      Mob_BrimstoneBeetle_12: 3505903266921715861
+      Mob_BrimstoneBeetle_13: 6386591637923845226
+      Mob_BrimstoneBeetle_14: -4464562011673037759
+      Mob_BrimstoneBeetle_15: -1706617488825314978
+      Mob_BrimstoneBeetle_16: 9023255017396048944
+      Mob_BrimstoneBeetle_17: -5861988818231189425
+      Mob_BrimstoneBeetle_18: -7989020801220882593
+      Mob_BrimstoneBeetle_19: 3664759974438320697
+      Mob_BrimstoneBeetle_2: 3728661027245323534
+      Mob_BrimstoneBeetle_20: -4082279732898948388
+      Mob_BrimstoneBeetle_21: -7923616198669776231
+      Mob_BrimstoneBeetle_22: -2938526400257942025
+      Mob_BrimstoneBeetle_23: -2664815760201900748
+      Mob_BrimstoneBeetle_24: -6351593661137490176
+      Mob_BrimstoneBeetle_25: 1671643285089272440
+      Mob_BrimstoneBeetle_26: -2380262448039623403
+      Mob_BrimstoneBeetle_27: 6404879656903837610
+      Mob_BrimstoneBeetle_28: 4862885383607683283
+      Mob_BrimstoneBeetle_29: 7728752423422160184
+      Mob_BrimstoneBeetle_3: -3341133021643768932
+      Mob_BrimstoneBeetle_30: 300609401658323258
+      Mob_BrimstoneBeetle_31: 8136679558410591873
+      Mob_BrimstoneBeetle_32: 9194967589881244362
+      Mob_BrimstoneBeetle_33: 9090761616021159118
+      Mob_BrimstoneBeetle_34: 5259718472880304052
+      Mob_BrimstoneBeetle_35: 7225973403424310024
+      Mob_BrimstoneBeetle_36: 1162529963213942091
+      Mob_BrimstoneBeetle_37: -1425561730076915172
+      Mob_BrimstoneBeetle_38: 6971307390193422041
+      Mob_BrimstoneBeetle_39: -6718673797160966333
+      Mob_BrimstoneBeetle_4: -9204411863255244296
+      Mob_BrimstoneBeetle_40: 4620928795849407002
+      Mob_BrimstoneBeetle_41: 5527481700585160274
+      Mob_BrimstoneBeetle_42: -6786154756638342165
+      Mob_BrimstoneBeetle_43: 3258380977929566020
+      Mob_BrimstoneBeetle_44: 2113653040365752560
+      Mob_BrimstoneBeetle_45: -471677929048776902
+      Mob_BrimstoneBeetle_46: -2981001820561178459
+      Mob_BrimstoneBeetle_47: 277233001403728365
+      Mob_BrimstoneBeetle_48: 7864605326156125774
+      Mob_BrimstoneBeetle_49: -2730218134712261975
+      Mob_BrimstoneBeetle_5: 7099095517172467759
+      Mob_BrimstoneBeetle_50: -3663244308952587217
+      Mob_BrimstoneBeetle_51: -7402310331439346524
+      Mob_BrimstoneBeetle_52: -52165664038063095
+      Mob_BrimstoneBeetle_53: -8897152710510948818
+      Mob_BrimstoneBeetle_54: 2790797656173256882
+      Mob_BrimstoneBeetle_55: 3438657381544393736
+      Mob_BrimstoneBeetle_56: 458422295621710857
+      Mob_BrimstoneBeetle_57: -872569594564046253
+      Mob_BrimstoneBeetle_58: -836918832842869983
+      Mob_BrimstoneBeetle_59: -3045086778374935655
+      Mob_BrimstoneBeetle_6: 162478865205421604
+      Mob_BrimstoneBeetle_60: 7517217845054482135
+      Mob_BrimstoneBeetle_61: -4217690090191134915
+      Mob_BrimstoneBeetle_62: -7598895543318235982
+      Mob_BrimstoneBeetle_63: -543045336899164156
+      Mob_BrimstoneBeetle_64: 2576242717635368569
+      Mob_BrimstoneBeetle_65: 4365471659941840428
+      Mob_BrimstoneBeetle_66: 7634711857207178673
+      Mob_BrimstoneBeetle_67: -451990733092651795
+      Mob_BrimstoneBeetle_68: -6671761584148694813
+      Mob_BrimstoneBeetle_69: 2614765927939561162
+      Mob_BrimstoneBeetle_7: -5758609741234238269
+      Mob_BrimstoneBeetle_70: 6736675972025858044
+      Mob_BrimstoneBeetle_71: -5363358372301672696
+      Mob_BrimstoneBeetle_72: -2261373331014899164
+      Mob_BrimstoneBeetle_73: -5951922165947190448
+      Mob_BrimstoneBeetle_74: -5392751524188678919
+      Mob_BrimstoneBeetle_75: 458820277412695487
+      Mob_BrimstoneBeetle_76: -3264295762898109012
+      Mob_BrimstoneBeetle_77: -2464660358966892984
+      Mob_BrimstoneBeetle_78: 3324262494751354104
+      Mob_BrimstoneBeetle_79: 2869993724380126350
+      Mob_BrimstoneBeetle_8: 8169271894800415207
+      Mob_BrimstoneBeetle_80: 4409201397963594221
+      Mob_BrimstoneBeetle_81: -4226012258530362967
+      Mob_BrimstoneBeetle_82: 8826993965615710725
+      Mob_BrimstoneBeetle_83: 5888828067444982813
+      Mob_BrimstoneBeetle_9: 1715575532792773681
+      Mob_BrimstoneBeetle_Crawl_0: -1872272805
+      Mob_BrimstoneBeetle_Crawl_1: 414656750
+      Mob_BrimstoneBeetle_Crawl_2: -1302276718
+      Mob_BrimstoneBeetle_Crawl_3: 803923093
+      Mob_BrimstoneBeetle_Crawl_4: 513328453
+      Mob_BrimstoneBeetle_Crawl_5: 645154858
+      Mob_BrimstoneBeetle_Death_0: 1636911824
+      Mob_BrimstoneBeetle_Death_1: 1121536394
+      Mob_BrimstoneBeetle_Death_2: 548864498
+      Mob_BrimstoneBeetle_Death_3: 552020622
+      Mob_BrimstoneBeetle_Death_4: 844449214
+      Mob_BrimstoneBeetle_Hurt_0: -580029283
+      Mob_BrimstoneBeetle_Hurt_1: 1710847167
+      Mob_BrimstoneBeetle_Hurt_2: -1522228006
+      Mob_BrimstoneBeetle_Hurt_3: 1470799916
+      Mob_BrimstoneBeetle_Idle_0: 760112618
+      Mob_BrimstoneBeetle_Idle_1: 1431128684
+      Mob_BrimstoneBeetle_Idle_2: 915435416
+      Mob_BrimstoneBeetle_Idle_3: -1777442320
+      Mob_BrimstoneBeetle_Roll_0: 555000809
+      Mob_BrimstoneBeetle_Roll_1: -1376946164
+      Mob_BrimstoneBeetle_Roll_2: 1838646451
+      Mob_BrimstoneBeetle_Roll_3: -650224044
+      Mob_BrimstoneBeetle_Roll_4: 1922122256
+      Mob_BrimstoneBeetle_Roll_5: -190996783
+      Mob_BrimstoneBeetle_Stun_0: 75222074
+      Mob_BrimstoneBeetle_Stun_1: 1869924369
+      Mob_BrimstoneBeetle_Stun_2: -47273046
+      Mob_BrimstoneBeetle_Stun_3: -611147971
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

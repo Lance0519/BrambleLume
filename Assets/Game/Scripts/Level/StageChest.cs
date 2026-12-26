@@ -103,6 +103,12 @@ namespace Bramblelume.Level
                 AudioManager.Instance.PlayChestOpen();
             }
 
+            Bramblelume.UI.DamageNumberPopup.SpawnPickupLabel(
+                transform.position + Vector3.up * 0.5f,
+                "CHEST OPENED!",
+                new Color(1f, 0.90f, 0.30f, 1f),
+                emphasized: true);
+
             SpawnGemReward();
 
             Debug.Log($"<color=#FFD700>[StageChest] Chest opened at {transform.position}! Gem {gemIndex + 1} released.</color>");
@@ -165,6 +171,11 @@ namespace Bramblelume.Level
         private void PlayLockedFeedback()
         {
             AudioManager.Instance?.PlayMissingItem();
+            Bramblelume.UI.DamageNumberPopup.SpawnPickupLabel(
+                transform.position + Vector3.up * 0.5f,
+                "NEED CHEST KEY!",
+                new Color(1f, 0.45f, 0.35f, 1f),
+                emphasized: true);
             if (isFeedbackPlaying || spriteRenderer == null) return;
             StartCoroutine(LockedFeedbackRoutine());
         }

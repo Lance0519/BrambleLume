@@ -1,0 +1,864 @@
+fileFormatVersion: 2
+guid: 5c7aa953ad83c374ea4caf2e404dee98
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4730230720995241790
+    second: Mob_CinderWisp_0
+  - first:
+      213: -7138068286721787468
+    second: Mob_CinderWisp_1
+  - first:
+      213: -1509641869766803026
+    second: Mob_CinderWisp_2
+  - first:
+      213: -6941843845985311397
+    second: Mob_CinderWisp_3
+  - first:
+      213: -1098698202778771161
+    second: Mob_CinderWisp_4
+  - first:
+      213: -6743087865731197248
+    second: Mob_CinderWisp_5
+  - first:
+      213: -1170816436976770534
+    second: Mob_CinderWisp_6
+  - first:
+      213: -693406582559567041
+    second: Mob_CinderWisp_7
+  - first:
+      213: -3657333726110529459
+    second: Mob_CinderWisp_8
+  - first:
+      213: -6574252058691870125
+    second: Mob_CinderWisp_9
+  - first:
+      213: -3624302264440829239
+    second: Mob_CinderWisp_10
+  - first:
+      213: -8271080420825482670
+    second: Mob_CinderWisp_11
+  - first:
+      213: -5590579013802322160
+    second: Mob_CinderWisp_12
+  - first:
+      213: -6873848038818317224
+    second: Mob_CinderWisp_13
+  - first:
+      213: -3664509469493963165
+    second: Mob_CinderWisp_14
+  - first:
+      213: -2722240995373686940
+    second: Mob_CinderWisp_15
+  - first:
+      213: -9162364151626037379
+    second: Mob_CinderWisp_16
+  - first:
+      213: 8954287670038197592
+    second: Mob_CinderWisp_17
+  - first:
+      213: 1194588645120752143
+    second: Mob_CinderWisp_18
+  - first:
+      213: 1478961421412865943
+    second: Mob_CinderWisp_19
+  - first:
+      213: 1936137506093194953
+    second: Mob_CinderWisp_20
+  - first:
+      213: -4862419732512922279
+    second: Mob_CinderWisp_21
+  - first:
+      213: 7892039615968016741
+    second: Mob_CinderWisp_22
+  - first:
+      213: 1758251609368184171
+    second: Mob_CinderWisp_23
+  - first:
+      213: 7050810317421571428
+    second: Mob_CinderWisp_24
+  - first:
+      213: 4238676879044418910
+    second: Mob_CinderWisp_25
+  - first:
+      213: -8086826075746954577
+    second: Mob_CinderWisp_26
+  - first:
+      213: 3852093596618294213
+    second: Mob_CinderWisp_27
+  - first:
+      213: -2758116628607150716
+    second: Mob_CinderWisp_28
+  - first:
+      213: 8473844396611814668
+    second: Mob_CinderWisp_29
+  - first:
+      213: -2013760415536484896
+    second: Mob_CinderWisp_30
+  - first:
+      213: 5484982107094653688
+    second: Mob_CinderWisp_31
+  - first:
+      213: 1789047918744865538
+    second: Mob_CinderWisp_32
+  - first:
+      213: 6654069430933089918
+    second: Mob_CinderWisp_33
+  - first:
+      213: -1385229752717364358
+    second: Mob_CinderWisp_34
+  - first:
+      213: 1370098905472077297
+    second: Mob_CinderWisp_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 240
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1520
+        width: 348
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b190c4410a22c6c48a116fc572038e9a
+      internalID: 957147704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1520
+        width: 348
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45ff6c67be17487439fde8885301f154
+      internalID: -926158843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 1520
+        width: 350
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a732ce50dcdcb74aac2f43bfa76c714
+      internalID: -1222706563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 1520
+        width: 346
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a42b9ce4cab10c4b9bf2385d8854c1a
+      internalID: -1691808133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Charge_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1146
+        width: 350
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 798410d6bf98389468c5a43eb6d0ebd6
+      internalID: -455149963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Charge_1
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1146
+        width: 322
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8eb45ecaf0255e94c80f447f46b8cb78
+      internalID: -1324126001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Charge_2
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 1146
+        width: 310
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6314cb96a8a0e34a81f3e19f6bba377
+      internalID: 1516391840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Charge_3
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 1146
+        width: 334
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 997b8e7d542642141ab8653ff475e712
+      internalID: -1189320222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Charge_4
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 1146
+        width: 304
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5611cff7965943419049adae9116b96
+      internalID: -1185236165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Charge_5
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 1146
+        width: 316
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc34f0873ff5a7048ab6fd3a2b25c7a9
+      internalID: -1172843290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 780
+        width: 318
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dce23e257f1a94a4a8544c4ea3723eea
+      internalID: -214414170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 780
+        width: 320
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 367a4d3556ad2034eafa845e39643545
+      internalID: 609141079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 780
+        width: 344
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2aaf610764b44b48ba6f860dc30b012
+      internalID: -641521368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 780
+        width: 360
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd420dd2194fda345ab64c5248ff13ce
+      internalID: -1879152653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 780
+        width: 320
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06dc689ddd554fe4cb31ef8fe58eea37
+      internalID: 219365951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 780
+        width: 316
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa9f1266bbd5b504cad22ba0efb7b13a
+      internalID: 1999561515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 402
+        width: 314
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3fb430379a5ef644ab6ff2819c4c1d0
+      internalID: 250476321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 402
+        width: 274
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92b576a92f2f87543bef933c801851c8
+      internalID: -1270059936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 402
+        width: 284
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e2f3fb91400c9a4c9a7f9fde43f01b4
+      internalID: 774069043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 402
+        width: 312
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7268868321ee1a1439ea25e65913034d
+      internalID: 172823835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Death_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 26
+        width: 298
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c415923c4d46fa84e9d8a1e53067ce79
+      internalID: 1480306301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Death_1
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 26
+        width: 276
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04646597a2ceec84782018539b3850bc
+      internalID: 1179809176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Death_2
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 26
+        width: 320
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddf6ab76879f2f84298443b175234750
+      internalID: 973165188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Death_3
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 26
+        width: 332
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09ceb4acd9a30c24586ea70671af801d
+      internalID: -307299989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_CinderWisp_Death_4
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 26
+        width: 332
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05d29db0b12b5a54baf3bed887a68441
+      internalID: -178966740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0cedb67461ae13c4ea157b41b3aec2ab
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mob_CinderWisp_0: 4730230720995241790
+      Mob_CinderWisp_1: -7138068286721787468
+      Mob_CinderWisp_10: -3624302264440829239
+      Mob_CinderWisp_11: -8271080420825482670
+      Mob_CinderWisp_12: -5590579013802322160
+      Mob_CinderWisp_13: -6873848038818317224
+      Mob_CinderWisp_14: -3664509469493963165
+      Mob_CinderWisp_15: -2722240995373686940
+      Mob_CinderWisp_16: -9162364151626037379
+      Mob_CinderWisp_17: 8954287670038197592
+      Mob_CinderWisp_18: 1194588645120752143
+      Mob_CinderWisp_19: 1478961421412865943
+      Mob_CinderWisp_2: -1509641869766803026
+      Mob_CinderWisp_20: 1936137506093194953
+      Mob_CinderWisp_21: -4862419732512922279
+      Mob_CinderWisp_22: 7892039615968016741
+      Mob_CinderWisp_23: 1758251609368184171
+      Mob_CinderWisp_24: 7050810317421571428
+      Mob_CinderWisp_25: 4238676879044418910
+      Mob_CinderWisp_26: -8086826075746954577
+      Mob_CinderWisp_27: 3852093596618294213
+      Mob_CinderWisp_28: -2758116628607150716
+      Mob_CinderWisp_29: 8473844396611814668
+      Mob_CinderWisp_3: -6941843845985311397
+      Mob_CinderWisp_30: -2013760415536484896
+      Mob_CinderWisp_31: 5484982107094653688
+      Mob_CinderWisp_32: 1789047918744865538
+      Mob_CinderWisp_33: 6654069430933089918
+      Mob_CinderWisp_34: -1385229752717364358
+      Mob_CinderWisp_35: 1370098905472077297
+      Mob_CinderWisp_4: -1098698202778771161
+      Mob_CinderWisp_5: -6743087865731197248
+      Mob_CinderWisp_6: -1170816436976770534
+      Mob_CinderWisp_7: -693406582559567041
+      Mob_CinderWisp_8: -3657333726110529459
+      Mob_CinderWisp_9: -6574252058691870125
+      Mob_CinderWisp_Attack_0: -214414170
+      Mob_CinderWisp_Attack_1: 609141079
+      Mob_CinderWisp_Attack_2: -641521368
+      Mob_CinderWisp_Attack_3: -1879152653
+      Mob_CinderWisp_Attack_4: 219365951
+      Mob_CinderWisp_Attack_5: 1999561515
+      Mob_CinderWisp_Charge_0: -455149963
+      Mob_CinderWisp_Charge_1: -1324126001
+      Mob_CinderWisp_Charge_2: 1516391840
+      Mob_CinderWisp_Charge_3: -1189320222
+      Mob_CinderWisp_Charge_4: -1185236165
+      Mob_CinderWisp_Charge_5: -1172843290
+      Mob_CinderWisp_Death_0: 1480306301
+      Mob_CinderWisp_Death_1: 1179809176
+      Mob_CinderWisp_Death_2: 973165188
+      Mob_CinderWisp_Death_3: -307299989
+      Mob_CinderWisp_Death_4: -178966740
+      Mob_CinderWisp_Hurt_0: 250476321
+      Mob_CinderWisp_Hurt_1: -1270059936
+      Mob_CinderWisp_Hurt_2: 774069043
+      Mob_CinderWisp_Hurt_3: 172823835
+      Mob_CinderWisp_Idle_0: 957147704
+      Mob_CinderWisp_Idle_1: -926158843
+      Mob_CinderWisp_Idle_2: -1222706563
+      Mob_CinderWisp_Idle_3: -1691808133
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

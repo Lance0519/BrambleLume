@@ -764,33 +764,7 @@ namespace Bramblelume.Editor
 
         private static void BuildGrasslandsParallaxPrefab()
         {
-            GameObject root = new GameObject("ParallaxBackground_5Layers");
-            root.transform.position = new Vector3(0f, 0f, 5f);
-
-            string[] bgFiles = new string[]
-            {
-                "Background1.png", "Background2.png", "Background3.png", "Background4.png", "Background5.png"
-            };
-
-            string[] layerNames = new string[]
-            {
-                "01_Sky", "02_FarMountains", "03_MidForest", "04_NearTrees", "05_CloseFoliage"
-            };
-
-            string[] sortingLayers = new string[]
-            {
-                "BackgroundFar", "BackgroundFar", "BackgroundMid", "BackgroundNear", "BackgroundNear"
-            };
-
-            float[] speeds = new float[] { 0.02f, 0.08f, 0.18f, 0.32f, 0.50f };
-
-            for (int i = 0; i < 5; i++)
-            {
-                Sprite s = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgDir}/{bgFiles[i]}");
-                CreateParallaxLayer(root, layerNames[i], s, sortingLayers[i], i % 2, speeds[i], 1.5f);
-            }
-
-            SaveAndDestroy(root, $"{GrasslandsDir}/ParallaxBackground_5Layers.prefab");
+            BramblelumeBackgroundHelper.UpdateGrasslandsParallaxPrefabs();
         }
 
         private static void BuildGrasslandsDecorPrefabs()
@@ -803,10 +777,10 @@ namespace Bramblelume.Editor
             BuildCalibratedDecorPrefab("Bush1", "Bush1", 0.55f, new Vector3(0f, 0.55f, 0f));
             BuildCalibratedDecorPrefab("Bush2", "Bush2", 0.55f, new Vector3(0f, 0.55f, 0f));
 
-            // Rocks: Rock1, Rock2 scaled to 0.50x (~1.0 tile tall), Rock3 at 1.0x (2.0 tiles tall scenic boulder)
+            // Rocks: Rock1 (16x16 @ppu=8, 0.50x -> half-h 0.50u), Rock2 (8x6 @ppu=8, 0.50x -> half-h 0.1875u), Rock3 (8x8 @ppu=8, 1.0x -> half-h 0.50u)
             BuildCalibratedDecorPrefab("Rock1", "Rock1", 0.50f, new Vector3(0f, 0.50f, 0f));
-            BuildCalibratedDecorPrefab("Rock2", "Rock2", 0.50f, new Vector3(0f, 0.50f, 0f));
-            BuildCalibratedDecorPrefab("Rock3", "Rock3", 1.0f, new Vector3(0f, 1.0f, 0f));
+            BuildCalibratedDecorPrefab("Rock2", "Rock2", 0.50f, new Vector3(0f, 0.1875f, 0f));
+            BuildCalibratedDecorPrefab("Rock3", "Rock3", 1.0f, new Vector3(0f, 0.50f, 0f));
 
             // Signs & Stumps: scaled to 0.75x (~1.5 tiles tall)
             BuildCalibratedDecorPrefab("WoodenSign", "WoodenSign", 0.75f, new Vector3(0f, 0.75f, 0f));
@@ -1031,7 +1005,7 @@ namespace Bramblelume.Editor
             cam.orthographic = true;
             cam.orthographicSize = 4.5f;
             cam.clearFlags = CameraClearFlags.SolidColor;
-            cam.backgroundColor = new Color(0.35f, 0.55f, 0.65f);
+            cam.backgroundColor = BramblelumeBackgroundHelper.SkyTopColor;
             cam.nearClipPlane = 0.3f;
             cam.farClipPlane = 1000f;
 
@@ -1378,21 +1352,29 @@ namespace Bramblelume.Editor
     {
         public static void EnsureGlobalLight2D()
         {
+            Light2D foundGlobal = null;
             foreach (Light2D existing in Object.FindObjectsByType<Light2D>(FindObjectsInactive.Include))
             {
                 if (existing != null && existing.lightType == Light2D.LightType.Global)
                 {
-                    existing.color = Color.white;
-                    if (existing.intensity < 1.0f) existing.intensity = 1.0f;
-                    return;
+                    foundGlobal = existing;
+                    break;
                 }
             }
 
-            GameObject lightObj = new GameObject("Global_Light2D");
-            Light2D global = lightObj.AddComponent<Light2D>();
-            global.lightType = Light2D.LightType.Global;
-            global.color = Color.white;
-            global.intensity = 1.0f;
+            if (foundGlobal == null)
+            {
+                GameObject lightObj = new GameObject("Global_Light2D");
+                foundGlobal = lightObj.AddComponent<Light2D>();
+                foundGlobal.lightType = Light2D.LightType.Global;
+                foundGlobal.color = Color.white;
+                foundGlobal.intensity = 1.0f;
+            }
+            else if (foundGlobal.intensity < 0.99f)
+            {
+                foundGlobal.color = Color.white;
+                foundGlobal.intensity = 1.0f;
+            }
         }
 
         public static Transform GetOrCreateElevatedPlatformsContainer(Transform gridTransform)
@@ -1419,10 +1401,13 @@ namespace Bramblelume.Editor
             int groundLayer,
             PhysicsMaterial2D physicsMat = null)
         {
+            int platformLayer = LayerMask.NameToLayer("Platform");
+            if (platformLayer == -1) platformLayer = groundLayer;
+
             GameObject platObj = new GameObject(platformName);
             platObj.transform.SetParent(elevatedParent, false);
             platObj.transform.position = new Vector3(worldX, worldY, 0f);
-            platObj.layer = groundLayer;
+            platObj.layer = platformLayer;
             platObj.AddComponent<EditablePlatformChunk>();
 
             Tilemap tilemap = platObj.AddComponent<Tilemap>();
@@ -1435,7 +1420,15 @@ namespace Bramblelume.Editor
 
             CompositeCollider2D comp = platObj.AddComponent<CompositeCollider2D>();
             comp.geometryType = CompositeCollider2D.GeometryType.Polygons;
+            comp.usedByEffector = true;
             if (physicsMat != null) comp.sharedMaterial = physicsMat;
+
+            PlatformEffector2D effector = platObj.AddComponent<PlatformEffector2D>();
+            effector.useOneWay = true;
+            effector.useOneWayGrouping = true;
+            effector.surfaceArc = 160f;
+            effector.useSideFriction = false;
+            effector.useSideBounce = false;
 
             TilemapCollider2D col = platObj.AddComponent<TilemapCollider2D>();
             col.compositeOperation = Collider2D.CompositeOperation.Merge;

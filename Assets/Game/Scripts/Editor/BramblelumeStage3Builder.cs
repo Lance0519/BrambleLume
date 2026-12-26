@@ -309,7 +309,7 @@ namespace Bramblelume.Editor
 
             // Upper Canopy Combat Pocket (3 Rats)
             SpawnEnemyPrefab(enemiesParent, $"{enemyDir}/Rat.prefab", "Goblin_Rat_03_CanopyLanding", new Vector3(121.0f, 11.0f, 0f));
-            SpawnEnemyPrefab(enemiesParent, $"{enemyDir}/Rat.prefab", "Goblin_Rat_04_CanopyPocket", new Vector3(126.0f, 11.0f, 0f));
+            SpawnEnemyPrefab(enemiesParent, $"{enemyDir}/Rat.prefab", "Goblin_Rat_04_CanopyPocket", new Vector3(128.0f, 11.0f, 0f));
             SpawnEnemyPrefab(enemiesParent, $"{enemyDir}/Rat.prefab", "Goblin_Rat_05_CanopyStretch", new Vector3(139.0f, 11.0f, 0f));
 
             // Spike Pits Flying Eye Gauntlet (2 Bats over 2 pits)
@@ -417,7 +417,7 @@ namespace Bramblelume.Editor
             cam.nearClipPlane = 0.3f;
             cam.farClipPlane = 100f;
             cam.clearFlags = CameraClearFlags.SolidColor;
-            cam.backgroundColor = new Color(0.18f, 0.32f, 0.28f); // Deep forest green/slate
+            cam.backgroundColor = BramblelumeBackgroundHelper.SkyTopColor; // Seamless sky blue matching upper sky layers
             cameraRig.AddComponent<AudioListener>();
             cameraRig.transform.position = new Vector3(playerStart.transform.position.x, playerStart.transform.position.y + 1.2f, -10f);
 
@@ -646,43 +646,7 @@ namespace Bramblelume.Editor
 
         private static void CreateParallaxBackgrounds(GameObject parent, int totalWidth = 192)
         {
-            Sprite bg1 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background1.png"); // Sky
-            Sprite bg2 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background2.png"); // Far Mountains
-            Sprite bg3 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background3.png"); // Mid Trees
-            Sprite bg4 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background4.png"); // Near Trees
-            Sprite bg5 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background5.png"); // Foreground Canopy
-
-            var layers = new (string name, Sprite sprite, string sortingLayer, int order, float yOffset)[]
-            {
-                ("Layer_01_Sky", bg1, "BackgroundFar", 0, 12.0f),
-                ("Layer_02_FarMountains", bg2, "BackgroundFar", 1, 11.5f),
-                ("Layer_03_MidTrees", bg3, "BackgroundMid", 0, 11.0f),
-                ("Layer_04_NearTrees", bg4, "BackgroundNear", 0, 10.5f),
-                ("Layer_05_ForegroundCanopy", bg5, "BackgroundNear", 1, 10.5f)
-            };
-
-            foreach (var layer in layers)
-            {
-                if (layer.sprite == null) continue;
-
-                GameObject layerObj = new GameObject(layer.name);
-                layerObj.transform.SetParent(parent.transform);
-
-                int startSeg = -1;
-                int endSeg = Mathf.CeilToInt((totalWidth + 40f) / 40f) + 1;
-                for (int i = startSeg; i <= endSeg; i++)
-                {
-                    float posX = (i * 40f) + 20f;
-                    GameObject segment = new GameObject($"{layer.name}_Seg_{i + 1}");
-                    segment.transform.SetParent(layerObj.transform);
-                    segment.transform.position = new Vector3(posX, layer.yOffset, 5f);
-
-                    SpriteRenderer sr = segment.AddComponent<SpriteRenderer>();
-                    sr.sprite = layer.sprite;
-                    sr.sortingLayerName = layer.sortingLayer;
-                    sr.sortingOrder = layer.order;
-                }
-            }
+            BramblelumeBackgroundHelper.BuildStageBackgrounds(parent, totalWidth, baseY: 10.5f, tintOverride: Color.white);
         }
 
         private static void CreateDecor(GameObject parent)
@@ -690,9 +654,9 @@ namespace Bramblelume.Editor
             GameObject signPrefab = AssetDatabase.LoadAssetAtPath<GameObject>($"{PropsDecorPrefabPath}/WoodenSign.prefab");
             GameObject stumpPrefab = AssetDatabase.LoadAssetAtPath<GameObject>($"{PropsDecorPrefabPath}/TreeStump.prefab");
 
-            // Guide signs & stumps - calibrated with center pivot half-heights (0.5 units)
-            PlaceProp(parent, signPrefab, "Decor_StartSign", new Vector3(8.5f, 3.5f, 0f));
-            PlaceProp(parent, stumpPrefab, "Decor_SanctuaryStump", new Vector3(187.5f, 13.5f, 0f));
+            // Guide signs & stumps - WoodenSign and TreeStump prefabs are bottom-aligned (root y=0 sits flush on ground)
+            PlaceProp(parent, signPrefab, "Decor_StartSign", new Vector3(8.5f, 3.0f, 0f));
+            PlaceProp(parent, stumpPrefab, "Decor_SanctuaryStump", new Vector3(187.5f, 13.0f, 0f));
 
             // Tall American Forest Trees (Center pivot half-heights: Tree1..3 = 5.0, Tree4..5 = 3.5, Tree6 = 2.0)
             GameObject tree1 = AssetDatabase.LoadAssetAtPath<GameObject>($"{ForestDecorPath}/Tree1.prefab");
@@ -730,7 +694,7 @@ namespace Bramblelume.Editor
 
             // Ground 11.0 -> pos = 12.0
             PlaceProp(parent, stone2, "Stone_05", new Vector3(117f, 12.0f, 0f));
-            PlaceProp(parent, stone3, "Stone_06", new Vector3(126f, 12.0f, 0f));
+            PlaceProp(parent, stone3, "Stone_06", new Vector3(124f, 12.0f, 0f)); // Clear of x=125..126 step
             PlaceProp(parent, stone1, "Stone_07", new Vector3(154f, 12.0f, 0f));
             PlaceProp(parent, stone2, "Stone_08", new Vector3(172f, 12.0f, 0f));
 
@@ -999,7 +963,7 @@ namespace Bramblelume.Editor
                 tipsProp.arraySize = 4;
                 tipsProp.GetArrayElementAtIndex(0).stringValue = "Hold toward wooden walls to slide down, then press Jump to leap between walls.";
                 tipsProp.GetArrayElementAtIndex(1).stringValue = "Time your shield block or swing upward when flying bats swoop down from the canopy.";
-                tipsProp.GetArrayElementAtIndex(2).stringValue = "Drink glowing stamina potions inside vertical shafts to refill all orbs.";
+                tipsProp.GetArrayElementAtIndex(2).stringValue = "Drink glowing energy potions inside vertical shafts to refill all Energy.";
                 tipsProp.GetArrayElementAtIndex(3).stringValue = "Reach the high sanctuary terrace and light the Lantern Post to clear the stage.";
             }
 

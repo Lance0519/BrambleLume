@@ -1,0 +1,739 @@
+fileFormatVersion: 2
+guid: 1a409da5ed8a43a4cb46a6ca008448ab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2375017224155622084
+    second: Tileset_07_GalewatchSpire_0
+  - first:
+      213: -2078152837231846295
+    second: Tileset_07_GalewatchSpire_1
+  - first:
+      213: -4066398036878153191
+    second: Tileset_07_GalewatchSpire_2
+  - first:
+      213: -1655963640913045404
+    second: Tileset_07_GalewatchSpire_3
+  - first:
+      213: 4206580909008069482
+    second: Tileset_07_GalewatchSpire_4
+  - first:
+      213: 2217387994954773249
+    second: Tileset_07_GalewatchSpire_5
+  - first:
+      213: -8623435802831938263
+    second: Tileset_07_GalewatchSpire_6
+  - first:
+      213: -7131500036473486985
+    second: Tileset_07_GalewatchSpire_7
+  - first:
+      213: 3619173743855819318
+    second: Tileset_07_GalewatchSpire_8
+  - first:
+      213: 1562314828144317690
+    second: Tileset_07_GalewatchSpire_9
+  - first:
+      213: -402173274615815213
+    second: Tileset_07_GalewatchSpire_10
+  - first:
+      213: -528121372495331419
+    second: Tileset_07_GalewatchSpire_11
+  - first:
+      213: -5393356525620828217
+    second: Tileset_07_GalewatchSpire_12
+  - first:
+      213: -6404358973692403627
+    second: Tileset_07_GalewatchSpire_13
+  - first:
+      213: -1401584744431387937
+    second: Tileset_07_GalewatchSpire_14
+  - first:
+      213: -5417323614882799212
+    second: Tileset_07_GalewatchSpire_15
+  - first:
+      213: -1238811515648675250
+    second: Tileset_07_GalewatchSpire_16
+  - first:
+      213: 4415046994075730017
+    second: Tileset_07_GalewatchSpire_17
+  - first:
+      213: 4846267539569582339
+    second: Tileset_07_GalewatchSpire_18
+  - first:
+      213: 5701173136335371724
+    second: Tileset_07_GalewatchSpire_19
+  - first:
+      213: 8480273222109847882
+    second: Tileset_07_GalewatchSpire_20
+  - first:
+      213: -7762799306708132867
+    second: Tileset_07_GalewatchSpire_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 280
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R0_C0
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 2020
+        width: 458
+        height: 296
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91edaa0b73ac9b748a3d53d6452ba776
+      internalID: -1258574290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R0_C1
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 2020
+        width: 590
+        height: 296
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66156bf28f9dca3449a07738ded7767d
+      internalID: -1478621137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R0_C2
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 2020
+        width: 458
+        height: 296
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cfd02898e2aa7f41baca78959ee2bf4
+      internalID: 1533729258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R1_C0
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1690
+        width: 414
+        height: 284
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d320d8d87d3f66941bad8341a0b76241
+      internalID: 1782012945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R1_C1
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1690
+        width: 590
+        height: 284
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 563acdd49e7a72a4ca3d519c144b4662
+      internalID: -914144651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R1_C2
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 1690
+        width: 414
+        height: 284
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 978ced7b6d7dc8540af1ccb027c26e67
+      internalID: 792565881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R2_C0
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 1362
+        width: 428
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80b081d7c8741a048817c2e5590b9134
+      internalID: -2017605639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R2_C1
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1362
+        width: 590
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af513d9e62474454d90b6cc16da82895
+      internalID: 534715667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R2_C2
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 1362
+        width: 428
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8be3e54a3adc2f14c944005879d9f2d2
+      internalID: -2100432304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R3_C0
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1012
+        width: 464
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6db0f82fed399c748b5ad896dfc9443c
+      internalID: 724267429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R3_C1
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1012
+        width: 590
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2634134c7d14a81469e493f4e1ff8297
+      internalID: -1684328883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R3_C2
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 1012
+        width: 466
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09b1bcffef4729847a5b096c93a4f83f
+      internalID: 635841284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R4_C0
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 698
+        width: 328
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ce9ece3a5ab81b4ea09955915bfefa1
+      internalID: 933969068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R4_C1
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 698
+        width: 224
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 171f366862e4a2447b9e48a912164b7b
+      internalID: 391856745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R4_C2
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 698
+        width: 310
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e12e47dc780f23499677a57e1041d7a
+      internalID: -1758890769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R5_C0
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 376
+        width: 494
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e358ca5949473343a42ba72517757e7
+      internalID: 244114503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R5_C1
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 376
+        width: 590
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8af8fc9125966eb44a02ae811f0af460
+      internalID: 2051154639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R5_C2
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 376
+        width: 494
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 791841f4dc3f40643958ba0c2bb20341
+      internalID: 1523678251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R6_C0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 18
+        width: 318
+        height: 328
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41600522984cf5f4e9eb6fc1cab6fe97
+      internalID: 932747751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R6_C1
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 18
+        width: 326
+        height: 328
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b3c0309b8b377140aa4fe0048f1c19c
+      internalID: -1784099134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R6_C2
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 18
+        width: 326
+        height: 328
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc5b50e5f9c0cac44bdc8f25a7f4e95a
+      internalID: 1463058222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Biome07_GalewatchSpire_R6_C3
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 18
+        width: 290
+        height: 328
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c81099092d08cde4d87e39a3c636352b
+      internalID: -491821997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e49e6bb3c1162624f84edf3602b5ffa3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Biome07_GalewatchSpire_R0_C0: -1258574290
+      Biome07_GalewatchSpire_R0_C1: -1478621137
+      Biome07_GalewatchSpire_R0_C2: 1533729258
+      Biome07_GalewatchSpire_R1_C0: 1782012945
+      Biome07_GalewatchSpire_R1_C1: -914144651
+      Biome07_GalewatchSpire_R1_C2: 792565881
+      Biome07_GalewatchSpire_R2_C0: -2017605639
+      Biome07_GalewatchSpire_R2_C1: 534715667
+      Biome07_GalewatchSpire_R2_C2: -2100432304
+      Biome07_GalewatchSpire_R3_C0: 724267429
+      Biome07_GalewatchSpire_R3_C1: -1684328883
+      Biome07_GalewatchSpire_R3_C2: 635841284
+      Biome07_GalewatchSpire_R4_C0: 933969068
+      Biome07_GalewatchSpire_R4_C1: 391856745
+      Biome07_GalewatchSpire_R4_C2: -1758890769
+      Biome07_GalewatchSpire_R5_C0: 244114503
+      Biome07_GalewatchSpire_R5_C1: 2051154639
+      Biome07_GalewatchSpire_R5_C2: 1523678251
+      Biome07_GalewatchSpire_R6_C0: 932747751
+      Biome07_GalewatchSpire_R6_C1: -1784099134
+      Biome07_GalewatchSpire_R6_C2: 1463058222
+      Biome07_GalewatchSpire_R6_C3: -491821997
+      Tileset_07_GalewatchSpire_0: -2375017224155622084
+      Tileset_07_GalewatchSpire_1: -2078152837231846295
+      Tileset_07_GalewatchSpire_10: -402173274615815213
+      Tileset_07_GalewatchSpire_11: -528121372495331419
+      Tileset_07_GalewatchSpire_12: -5393356525620828217
+      Tileset_07_GalewatchSpire_13: -6404358973692403627
+      Tileset_07_GalewatchSpire_14: -1401584744431387937
+      Tileset_07_GalewatchSpire_15: -5417323614882799212
+      Tileset_07_GalewatchSpire_16: -1238811515648675250
+      Tileset_07_GalewatchSpire_17: 4415046994075730017
+      Tileset_07_GalewatchSpire_18: 4846267539569582339
+      Tileset_07_GalewatchSpire_19: 5701173136335371724
+      Tileset_07_GalewatchSpire_2: -4066398036878153191
+      Tileset_07_GalewatchSpire_20: 8480273222109847882
+      Tileset_07_GalewatchSpire_21: -7762799306708132867
+      Tileset_07_GalewatchSpire_3: -1655963640913045404
+      Tileset_07_GalewatchSpire_4: 4206580909008069482
+      Tileset_07_GalewatchSpire_5: 2217387994954773249
+      Tileset_07_GalewatchSpire_6: -8623435802831938263
+      Tileset_07_GalewatchSpire_7: -7131500036473486985
+      Tileset_07_GalewatchSpire_8: 3619173743855819318
+      Tileset_07_GalewatchSpire_9: 1562314828144317690
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

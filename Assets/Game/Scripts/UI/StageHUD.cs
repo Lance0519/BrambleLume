@@ -144,7 +144,7 @@ namespace Bramblelume.UI
             sb.Append("HEARTS: ");
             for (int i = 0; i < max; i++)
             {
-                sb.Append(i < current ? "<color=#FF3B30>♥</color> " : "<color=#555555>♡</color> ");
+                sb.Append(i < current ? "<color=#FF3B30>[+]</color> " : "<color=#555555>[-]</color> ");
             }
             heartsText.text = sb.ToString();
         }
@@ -153,10 +153,10 @@ namespace Bramblelume.UI
         {
             if (orbsText == null) return;
             sb.Clear();
-            sb.Append("ORBS: ");
+            sb.Append("ENERGY: ");
             for (int i = 0; i < max; i++)
             {
-                sb.Append(i < current ? "<color=#007AFF>●</color> " : "<color=#555555>○</color> ");
+                sb.Append(i < current ? "<color=#007AFF>[E]</color> " : "<color=#555555>[.]</color> ");
             }
             orbsText.text = sb.ToString();
         }
@@ -175,7 +175,7 @@ namespace Bramblelume.UI
             for (int i = 0; i < 3; i++)
             {
                 bool has = (gems != null && i < gems.Length) && gems[i];
-                sb.Append(has ? "<color=#00D8FF>◆</color> " : "<color=#334455>◆</color> ");
+                sb.Append(has ? "<color=#00D8FF>[*]</color> " : "<color=#334455>[.]</color> ");
             }
             gemsText.text = sb.ToString();
         }
@@ -204,7 +204,7 @@ namespace Bramblelume.UI
                     sb.Append("STARS: ");
                     for (int i = 0; i < 3; i++)
                     {
-                        sb.Append(i < results.starsEarned ? "<color=#FFD700>★</color> " : "<color=#555555>☆</color> ");
+                        sb.Append(i < results.starsEarned ? "<color=#FFD700>[*]</color> " : "<color=#555555>[.]</color> ");
                     }
                     stageCompleteStarsText.text = sb.ToString();
                 }

@@ -1,0 +1,875 @@
+fileFormatVersion: 2
+guid: 81696c72cf5bfc5469a6625f2896d2e7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3450399027878827331
+    second: Hazards_Act2_Act3_0
+  - first:
+      213: -2547539845821063088
+    second: Hazards_Act2_Act3_1
+  - first:
+      213: 8832018406437601959
+    second: Hazards_Act2_Act3_2
+  - first:
+      213: 5348228128149253585
+    second: Hazards_Act2_Act3_3
+  - first:
+      213: 7863149208447186261
+    second: Hazards_Act2_Act3_4
+  - first:
+      213: -7556328896491357640
+    second: Hazards_Act2_Act3_5
+  - first:
+      213: 7152464822599108282
+    second: Hazards_Act2_Act3_6
+  - first:
+      213: 2194705876469232213
+    second: Hazards_Act2_Act3_7
+  - first:
+      213: -47390844048987862
+    second: Hazards_Act2_Act3_8
+  - first:
+      213: 1198433084354585677
+    second: Hazards_Act2_Act3_9
+  - first:
+      213: -7029998380068120289
+    second: Hazards_Act2_Act3_10
+  - first:
+      213: 6219259511753562648
+    second: Hazards_Act2_Act3_11
+  - first:
+      213: -8845824658095837131
+    second: Hazards_Act2_Act3_12
+  - first:
+      213: 4078533394102611051
+    second: Hazards_Act2_Act3_13
+  - first:
+      213: 2672698986116502359
+    second: Hazards_Act2_Act3_14
+  - first:
+      213: 753061120039554522
+    second: Hazards_Act2_Act3_15
+  - first:
+      213: 6758991935686315485
+    second: Hazards_Act2_Act3_16
+  - first:
+      213: -3570427469038438512
+    second: Hazards_Act2_Act3_17
+  - first:
+      213: -5451005632969432514
+    second: Hazards_Act2_Act3_18
+  - first:
+      213: 2180781789870171190
+    second: Hazards_Act2_Act3_19
+  - first:
+      213: 4270054517956963566
+    second: Hazards_Act2_Act3_20
+  - first:
+      213: 3310258586727841307
+    second: Hazards_Act2_Act3_21
+  - first:
+      213: 4352329852612244185
+    second: Hazards_Act2_Act3_22
+  - first:
+      213: -952191549039537865
+    second: Hazards_Act2_Act3_23
+  - first:
+      213: -2940408151354983228
+    second: Hazards_Act2_Act3_24
+  - first:
+      213: 4083343274590009966
+    second: Hazards_Act2_Act3_25
+  - first:
+      213: 8568211544123359142
+    second: Hazards_Act2_Act3_26
+  - first:
+      213: 3768991312213418073
+    second: Hazards_Act2_Act3_27
+  - first:
+      213: 6923914086897558435
+    second: Hazards_Act2_Act3_28
+  - first:
+      213: 5243865271330399604
+    second: Hazards_Act2_Act3_29
+  - first:
+      213: 2972282315919110679
+    second: Hazards_Act2_Act3_30
+  - first:
+      213: -3927635707111525922
+    second: Hazards_Act2_Act3_31
+  - first:
+      213: -6282409139301357126
+    second: Hazards_Act2_Act3_32
+  - first:
+      213: 8261803522801806723
+    second: Hazards_Act2_Act3_33
+  - first:
+      213: 3854391114121667700
+    second: Hazards_Act2_Act3_34
+  - first:
+      213: -8108969800295841708
+    second: Hazards_Act2_Act3_35
+  - first:
+      213: 6530065547261147277
+    second: Hazards_Act2_Act3_36
+  - first:
+      213: 6170825205987859199
+    second: Hazards_Act2_Act3_37
+  - first:
+      213: -859347474260663304
+    second: Hazards_Act2_Act3_38
+  - first:
+      213: -2280755009632563679
+    second: Hazards_Act2_Act3_39
+  - first:
+      213: -5608069710623437557
+    second: Hazards_Act2_Act3_40
+  - first:
+      213: 91534255225017289
+    second: Hazards_Act2_Act3_41
+  - first:
+      213: -8643277065078893606
+    second: Hazards_Act2_Act3_42
+  - first:
+      213: -5025935845092631507
+    second: Hazards_Act2_Act3_43
+  - first:
+      213: -6157430903087385516
+    second: Hazards_Act2_Act3_44
+  - first:
+      213: 4718356929051791661
+    second: Hazards_Act2_Act3_45
+  - first:
+      213: 1205905687536658521
+    second: Hazards_Act2_Act3_46
+  - first:
+      213: -5907455737175142944
+    second: Hazards_Act2_Act3_47
+  - first:
+      213: 2663997765007101216
+    second: Hazards_Act2_Act3_48
+  - first:
+      213: 3693648465932608479
+    second: Hazards_Act2_Act3_49
+  - first:
+      213: -731798577019443979
+    second: Hazards_Act2_Act3_50
+  - first:
+      213: 5934771638285504191
+    second: Hazards_Act2_Act3_51
+  - first:
+      213: -772262433297781584
+    second: Hazards_Act2_Act3_52
+  - first:
+      213: 1477350339459941052
+    second: Hazards_Act2_Act3_53
+  - first:
+      213: -7479235327583453445
+    second: Hazards_Act2_Act3_54
+  - first:
+      213: 529857313090935632
+    second: Hazards_Act2_Act3_55
+  - first:
+      213: 8279281200208449723
+    second: Hazards_Act2_Act3_56
+  - first:
+      213: 8872896186610579933
+    second: Hazards_Act2_Act3_57
+  - first:
+      213: 7890583141537785426
+    second: Hazards_Act2_Act3_58
+  - first:
+      213: -5704660738750720689
+    second: Hazards_Act2_Act3_59
+  - first:
+      213: -3151205236397675403
+    second: Hazards_Act2_Act3_60
+  - first:
+      213: -3364793395084322387
+    second: Hazards_Act2_Act3_61
+  - first:
+      213: -5288723340415534622
+    second: Hazards_Act2_Act3_62
+  - first:
+      213: 8635908294964128852
+    second: Hazards_Act2_Act3_63
+  - first:
+      213: 1322009644019690795
+    second: Hazards_Act2_Act3_64
+  - first:
+      213: -1064934879692574626
+    second: Hazards_Act2_Act3_65
+  - first:
+      213: 3355710237352879392
+    second: Hazards_Act2_Act3_66
+  - first:
+      213: -402816422163885394
+    second: Hazards_Act2_Act3_67
+  - first:
+      213: -4555878477030265079
+    second: Hazards_Act2_Act3_68
+  - first:
+      213: -7020086332081095496
+    second: Hazards_Act2_Act3_69
+  - first:
+      213: -4603503135393285875
+    second: Hazards_Act2_Act3_70
+  - first:
+      213: 9114492473300400899
+    second: Hazards_Act2_Act3_71
+  - first:
+      213: 2453223854962269904
+    second: Hazards_Act2_Act3_72
+  - first:
+      213: -1402732501464390479
+    second: Hazards_Act2_Act3_73
+  - first:
+      213: -7511208098886153297
+    second: Hazards_Act2_Act3_74
+  - first:
+      213: 4334744471303088491
+    second: Hazards_Act2_Act3_75
+  - first:
+      213: 7384347083447100669
+    second: Hazards_Act2_Act3_76
+  - first:
+      213: 5783915022202294618
+    second: Hazards_Act2_Act3_77
+  - first:
+      213: 6657088564490451527
+    second: Hazards_Act2_Act3_78
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 220
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hazard_R0_0
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1186
+        width: 594
+        height: 260
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ed7fe3705628524fb49bb07c70be638
+      internalID: -568212219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hazard_R0_1
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 1186
+        width: 594
+        height: 260
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03aa7e4f342e8de438f9d09deaf28222
+      internalID: -1070032854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hazard_R0_2
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1186
+        width: 596
+        height: 260
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 372e6df944e44874c87f8c28a6434fc9
+      internalID: 1324994901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hazard_R0_3
+      rect:
+        serializedVersion: 2
+        x: 2076
+        y: 1186
+        width: 594
+        height: 260
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b128d5002016c104eb668cb09919af8e
+      internalID: 1740970306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hazard_R1_0
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 772
+        width: 350
+        height: 356
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58bb87ac66b30e845a83a18d601afebe
+      internalID: -130788544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hazard_R1_1
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 772
+        width: 434
+        height: 356
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60ed771d5dab04f40967c05b4a54df78
+      internalID: 2123573671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hazard_R1_2
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 772
+        width: 340
+        height: 356
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 458139047c0cadb45b6c3cc3fc8b82fc
+      internalID: -1578313307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hazard_R1_3
+      rect:
+        serializedVersion: 2
+        x: 2202
+        y: 772
+        width: 340
+        height: 356
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2981211ae02485044ae809baea773535
+      internalID: -1544356258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hazard_R2_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 420
+        width: 376
+        height: 336
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fac613af91bf634b94318d0ffee1846
+      internalID: 1758980541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hazard_R2_1
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 420
+        width: 378
+        height: 336
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28d6388cbe697b1439b76ff9a8ffe0d9
+      internalID: -439453092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hazard_R2_2
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 420
+        width: 376
+        height: 336
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aae7af4b3c51ace428d480ce4386e7b4
+      internalID: -349630057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hazard_R2_3
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 420
+        width: 378
+        height: 336
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d60b205abd68204b983e9524b8acfbb
+      internalID: 1870550356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hazard_R2_4
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 420
+        width: 378
+        height: 336
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9031d3c58708dac4eb56ea10c73e27f4
+      internalID: -516099625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hazard_R2_5
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 420
+        width: 378
+        height: 336
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22d029e896952344cb672cf5f24cb223
+      internalID: -1419131744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hazard_R3_0
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 24
+        width: 594
+        height: 296
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b667fea8ffe4c24cb8116c769f6804b
+      internalID: -489393457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hazard_R3_1
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 24
+        width: 594
+        height: 296
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fb74d6052b9d6941906df35d05a4b72
+      internalID: -556093550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hazard_R3_2
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 24
+        width: 596
+        height: 296
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b980d755fdae3684eafc7101577ec1d8
+      internalID: -1365852893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hazard_R3_3
+      rect:
+        serializedVersion: 2
+        x: 2076
+        y: 24
+        width: 594
+        height: 296
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c14650b60130744da42a0ebc77b3e8a
+      internalID: -891305661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ec0cd81c28d249949aaabfee5d2eee65
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hazard_R0_0: -568212219
+      Hazard_R0_1: -1070032854
+      Hazard_R0_2: 1324994901
+      Hazard_R0_3: 1740970306
+      Hazard_R1_0: -130788544
+      Hazard_R1_1: 2123573671
+      Hazard_R1_2: -1578313307
+      Hazard_R1_3: -1544356258
+      Hazard_R2_0: 1758980541
+      Hazard_R2_1: -439453092
+      Hazard_R2_2: -349630057
+      Hazard_R2_3: 1870550356
+      Hazard_R2_4: -516099625
+      Hazard_R2_5: -1419131744
+      Hazard_R3_0: -489393457
+      Hazard_R3_1: -556093550
+      Hazard_R3_2: -1365852893
+      Hazard_R3_3: -891305661
+      Hazards_Act2_Act3_0: -3450399027878827331
+      Hazards_Act2_Act3_1: -2547539845821063088
+      Hazards_Act2_Act3_10: -7029998380068120289
+      Hazards_Act2_Act3_11: 6219259511753562648
+      Hazards_Act2_Act3_12: -8845824658095837131
+      Hazards_Act2_Act3_13: 4078533394102611051
+      Hazards_Act2_Act3_14: 2672698986116502359
+      Hazards_Act2_Act3_15: 753061120039554522
+      Hazards_Act2_Act3_16: 6758991935686315485
+      Hazards_Act2_Act3_17: -3570427469038438512
+      Hazards_Act2_Act3_18: -5451005632969432514
+      Hazards_Act2_Act3_19: 2180781789870171190
+      Hazards_Act2_Act3_2: 8832018406437601959
+      Hazards_Act2_Act3_20: 4270054517956963566
+      Hazards_Act2_Act3_21: 3310258586727841307
+      Hazards_Act2_Act3_22: 4352329852612244185
+      Hazards_Act2_Act3_23: -952191549039537865
+      Hazards_Act2_Act3_24: -2940408151354983228
+      Hazards_Act2_Act3_25: 4083343274590009966
+      Hazards_Act2_Act3_26: 8568211544123359142
+      Hazards_Act2_Act3_27: 3768991312213418073
+      Hazards_Act2_Act3_28: 6923914086897558435
+      Hazards_Act2_Act3_29: 5243865271330399604
+      Hazards_Act2_Act3_3: 5348228128149253585
+      Hazards_Act2_Act3_30: 2972282315919110679
+      Hazards_Act2_Act3_31: -3927635707111525922
+      Hazards_Act2_Act3_32: -6282409139301357126
+      Hazards_Act2_Act3_33: 8261803522801806723
+      Hazards_Act2_Act3_34: 3854391114121667700
+      Hazards_Act2_Act3_35: -8108969800295841708
+      Hazards_Act2_Act3_36: 6530065547261147277
+      Hazards_Act2_Act3_37: 6170825205987859199
+      Hazards_Act2_Act3_38: -859347474260663304
+      Hazards_Act2_Act3_39: -2280755009632563679
+      Hazards_Act2_Act3_4: 7863149208447186261
+      Hazards_Act2_Act3_40: -5608069710623437557
+      Hazards_Act2_Act3_41: 91534255225017289
+      Hazards_Act2_Act3_42: -8643277065078893606
+      Hazards_Act2_Act3_43: -5025935845092631507
+      Hazards_Act2_Act3_44: -6157430903087385516
+      Hazards_Act2_Act3_45: 4718356929051791661
+      Hazards_Act2_Act3_46: 1205905687536658521
+      Hazards_Act2_Act3_47: -5907455737175142944
+      Hazards_Act2_Act3_48: 2663997765007101216
+      Hazards_Act2_Act3_49: 3693648465932608479
+      Hazards_Act2_Act3_5: -7556328896491357640
+      Hazards_Act2_Act3_50: -731798577019443979
+      Hazards_Act2_Act3_51: 5934771638285504191
+      Hazards_Act2_Act3_52: -772262433297781584
+      Hazards_Act2_Act3_53: 1477350339459941052
+      Hazards_Act2_Act3_54: -7479235327583453445
+      Hazards_Act2_Act3_55: 529857313090935632
+      Hazards_Act2_Act3_56: 8279281200208449723
+      Hazards_Act2_Act3_57: 8872896186610579933
+      Hazards_Act2_Act3_58: 7890583141537785426
+      Hazards_Act2_Act3_59: -5704660738750720689
+      Hazards_Act2_Act3_6: 7152464822599108282
+      Hazards_Act2_Act3_60: -3151205236397675403
+      Hazards_Act2_Act3_61: -3364793395084322387
+      Hazards_Act2_Act3_62: -5288723340415534622
+      Hazards_Act2_Act3_63: 8635908294964128852
+      Hazards_Act2_Act3_64: 1322009644019690795
+      Hazards_Act2_Act3_65: -1064934879692574626
+      Hazards_Act2_Act3_66: 3355710237352879392
+      Hazards_Act2_Act3_67: -402816422163885394
+      Hazards_Act2_Act3_68: -4555878477030265079
+      Hazards_Act2_Act3_69: -7020086332081095496
+      Hazards_Act2_Act3_7: 2194705876469232213
+      Hazards_Act2_Act3_70: -4603503135393285875
+      Hazards_Act2_Act3_71: 9114492473300400899
+      Hazards_Act2_Act3_72: 2453223854962269904
+      Hazards_Act2_Act3_73: -1402732501464390479
+      Hazards_Act2_Act3_74: -7511208098886153297
+      Hazards_Act2_Act3_75: 4334744471303088491
+      Hazards_Act2_Act3_76: 7384347083447100669
+      Hazards_Act2_Act3_77: 5783915022202294618
+      Hazards_Act2_Act3_78: 6657088564490451527
+      Hazards_Act2_Act3_8: -47390844048987862
+      Hazards_Act2_Act3_9: 1198433084354585677
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

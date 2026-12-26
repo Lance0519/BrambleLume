@@ -54,7 +54,7 @@ MonoBehaviour:
   m_Light2DProvider:
     rid: -2
   m_SelectionSources:
-    rid: 5473377169783128414
+    rid: 7608263495405535354
   m_FalloffIntensity: 0.4
   m_Color: {r: 1, g: 0.85, b: 0.42, a: 1}
   m_Intensity: 0.85
@@ -100,7 +100,7 @@ MonoBehaviour:
     RefIds:
     - rid: -2
       type: {class: , ns: , asm: }
-    - rid: 5473377169783128414
+    - rid: 7608263495405535354
       type: {class: Light2DProviderSources, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data:
         m_SelectedHashCode: 3
@@ -13083,7 +13083,7 @@ MonoBehaviour:
   promptText: {fileID: 442830957417090281}
   lanternLitClip: {fileID: 0}
   missingTorchClip: {fileID: 0}
-  completionDelay: 0.85
+  completionDelay: 1.65
 --- !u!1 &4762159377262272523
 GameObject:
   m_ObjectHideFlags: 0
@@ -15667,7 +15667,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0.45, y: 3.2}
-  m_SizeDelta: {x: 5.5, y: 1.5}
+  m_SizeDelta: {x: 7.5, y: 1.8}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!23 &8034060171746706381
 MeshRenderer:
@@ -15694,7 +15694,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -7342461025632461824, guid: 11e567195b0b2a47920ad009088f9381, type: 2}
+  - {fileID: 0}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -15715,7 +15715,7 @@ MeshRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 12
   m_SortingLayer: 12
-  m_SortingOrder: 25
+  m_SortingOrder: 28
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &442830957417090281
@@ -15738,17 +15738,17 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: TAP LIGHT
+  m_text: TAP LIGHT TO IGNITE
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 11e567195b0b2a47920ad009088f9381, type: 2}
-  m_sharedMaterial: {fileID: -7342461025632461824, guid: 11e567195b0b2a47920ad009088f9381, type: 2}
+  m_sharedMaterial: {fileID: 0}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontColor: {r: 1, g: 0.9, b: 0.35, a: 1}
+  m_fontColor: {r: 1, g: 0.95, b: 0.48, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -15765,13 +15765,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 3.2
-  m_fontSizeBase: 3.2
+  m_fontSize: 3.8
+  m_fontSizeBase: 3.8
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 0
   m_fontSizeMax: 0
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535

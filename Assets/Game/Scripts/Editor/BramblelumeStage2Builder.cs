@@ -413,7 +413,7 @@ namespace Bramblelume.Editor
             cam.nearClipPlane = 0.3f;
             cam.farClipPlane = 100f;
             cam.clearFlags = CameraClearFlags.SolidColor;
-            cam.backgroundColor = new Color(0.35f, 0.55f, 0.65f);
+            cam.backgroundColor = BramblelumeBackgroundHelper.SkyTopColor;
             cameraRig.AddComponent<AudioListener>();
             cameraRig.transform.position = new Vector3(playerStart.transform.position.x, playerStart.transform.position.y + 1.2f, -10f);
 
@@ -618,43 +618,7 @@ namespace Bramblelume.Editor
 
         private static void CreateParallaxBackgrounds(GameObject parent, int totalWidth = 168)
         {
-            Sprite bg1 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background1.png"); // Sky
-            Sprite bg2 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background2.png"); // Far Mountains
-            Sprite bg3 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background3.png"); // Mid Trees
-            Sprite bg4 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background4.png"); // Near Trees
-            Sprite bg5 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background5.png"); // Foreground Canopy
-
-            var layers = new (string name, Sprite sprite, string sortingLayer, int order, float yOffset)[]
-            {
-                ("Layer_01_Sky", bg1, "BackgroundFar", 0, 11.0f),
-                ("Layer_02_FarMountains", bg2, "BackgroundFar", 1, 10.5f),
-                ("Layer_03_MidTrees", bg3, "BackgroundMid", 0, 10.0f),
-                ("Layer_04_NearTrees", bg4, "BackgroundNear", 0, 9.5f),
-                ("Layer_05_ForegroundCanopy", bg5, "BackgroundNear", 1, 9.5f)
-            };
-
-            foreach (var layer in layers)
-            {
-                if (layer.sprite == null) continue;
-
-                GameObject layerObj = new GameObject(layer.name);
-                layerObj.transform.SetParent(parent.transform);
-
-                int startSeg = -1;
-                int endSeg = Mathf.CeilToInt((totalWidth + 40f) / 40f);
-                for (int i = startSeg; i <= endSeg; i++)
-                {
-                    float posX = (i * 40f) + 20f;
-                    GameObject segment = new GameObject($"{layer.name}_Seg_{i + 1}");
-                    segment.transform.SetParent(layerObj.transform);
-                    segment.transform.position = new Vector3(posX, layer.yOffset, 5f);
-
-                    SpriteRenderer sr = segment.AddComponent<SpriteRenderer>();
-                    sr.sprite = layer.sprite;
-                    sr.sortingLayerName = layer.sortingLayer;
-                    sr.sortingOrder = layer.order;
-                }
-            }
+            BramblelumeBackgroundHelper.BuildStageBackgrounds(parent, totalWidth, baseY: 9.0f, tintOverride: Color.white);
         }
 
         private static void CreateDecor(GameObject parent)
@@ -692,7 +656,7 @@ namespace Bramblelume.Editor
             PlaceProp(parent, tree2Prefab, "Tree_06", new Vector3(78f, 3f, 0f));
             PlaceProp(parent, tree1Prefab, "Tree_07", new Vector3(92f, 3f, 0f));
             PlaceProp(parent, tree2Prefab, "Tree_08", new Vector3(118f, 3f, 0f));
-            PlaceProp(parent, tree1Prefab, "Tree_09", new Vector3(120f, 3f, 0f)); // Clear of Floating Sky Shrine at x=138..151
+            PlaceProp(parent, tree1Prefab, "Tree_09", new Vector3(123f, 3f, 0f)); // Spaced from Tree_08 (x=118) and clear of Sky Shrine at x=145..159
             PlaceProp(parent, tree2Prefab, "Tree_10", new Vector3(160f, 5f, 0f)); // Sanctuary terrace Y=5
 
             // Bushes
@@ -1008,7 +972,7 @@ namespace Bramblelume.Editor
                 tipsProp.arraySize = 4;
                 tipsProp.GetArrayElementAtIndex(0).stringValue = "Roll through swift goblin lunges using your invulnerability frames.";
                 tipsProp.GetArrayElementAtIndex(1).stringValue = "Find the golden key hidden past the spike corridor to unlock the treasure chest.";
-                tipsProp.GetArrayElementAtIndex(2).stringValue = "Drink glowing stamina potions or eat red apples to recover health and refill stamina orbs.";
+                tipsProp.GetArrayElementAtIndex(2).stringValue = "Drink glowing energy potions or eat red apples to recover hearts and refill all Energy.";
                 tipsProp.GetArrayElementAtIndex(3).stringValue = "Collect all 3 hidden gems and light the Lantern Post to achieve maximum stars.";
             }
 

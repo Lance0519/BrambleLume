@@ -102,6 +102,7 @@ namespace Bramblelume.Level
             {
                 case PickupType.Coin:
                     if (AudioManager.Instance != null) AudioManager.Instance.PlayCoinChime();
+                    Bramblelume.Save.SettingsManager.TriggerHaptic(Bramblelume.Save.HapticType.Pickup);
                     int coinAmount = value > 0 ? value : 1;
                     if (StageManager.Instance != null)
                     {
@@ -124,39 +125,69 @@ namespace Bramblelume.Level
 
                 case PickupType.Gem:
                     AudioManager.Instance?.PlayGemPickup();
+                    Bramblelume.Save.SettingsManager.TriggerHaptic(Bramblelume.Save.HapticType.Parry);
                     if (StageManager.Instance != null)
                     {
                         StageManager.Instance.CollectGem(gemIndex);
+                        Bramblelume.UI.DamageNumberPopup.SpawnPickupLabel(
+                            transform.position,
+                            $"GEM {StageManager.Instance.GemsCount}/3!",
+                            new Color(0.25f, 0.92f, 1f, 1f),
+                            emphasized: true);
                     }
                     else
                     {
                         StageManager sm = Object.FindAnyObjectByType<StageManager>();
                         sm?.CollectGem(gemIndex);
+                        Bramblelume.UI.DamageNumberPopup.SpawnPickupLabel(
+                            transform.position,
+                            "GEM FOUND!",
+                            new Color(0.25f, 0.92f, 1f, 1f),
+                            emphasized: true);
                     }
                     break;
 
                 case PickupType.Apple:
                     AudioManager.Instance?.PlayHeal();
+                    Bramblelume.Save.SettingsManager.TriggerHaptic(Bramblelume.Save.HapticType.Pickup);
                     var health = playerObj.GetComponent<PlayerHealth>();
                     health?.Heal(1);
+                    Bramblelume.UI.DamageNumberPopup.SpawnPickupLabel(
+                        transform.position,
+                        "+1 HEART",
+                        new Color(0.42f, 1f, 0.55f, 1f),
+                        emphasized: true);
                     break;
 
                 case PickupType.Potion:
                     AudioManager.Instance?.PlayHeal();
                     AudioManager.Instance?.PlayStaminaRestore();
+                    Bramblelume.Save.SettingsManager.TriggerHaptic(Bramblelume.Save.HapticType.Pickup);
                     var pHealth = playerObj.GetComponent<PlayerHealth>();
                     pHealth?.Heal(1);
                     var pStamina = playerObj.GetComponent<PlayerStamina>();
                     pStamina?.RefillOrbs();
+                    Bramblelume.UI.DamageNumberPopup.SpawnPickupLabel(
+                        transform.position,
+                        "+1 HEART & FULL ENERGY!",
+                        new Color(0.45f, 0.95f, 1f, 1f),
+                        emphasized: true);
                     break;
 
                 case PickupType.Orb:
                     AudioManager.Instance?.PlayStaminaRestore();
+                    Bramblelume.Save.SettingsManager.TriggerHaptic(Bramblelume.Save.HapticType.Pickup);
                     var stamina = playerObj.GetComponent<PlayerStamina>();
                     stamina?.RefundOrb(1);
+                    Bramblelume.UI.DamageNumberPopup.SpawnPickupLabel(
+                        transform.position,
+                        "+1 ENERGY",
+                        new Color(0.20f, 0.88f, 1f, 1f),
+                        emphasized: false);
                     break;
 
                 case PickupType.Key:
+                    Bramblelume.Save.SettingsManager.TriggerHaptic(Bramblelume.Save.HapticType.Parry);
                     if (StageManager.Instance != null)
                     {
                         StageManager.Instance.CollectKey();
@@ -166,9 +197,15 @@ namespace Bramblelume.Level
                         StageManager sm = Object.FindAnyObjectByType<StageManager>();
                         sm?.CollectKey();
                     }
+                    Bramblelume.UI.DamageNumberPopup.SpawnPickupLabel(
+                        transform.position,
+                        "CHEST KEY!",
+                        new Color(1f, 0.90f, 0.28f, 1f),
+                        emphasized: true);
                     break;
 
                 case PickupType.Torch:
+                    Bramblelume.Save.SettingsManager.TriggerHaptic(Bramblelume.Save.HapticType.Parry);
                     Vector3 originPos = hasCustomDropOrigin ? customDropOrigin : startPosition;
                     if (StageManager.Instance != null)
                     {
@@ -178,6 +215,11 @@ namespace Bramblelume.Level
                     {
                         Bramblelume.UI.HowToPlayController.Instance.CollectPracticeTorch(originPos);
                     }
+                    Bramblelume.UI.DamageNumberPopup.SpawnPickupLabel(
+                        transform.position,
+                        "TORCH! LIGHT LANTERN",
+                        new Color(1f, 0.82f, 0.24f, 1f),
+                        emphasized: true);
                     break;
             }
 

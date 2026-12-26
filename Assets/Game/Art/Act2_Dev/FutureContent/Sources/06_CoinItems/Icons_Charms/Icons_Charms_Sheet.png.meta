@@ -1,0 +1,301 @@
+fileFormatVersion: 2
+guid: 7217c93f1e4d76349a99e261b7e042ac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -949510675088872879
+    second: Icons_Charms_Sheet_0
+  - first:
+      213: 8685142143266459583
+    second: Icons_Charms_Sheet_1
+  - first:
+      213: -5989300340514054191
+    second: Icons_Charms_Sheet_2
+  - first:
+      213: 5013155621085666667
+    second: Icons_Charms_Sheet_3
+  - first:
+      213: 2952646947337902036
+    second: Icons_Charms_Sheet_4
+  - first:
+      213: -2879891946958975402
+    second: Icons_Charms_Sheet_5
+  - first:
+      213: -8298190887871598474
+    second: Icons_Charms_Sheet_6
+  - first:
+      213: -2756406752185960117
+    second: Icons_Charms_Sheet_7
+  - first:
+      213: 7758339737883334509
+    second: Icons_Charms_Sheet_8
+  - first:
+      213: 8147384386655833163
+    second: Icons_Charms_Sheet_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 650
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Item_VanguardCrest
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 108
+        width: 702
+        height: 678
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5aa9a7d0459885479497e7baef03678
+      internalID: -1435563936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item_WindstepFeather
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 108
+        width: 592
+        height: 678
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d25584b354af3c47aeb9b5ddb7c2fe1
+      internalID: -1924254083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item_GildedMagnet
+      rect:
+        serializedVersion: 2
+        x: 2860
+        y: 108
+        width: 552
+        height: 678
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2039d61fb9362e940b4cde8aeda466c1
+      internalID: 319525063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item_UndyingEmber
+      rect:
+        serializedVersion: 2
+        x: 3830
+        y: 108
+        width: 404
+        height: 678
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34527c4268a952848bc2c7bd6f4448bf
+      internalID: -1775566169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item_WhetstoneSigil
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 108
+        width: 528
+        height: 678
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52ef8f8b3f193c04d87f93d49b9353f9
+      internalID: -344051582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 567862e343e3baf4fbb6e4a96a55514b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Icon_0_4: -106008723
+      Icons_Charms_Sheet_0: -949510675088872879
+      Icons_Charms_Sheet_1: 8685142143266459583
+      Icons_Charms_Sheet_2: -5989300340514054191
+      Icons_Charms_Sheet_3: 5013155621085666667
+      Icons_Charms_Sheet_4: 2952646947337902036
+      Icons_Charms_Sheet_5: -2879891946958975402
+      Icons_Charms_Sheet_6: -8298190887871598474
+      Icons_Charms_Sheet_7: -2756406752185960117
+      Icons_Charms_Sheet_8: 7758339737883334509
+      Icons_Charms_Sheet_9: 8147384386655833163
+      Item_GildedMagnet: 319525063
+      Item_UndyingEmber: -1775566169
+      Item_VanguardCrest: -1435563936
+      Item_WhetstoneSigil: -344051582
+      Item_WindstepFeather: -1924254083
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

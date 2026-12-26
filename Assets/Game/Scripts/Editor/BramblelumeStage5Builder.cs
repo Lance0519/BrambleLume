@@ -291,7 +291,7 @@ namespace Bramblelume.Editor
             tmp.color = new Color(1.0f, 0.92f, 0.55f, 1f);
             tmp.sortingLayerID = SortingLayer.NameToID("UI");
             tmp.sortingOrder = 10;
-            TMP_FontAsset pixelFont = AssetDatabase.LoadAssetAtPath<TMP_FontAsset>("Assets/Game/Fonts/PixelifySans-VariableFont_wght SDF.asset");
+            TMP_FontAsset pixelFont = BramblelumeUITheme.LoadHearthFont();
             if (pixelFont != null) tmp.font = pixelFont;
             promptGO.SetActive(false);
 
@@ -711,7 +711,7 @@ namespace Bramblelume.Editor
             cam.orthographic = true;
             cam.orthographicSize = 4.5f; // Standard framing matching Concept 3.4 & Stages 1-4
             cam.clearFlags = CameraClearFlags.SolidColor;
-            cam.backgroundColor = new Color(0.35f, 0.55f, 0.65f, 1f); // Consistent luminous ambient sky color
+            cam.backgroundColor = BramblelumeBackgroundHelper.SkyTopColor; // Seamless sky color matching upper background
             camRig.AddComponent<AudioListener>();
 
             CameraFollow cf = camRig.AddComponent<CameraFollow>();
@@ -818,6 +818,11 @@ namespace Bramblelume.Editor
                 soCd.ApplyModifiedProperties();
                 PrefabUtility.RecordPrefabInstancePropertyModifications(cd);
             }
+
+            if (instance.GetComponent<EnemyKingSlimeBoss>() == null)
+            {
+                Undo.AddComponent<EnemyKingSlimeBoss>(instance);
+            }
         }
 
         private static void ApplyRoyalKingSlimeVisuals(GameObject kingSlime)
@@ -826,10 +831,14 @@ namespace Bramblelume.Editor
 
             Transform visualTr = kingSlime.transform.Find("Visual") ?? kingSlime.transform;
             SpriteRenderer bodySr = visualTr.GetComponent<SpriteRenderer>() ?? kingSlime.GetComponentInChildren<SpriteRenderer>();
-            if (bodySr != null)
+
+            // Prefer the integrated 36-frame 2D pixel-art Boss_slime.png sprite sheet first, falling back to Blender sheets
+            bool usingCustomBoss = BramblelumeBossSlimeTestSetup.ApplyBossSlimeVisualsToObject(kingSlime)
+                                   || BramblelumeKingSlimeBossSetup.ApplyCustomVisualsToBossObject(kingSlime);
+            if (!usingCustomBoss && bodySr != null)
             {
                 Undo.RecordObject(bodySr, "Tint King Slime Royal Sapphire");
-                // Distinct regal sapphire-royal body tint so King Slime stands apart from normal green Slimes
+                // Fallback regal sapphire-royal body tint if custom sprite sheets are removed
                 bodySr.color = new Color(0.45f, 0.72f, 1.0f, 1.0f);
                 bodySr.sortingOrder = 3;
                 PrefabUtility.RecordPrefabInstancePropertyModifications(bodySr);
@@ -861,9 +870,9 @@ namespace Bramblelume.Editor
                     Undo.RegisterCreatedObjectUndo(auraGO, "Create King Slime Royal Aura");
                 }
                 auraGO.transform.SetParent(visualTr, false);
-                auraGO.transform.localPosition = new Vector3(0f, 0.01f, 0.02f);
+                auraGO.transform.localPosition = new Vector3(0f, usingCustomBoss ? 0.16f : 0.01f, 0.02f);
                 auraGO.transform.localRotation = Quaternion.identity;
-                auraGO.transform.localScale = new Vector3(0.56f, 0.42f, 1f);
+                auraGO.transform.localScale = usingCustomBoss ? new Vector3(0.68f, 0.54f, 1f) : new Vector3(0.56f, 0.42f, 1f);
 
                 SpriteRenderer auraSr = auraGO.GetComponent<SpriteRenderer>();
                 if (auraSr == null) auraSr = Undo.AddComponent<SpriteRenderer>(auraGO);
@@ -971,36 +980,16 @@ namespace Bramblelume.Editor
             if (rewardApple != null) soAb.FindProperty("rewardApplePrefab").objectReferenceValue = rewardApple;
             if (rewardGem != null) soAb.FindProperty("rewardGemPrefab").objectReferenceValue = rewardGem;
             soAb.ApplyModifiedProperties();
+
+            // Apply real crimson stone/brick gate visuals, pulsing seal aura, solid ceiling cap, and full interior trigger
+            BramblelumeChamberBarrierSetup.UpgradeSingleChamber(arenaBarrier, isBossTheme: true, groundLayer: groundLayer);
         }
 
         private static GameObject CreateBarrierPillar(string name, Vector3 position, int groundLayer)
         {
             GameObject pillar = new GameObject(name);
             pillar.transform.position = position;
-            pillar.layer = groundLayer;
-
-            BoxCollider2D col = pillar.AddComponent<BoxCollider2D>();
-            col.size = new Vector2(1.5f, 10f);
-            col.offset = new Vector2(0f, 5f);
-
-            // Visual barrier indicator (mystical stone column tinted dark crimson / violet)
-            Sprite rockSprite = AssetDatabase.LoadAssetAtPath<Sprite>("Assets/2D Pixel Art Platformer Biome - American Forest/Decor/Stone1.png");
-            if (rockSprite == null)
-            {
-                rockSprite = AssetDatabase.LoadAssetAtPath<Sprite>("Assets/BigManJD/Platformer Tileset - Pixelart Grasslands/Tilemap/TileGround4.png");
-            }
-
-            GameObject visual = new GameObject("Visual");
-            visual.transform.SetParent(pillar.transform);
-            visual.transform.localPosition = new Vector3(0f, 5f, 0f);
-            SpriteRenderer sr = visual.AddComponent<SpriteRenderer>();
-            sr.sprite = rockSprite;
-            sr.drawMode = SpriteDrawMode.Tiled;
-            sr.size = new Vector2(1.5f, 10f);
-            sr.color = new Color(0.7f, 0.2f, 0.35f, 0.95f); // Ominous sealed crimson barrier
-            sr.sortingLayerName = "Decor";
-            sr.sortingOrder = 5;
-
+            BramblelumeChamberBarrierSetup.ConfigureBarrierPillar(pillar, width: 1.5f, height: 14.0f, isBossTheme: true, groundLayer: groundLayer);
             pillar.SetActive(false); // Inactive until chamber trigger is entered
             return pillar;
         }
@@ -1203,56 +1192,7 @@ namespace Bramblelume.Editor
 
         private static void CreateParallaxBackgrounds(GameObject parent, int totalWidth = 210)
         {
-            Sprite bg1 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background1.png"); // Sky / Depth
-            Sprite bg2 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background2.png"); // Far Mountains / Cave silhouette
-            Sprite bg3 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background3.png"); // Mid Stems / Roots
-            Sprite bg4 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background4.png"); // Near Cavern Rock
-            Sprite bg5 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background5.png"); // Foreground Vault
-
-            var layers = new (string name, Sprite sprite, string sortingLayer, int order, float yOffset, Color tint)[]
-            {
-                ("Layer_01_Sky", bg1, "BackgroundFar", 0, 9.0f, Color.white),
-                ("Layer_02_FarMountains", bg2, "BackgroundFar", 1, 8.5f, Color.white),
-                ("Layer_03_MidRoots", bg3, "BackgroundMid", 0, 8.0f, Color.white),
-                ("Layer_04_NearStones", bg4, "BackgroundNear", 0, 7.5f, Color.white),
-                ("Layer_05_ForegroundCanopy", bg5, "BackgroundNear", 1, 7.5f, Color.white)
-            };
-
-            foreach (var layer in layers)
-            {
-                if (layer.sprite == null) continue;
-
-                GameObject layerObj = new GameObject(layer.name);
-                layerObj.transform.SetParent(parent.transform);
-
-                // Generous bounds: covers X from -80 to 290, far exceeding stage bounds
-                int startSeg = -2;
-                int endSeg = Mathf.CeilToInt((totalWidth + 80f) / 40f) + 2;
-                for (int i = startSeg; i <= endSeg; i++)
-                {
-                    float posX = (i * 40f) + 20f;
-
-                    // Upper main segment (covers Y = -2.25 to +20.25)
-                    GameObject segUpper = new GameObject($"{layer.name}_Seg_{i + 1}");
-                    segUpper.transform.SetParent(layerObj.transform);
-                    segUpper.transform.position = new Vector3(posX, layer.yOffset, 5f);
-                    SpriteRenderer srUpper = segUpper.AddComponent<SpriteRenderer>();
-                    srUpper.sprite = layer.sprite;
-                    srUpper.sortingLayerName = layer.sortingLayer;
-                    srUpper.sortingOrder = layer.order;
-                    srUpper.color = layer.tint;
-
-                    // Subterranean lower segment (covers Y = -23.25 to -0.75, eliminating pit & chasm void)
-                    GameObject segLower = new GameObject($"{layer.name}_Deep_{i + 1}");
-                    segLower.transform.SetParent(layerObj.transform);
-                    segLower.transform.position = new Vector3(posX, layer.yOffset - 21.0f, 5f);
-                    SpriteRenderer srLower = segLower.AddComponent<SpriteRenderer>();
-                    srLower.sprite = layer.sprite;
-                    srLower.sortingLayerName = layer.sortingLayer;
-                    srLower.sortingOrder = layer.order;
-                    srLower.color = layer.tint;
-                }
-            }
+            BramblelumeBackgroundHelper.BuildStageBackgrounds(parent, totalWidth, baseY: 9.0f, tintOverride: Color.white);
         }
 
         private static void CreateDecor(GameObject parent)

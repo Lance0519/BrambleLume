@@ -1,0 +1,1128 @@
+fileFormatVersion: 2
+guid: 4300c0b04dcf436468aaf5d85822e147
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6708671527810851045
+    second: Mob_AshboundKnight_0
+  - first:
+      213: -3896001753822222767
+    second: Mob_AshboundKnight_1
+  - first:
+      213: 3315731878401282531
+    second: Mob_AshboundKnight_2
+  - first:
+      213: -231042960105355401
+    second: Mob_AshboundKnight_3
+  - first:
+      213: -3047398141909227367
+    second: Mob_AshboundKnight_4
+  - first:
+      213: -6797593882163771462
+    second: Mob_AshboundKnight_5
+  - first:
+      213: 5245112895882650188
+    second: Mob_AshboundKnight_6
+  - first:
+      213: 1615715104212204605
+    second: Mob_AshboundKnight_7
+  - first:
+      213: -2638069070272243425
+    second: Mob_AshboundKnight_8
+  - first:
+      213: 883000641769876907
+    second: Mob_AshboundKnight_9
+  - first:
+      213: -6399847270706077919
+    second: Mob_AshboundKnight_10
+  - first:
+      213: -7448466280171029446
+    second: Mob_AshboundKnight_11
+  - first:
+      213: 4142649417253425210
+    second: Mob_AshboundKnight_12
+  - first:
+      213: 6850472906728908555
+    second: Mob_AshboundKnight_13
+  - first:
+      213: -7996637770455394813
+    second: Mob_AshboundKnight_14
+  - first:
+      213: -939674845381969302
+    second: Mob_AshboundKnight_15
+  - first:
+      213: 2722580128278364818
+    second: Mob_AshboundKnight_16
+  - first:
+      213: 8205901265792245639
+    second: Mob_AshboundKnight_17
+  - first:
+      213: 5147717494381636836
+    second: Mob_AshboundKnight_18
+  - first:
+      213: -7302811598689192236
+    second: Mob_AshboundKnight_19
+  - first:
+      213: 5596411598288793930
+    second: Mob_AshboundKnight_20
+  - first:
+      213: 1312844801667653250
+    second: Mob_AshboundKnight_21
+  - first:
+      213: -5068686233576423749
+    second: Mob_AshboundKnight_22
+  - first:
+      213: 4730207615894418104
+    second: Mob_AshboundKnight_23
+  - first:
+      213: 7755891761655498999
+    second: Mob_AshboundKnight_24
+  - first:
+      213: 1468078476810261555
+    second: Mob_AshboundKnight_25
+  - first:
+      213: -5860702609065044328
+    second: Mob_AshboundKnight_26
+  - first:
+      213: -699828366576087919
+    second: Mob_AshboundKnight_27
+  - first:
+      213: -7667379288417944070
+    second: Mob_AshboundKnight_28
+  - first:
+      213: 2273128574348020073
+    second: Mob_AshboundKnight_29
+  - first:
+      213: -2323592317608769819
+    second: Mob_AshboundKnight_30
+  - first:
+      213: 2407944977137667264
+    second: Mob_AshboundKnight_31
+  - first:
+      213: -251708039379521658
+    second: Mob_AshboundKnight_32
+  - first:
+      213: -324010078025825340
+    second: Mob_AshboundKnight_33
+  - first:
+      213: -1167396484800744840
+    second: Mob_AshboundKnight_34
+  - first:
+      213: -6927727998100467918
+    second: Mob_AshboundKnight_35
+  - first:
+      213: 6811507329563053082
+    second: Mob_AshboundKnight_36
+  - first:
+      213: 8215421708395455069
+    second: Mob_AshboundKnight_37
+  - first:
+      213: 4245164061739801820
+    second: Mob_AshboundKnight_38
+  - first:
+      213: 3833746739731786924
+    second: Mob_AshboundKnight_39
+  - first:
+      213: -8990685416132171235
+    second: Mob_AshboundKnight_40
+  - first:
+      213: -7371924140537237309
+    second: Mob_AshboundKnight_41
+  - first:
+      213: -3101153913380183109
+    second: Mob_AshboundKnight_42
+  - first:
+      213: 7552946327058402979
+    second: Mob_AshboundKnight_43
+  - first:
+      213: 5367352172279667276
+    second: Mob_AshboundKnight_44
+  - first:
+      213: 5066673521340755457
+    second: Mob_AshboundKnight_45
+  - first:
+      213: 375662524254931741
+    second: Mob_AshboundKnight_46
+  - first:
+      213: 5103925708852995265
+    second: Mob_AshboundKnight_47
+  - first:
+      213: 4816944649309664090
+    second: Mob_AshboundKnight_48
+  - first:
+      213: 6021373521871247632
+    second: Mob_AshboundKnight_49
+  - first:
+      213: 7706534452986537900
+    second: Mob_AshboundKnight_50
+  - first:
+      213: -373940583792291894
+    second: Mob_AshboundKnight_51
+  - first:
+      213: 7053522157653276227
+    second: Mob_AshboundKnight_52
+  - first:
+      213: 1379507404138421398
+    second: Mob_AshboundKnight_53
+  - first:
+      213: 6934842921903307082
+    second: Mob_AshboundKnight_54
+  - first:
+      213: -7920701014323232712
+    second: Mob_AshboundKnight_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 240
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1464
+        width: 202
+        height: 258
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aff25330ad1b7c649bc4c48ce02ca40b
+      internalID: -867665997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1464
+        width: 202
+        height: 258
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07b39c2faf4c3df4493ea3189b08ed43
+      internalID: 1840745191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1464
+        width: 204
+        height: 258
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87d67967bf5077042be17dea75d2c5cc
+      internalID: 1068951014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1464
+        width: 204
+        height: 258
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53393e5aa24bcf84794968371a6ec49e
+      internalID: 77556489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Idle_4
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 1464
+        width: 202
+        height: 258
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55d3295ff9617264f88a5b2b19386480
+      internalID: 1200186932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Idle_5
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 1464
+        width: 202
+        height: 258
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8bd9a8de674f074487fefb7076f67b3
+      internalID: 1127845541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Walk_0
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1170
+        width: 194
+        height: 258
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01686487c5771ea4eb5ef4c2edca533f
+      internalID: -1223811356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Walk_1
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 1170
+        width: 188
+        height: 258
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60e509aadae00c14d9ddd5cf56f676e3
+      internalID: 1350955447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Walk_2
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 1170
+        width: 202
+        height: 258
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84865db3e02545840bdd95af170c78e5
+      internalID: -1801712841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Walk_3
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1170
+        width: 198
+        height: 258
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d760de19732a1df4e9e6bfd38ac4c6c4
+      internalID: 1180293696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Walk_4
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 1170
+        width: 192
+        height: 258
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17a94e69a55787f45bb763ecb58422e4
+      internalID: 989095405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Walk_5
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1170
+        width: 190
+        height: 258
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca2ada4730da62c4b99275fca81f3353
+      internalID: 2026027266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Shield_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 878
+        width: 200
+        height: 254
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f53b8eccd21931149a29a83edaa1712e
+      internalID: -1382200402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Shield_1
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 878
+        width: 200
+        height: 254
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 513ca9d60b94d9643870463fb9a15646
+      internalID: 2120218957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Shield_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 878
+        width: 204
+        height: 254
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 440cf9a5b26c162419cfa2c75c52676a
+      internalID: -1197651169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Shield_3
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 878
+        width: 198
+        height: 254
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8f8d2f1f2da9844682a23b721c70b9a
+      internalID: -900033350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 586
+        width: 218
+        height: 286
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae20465190ebc36429de047e7cf8ed1f
+      internalID: 2011467934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 586
+        width: 192
+        height: 286
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0caecf3a60985f43a9caefc55106b5e
+      internalID: 1052964843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 586
+        width: 278
+        height: 286
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 027fe06bc0bda7c48bf91b35d238174d
+      internalID: -788489447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 586
+        width: 534
+        height: 286
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b0bf8bbc701fcb46b0b5fe1dbcf3fb1
+      internalID: -936843026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 586
+        width: 284
+        height: 286
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0a3953871d22a14a9ccd338b24449fe
+      internalID: -1834074460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 586
+        width: 252
+        height: 286
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16b77e06563e5304288cb17dac28a338
+      internalID: -1507621336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Attack_6
+      rect:
+        serializedVersion: 2
+        x: 2090
+        y: 586
+        width: 202
+        height: 286
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4318df82a8cdd994283d966382aba0d4
+      internalID: -866051604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 292
+        width: 222
+        height: 264
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c66e83c55b5ed04ca19a03a33ca16b3
+      internalID: 1042749367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 292
+        width: 226
+        height: 264
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac9aeeff21a7ce843bb5df2d2028d1e5
+      internalID: -594855483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 292
+        width: 228
+        height: 264
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d859b08e5aa7b645bb34b8ea7c87588
+      internalID: -1812266303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 292
+        width: 226
+        height: 264
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8671d0df447d2341bad0efe8d9b6a55
+      internalID: 1292895121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Death_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 4
+        width: 212
+        height: 210
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7a5a76b0277f4c45b46356024aa33e4
+      internalID: 823727121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Death_1
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 4
+        width: 252
+        height: 210
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd42cf6a84be6cd4a83caa9485cfa331
+      internalID: -998518946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Death_2
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 4
+        width: 270
+        height: 210
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b87c5a7ea47c8be4096b90b338189b45
+      internalID: 948559838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Death_3
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 4
+        width: 276
+        height: 210
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ad977c8f24f1fe4ab78cedbded5c2f2
+      internalID: -937369534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Death_4
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 4
+        width: 276
+        height: 210
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4753653d41b1a474ab0d0b04a2d1d1bb
+      internalID: 730938408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_AshboundKnight_Death_5
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 4
+        width: 272
+        height: 210
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 573e8e2097dfc2a449da8f2a3a27b644
+      internalID: 519968879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ce5b2516db6aee349b8910d2bb7aa8a7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mob_AshboundKnight_0: -6708671527810851045
+      Mob_AshboundKnight_1: -3896001753822222767
+      Mob_AshboundKnight_10: -6399847270706077919
+      Mob_AshboundKnight_11: -7448466280171029446
+      Mob_AshboundKnight_12: 4142649417253425210
+      Mob_AshboundKnight_13: 6850472906728908555
+      Mob_AshboundKnight_14: -7996637770455394813
+      Mob_AshboundKnight_15: -939674845381969302
+      Mob_AshboundKnight_16: 2722580128278364818
+      Mob_AshboundKnight_17: 8205901265792245639
+      Mob_AshboundKnight_18: 5147717494381636836
+      Mob_AshboundKnight_19: -7302811598689192236
+      Mob_AshboundKnight_2: 3315731878401282531
+      Mob_AshboundKnight_20: 5596411598288793930
+      Mob_AshboundKnight_21: 1312844801667653250
+      Mob_AshboundKnight_22: -5068686233576423749
+      Mob_AshboundKnight_23: 4730207615894418104
+      Mob_AshboundKnight_24: 7755891761655498999
+      Mob_AshboundKnight_25: 1468078476810261555
+      Mob_AshboundKnight_26: -5860702609065044328
+      Mob_AshboundKnight_27: -699828366576087919
+      Mob_AshboundKnight_28: -7667379288417944070
+      Mob_AshboundKnight_29: 2273128574348020073
+      Mob_AshboundKnight_3: -231042960105355401
+      Mob_AshboundKnight_30: -2323592317608769819
+      Mob_AshboundKnight_31: 2407944977137667264
+      Mob_AshboundKnight_32: -251708039379521658
+      Mob_AshboundKnight_33: -324010078025825340
+      Mob_AshboundKnight_34: -1167396484800744840
+      Mob_AshboundKnight_35: -6927727998100467918
+      Mob_AshboundKnight_36: 6811507329563053082
+      Mob_AshboundKnight_37: 8215421708395455069
+      Mob_AshboundKnight_38: 4245164061739801820
+      Mob_AshboundKnight_39: 3833746739731786924
+      Mob_AshboundKnight_4: -3047398141909227367
+      Mob_AshboundKnight_40: -8990685416132171235
+      Mob_AshboundKnight_41: -7371924140537237309
+      Mob_AshboundKnight_42: -3101153913380183109
+      Mob_AshboundKnight_43: 7552946327058402979
+      Mob_AshboundKnight_44: 5367352172279667276
+      Mob_AshboundKnight_45: 5066673521340755457
+      Mob_AshboundKnight_46: 375662524254931741
+      Mob_AshboundKnight_47: 5103925708852995265
+      Mob_AshboundKnight_48: 4816944649309664090
+      Mob_AshboundKnight_49: 6021373521871247632
+      Mob_AshboundKnight_5: -6797593882163771462
+      Mob_AshboundKnight_50: 7706534452986537900
+      Mob_AshboundKnight_51: -373940583792291894
+      Mob_AshboundKnight_52: 7053522157653276227
+      Mob_AshboundKnight_53: 1379507404138421398
+      Mob_AshboundKnight_54: 6934842921903307082
+      Mob_AshboundKnight_55: -7920701014323232712
+      Mob_AshboundKnight_6: 5245112895882650188
+      Mob_AshboundKnight_7: 1615715104212204605
+      Mob_AshboundKnight_8: -2638069070272243425
+      Mob_AshboundKnight_9: 883000641769876907
+      Mob_AshboundKnight_Attack_0: 2011467934
+      Mob_AshboundKnight_Attack_1: 1052964843
+      Mob_AshboundKnight_Attack_2: -788489447
+      Mob_AshboundKnight_Attack_3: -936843026
+      Mob_AshboundKnight_Attack_4: -1834074460
+      Mob_AshboundKnight_Attack_5: -1507621336
+      Mob_AshboundKnight_Attack_6: -866051604
+      Mob_AshboundKnight_Death_0: 823727121
+      Mob_AshboundKnight_Death_1: -998518946
+      Mob_AshboundKnight_Death_2: 948559838
+      Mob_AshboundKnight_Death_3: -937369534
+      Mob_AshboundKnight_Death_4: 730938408
+      Mob_AshboundKnight_Death_5: 519968879
+      Mob_AshboundKnight_Hurt_0: 1042749367
+      Mob_AshboundKnight_Hurt_1: -594855483
+      Mob_AshboundKnight_Hurt_2: -1812266303
+      Mob_AshboundKnight_Hurt_3: 1292895121
+      Mob_AshboundKnight_Idle_0: -867665997
+      Mob_AshboundKnight_Idle_1: 1840745191
+      Mob_AshboundKnight_Idle_2: 1068951014
+      Mob_AshboundKnight_Idle_3: 77556489
+      Mob_AshboundKnight_Idle_4: 1200186932
+      Mob_AshboundKnight_Idle_5: 1127845541
+      Mob_AshboundKnight_Shield_0: -1382200402
+      Mob_AshboundKnight_Shield_1: 2120218957
+      Mob_AshboundKnight_Shield_2: -1197651169
+      Mob_AshboundKnight_Shield_3: -900033350
+      Mob_AshboundKnight_Walk_0: -1223811356
+      Mob_AshboundKnight_Walk_1: 1350955447
+      Mob_AshboundKnight_Walk_2: -1801712841
+      Mob_AshboundKnight_Walk_3: 1180293696
+      Mob_AshboundKnight_Walk_4: 989095405
+      Mob_AshboundKnight_Walk_5: 2026027266
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

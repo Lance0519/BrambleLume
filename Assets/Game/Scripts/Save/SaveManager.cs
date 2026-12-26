@@ -12,11 +12,13 @@ namespace Bramblelume.Save
     [Serializable]
     public class GameSaveData
     {
-        public int version = 1;
+        public int version = 2;
         public int unlockedStages = 1; // Stage 1 is unlocked by default
         public int[] stageStars = new int[5]; // Best stars earned per stage (0 to 3)
         public int[] stageHighScores = new int[5];
+        public float[] stageBestTimes = new float[5]; // Zero means no clear time saved yet
         public int totalCoinsCollected = 0;
+        public int totalDeaths = 0;
     }
 
     /// <summary>
@@ -64,6 +66,7 @@ namespace Bramblelume.Save
         public int UnlockedStages => data != null ? Mathf.Max(1, data.unlockedStages) : 1;
         public int TotalStars => data != null && data.stageStars != null ? data.stageStars.Sum() : 0;
         public int TotalCoins => data != null ? data.totalCoinsCollected : 0;
+        public int TotalDeaths => data != null ? Mathf.Max(0, data.totalDeaths) : 0;
 
         private string SaveFilePath => Path.Combine(Application.persistentDataPath, SaveFileName);
 
@@ -119,6 +122,17 @@ namespace Bramblelume.Save
             return data.stageHighScores[index];
         }
 
+        /// <summary>
+        /// Returns the fastest saved clear time for a stage, or zero if it has not been cleared.
+        /// </summary>
+        public float GetBestTimeForStage(int stageNumber)
+        {
+            if (data == null || data.stageBestTimes == null) return 0f;
+            int index = stageNumber - 1;
+            if (index < 0 || index >= data.stageBestTimes.Length) return 0f;
+            return data.stageBestTimes[index];
+        }
+
         public void UnlockStage(int stageNumber)
         {
             if (data == null) data = new GameSaveData();
@@ -131,9 +145,10 @@ namespace Bramblelume.Save
             }
         }
 
-        public void SaveStageResult(int stageNumber, int stars, int score, int coinsEarned)
+        public float SaveStageResult(int stageNumber, int stars, int score, int coinsEarned, float completionTime)
         {
             if (data == null) data = new GameSaveData();
+            EnsureProgressArrays();
             int index = stageNumber - 1;
 
             if (index >= 0 && index < data.stageStars.Length)
@@ -146,6 +161,15 @@ namespace Bramblelume.Save
                 data.stageHighScores[index] = Mathf.Max(data.stageHighScores[index], score);
             }
 
+            if (index >= 0 && index < data.stageBestTimes.Length && completionTime > 0f)
+            {
+                float previousBest = data.stageBestTimes[index];
+                if (previousBest <= 0f || completionTime < previousBest)
+                {
+                    data.stageBestTimes[index] = completionTime;
+                }
+            }
+
             data.totalCoinsCollected += Mathf.Max(0, coinsEarned);
 
             // Unlock next stage if cleared with at least 1 star
@@ -156,17 +180,33 @@ namespace Bramblelume.Save
 
             Save();
             OnSaveDataChanged?.Invoke();
+            return index >= 0 && index < data.stageBestTimes.Length
+                ? data.stageBestTimes[index]
+                : completionTime;
+        }
+
+        /// <summary>
+        /// Increments the persistent lifetime death counter and saves to disk.
+        /// </summary>
+        public void IncrementTotalDeaths()
+        {
+            if (data == null) data = new GameSaveData();
+            data.totalDeaths = Mathf.Max(0, data.totalDeaths) + 1;
+            Save();
+            OnSaveDataChanged?.Invoke();
         }
 
         public void ResetProgress()
         {
             data = new GameSaveData
             {
-                version = 1,
+                version = 2,
                 unlockedStages = 1,
                 stageStars = new int[5],
                 stageHighScores = new int[5],
-                totalCoinsCollected = 0
+                stageBestTimes = new float[5],
+                totalCoinsCollected = 0,
+                totalDeaths = 0
             };
 
             Save();
@@ -201,6 +241,11 @@ namespace Bramblelume.Save
                         Debug.LogWarning("[SaveManager] Corrupted or old save format. Initializing defaults.");
                         data = new GameSaveData();
                     }
+                    else
+                    {
+                        // Version 1 saves did not store best times. Keep their progress and add the new array.
+                        EnsureProgressArrays();
+                    }
                 }
                 else
                 {
@@ -212,6 +257,14 @@ namespace Bramblelume.Save
                 Debug.LogWarning($"[SaveManager] Could not load save file, using defaults: {ex.Message}");
                 data = new GameSaveData();
             }
+        }
+
+        private void EnsureProgressArrays()
+        {
+            if (data.stageStars == null || data.stageStars.Length != 5) data.stageStars = new int[5];
+            if (data.stageHighScores == null || data.stageHighScores.Length != 5) data.stageHighScores = new int[5];
+            if (data.stageBestTimes == null || data.stageBestTimes.Length != 5) data.stageBestTimes = new float[5];
+            data.version = 2;
         }
     }
 }

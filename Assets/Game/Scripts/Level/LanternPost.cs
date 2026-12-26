@@ -35,6 +35,9 @@ namespace Bramblelume.Level
         [SerializeField] private GameObject litParticles;
 
         [Header("Ignition Lighting & Celebration (TUNE)")]
+        [Tooltip("Optional subtle guide Point Light2D visible while unlit so players spot the shrine in dim twilight.")]
+        [SerializeField] private Light2D unlitGuideLight;
+
         [Tooltip("Target additive golden point-light intensity when lit (requires a Global Light 2D).")]
         [SerializeField] private float litTargetIntensity = 0.85f;
 
@@ -64,8 +67,10 @@ namespace Bramblelume.Level
         [Tooltip("Optional locked/fizzle audio clip when interacting without a Torch.")]
         [SerializeField] private AudioClip missingTorchClip;
 
-        [Tooltip("Pacing delay (seconds) before triggering stage completion so player can admire the lit lantern.")]
-        [SerializeField] private float completionDelay = 0.85f;
+        [Tooltip("Pacing delay (seconds) before triggering stage completion so player can admire the lit lantern and read the ignition banner.")]
+        [SerializeField] private float completionDelay = 1.65f;
+
+        private static Sprite sharedBackdropSprite;
 
         public static LanternPost ActiveNearbyLantern { get; private set; }
         public static event System.Action<LanternPost> OnNearbyLanternChanged;
@@ -77,6 +82,9 @@ namespace Bramblelume.Level
         private bool playerInRange = false;
         private Coroutine lockedFeedbackCoroutine;
         private Vector3 originalPos;
+        private Vector3 promptOriginalLocalPos;
+        private SpriteRenderer promptBackdropRenderer;
+        private SpriteRenderer promptBorderRenderer;
 
         public bool IsLit => isLit;
         public bool PlayerInRange => playerInRange;
@@ -92,9 +100,108 @@ namespace Bramblelume.Level
             if (litPointLight != null) litPointLight.enabled = false;
             if (litHaloRenderer != null) litHaloRenderer.gameObject.SetActive(false);
             if (litParticles != null) litParticles.SetActive(false);
-            if (promptRoot != null) promptRoot.SetActive(false);
+            if (promptRoot != null)
+            {
+                promptOriginalLocalPos = promptRoot.transform.localPosition;
+                EnsureReadablePromptStyling();
+                promptRoot.SetActive(false);
+            }
+
+            // Ensure older prefab instances still get the unhurried celebration beat
+            if (completionDelay < 1.35f)
+            {
+                completionDelay = 1.65f;
+            }
 
             if (ActiveNearbyLantern == this) ActiveNearbyLantern = null;
+        }
+
+        private static Sprite GetSharedBackdropSprite()
+        {
+            if (sharedBackdropSprite != null) return sharedBackdropSprite;
+            Texture2D tex = new Texture2D(2, 2, TextureFormat.RGBA32, false);
+            Color[] px = { Color.white, Color.white, Color.white, Color.white };
+            tex.SetPixels(px);
+            tex.filterMode = FilterMode.Point;
+            tex.Apply();
+            sharedBackdropSprite = Sprite.Create(tex, new Rect(0, 0, 2, 2), new Vector2(0.5f, 0.5f), 2f);
+            return sharedBackdropSprite;
+        }
+
+        private void EnsureReadablePromptStyling()
+        {
+            if (promptRoot == null) return;
+
+            if (promptText == null)
+            {
+                promptText = promptRoot.GetComponentInChildren<TextMeshPro>(true);
+            }
+
+            if (promptText != null)
+            {
+                promptText.fontStyle = FontStyles.Bold;
+                promptText.fontSize = Mathf.Max(promptText.fontSize, 3.6f);
+                promptText.alignment = TextAlignmentOptions.Center;
+                promptText.textWrappingMode = TextWrappingModes.NoWrap;
+                promptText.rectTransform.sizeDelta = new Vector2(7.5f, 1.8f);
+                promptText.outlineWidth = 0.24f;
+                promptText.outlineColor = new Color32(10, 12, 18, 255);
+
+                MeshRenderer mr = promptText.GetComponent<MeshRenderer>();
+                if (mr != null)
+                {
+                    mr.sortingLayerName = "UI";
+                    mr.sortingOrder = 28;
+                }
+            }
+
+            Transform borderTr = promptRoot.transform.Find("Prompt_Border");
+            if (borderTr != null) promptBorderRenderer = borderTr.GetComponent<SpriteRenderer>();
+            if (promptBorderRenderer == null)
+            {
+                GameObject borderGO = new GameObject("Prompt_Border");
+                borderGO.transform.SetParent(promptRoot.transform, false);
+                borderGO.transform.localPosition = new Vector3(0f, 0f, 0.04f);
+                promptBorderRenderer = borderGO.AddComponent<SpriteRenderer>();
+                promptBorderRenderer.sprite = GetSharedBackdropSprite();
+                promptBorderRenderer.sortingLayerName = "UI";
+                promptBorderRenderer.sortingOrder = 25;
+            }
+            promptBorderRenderer.color = new Color(1f, 0.85f, 0.28f, 0.92f);
+
+            Transform bgTr = promptRoot.transform.Find("Prompt_Backdrop");
+            if (bgTr != null) promptBackdropRenderer = bgTr.GetComponent<SpriteRenderer>();
+            if (promptBackdropRenderer == null)
+            {
+                GameObject bgGO = new GameObject("Prompt_Backdrop");
+                bgGO.transform.SetParent(promptRoot.transform, false);
+                bgGO.transform.localPosition = new Vector3(0f, 0f, 0.02f);
+                promptBackdropRenderer = bgGO.AddComponent<SpriteRenderer>();
+                promptBackdropRenderer.sprite = GetSharedBackdropSprite();
+                promptBackdropRenderer.sortingLayerName = "UI";
+                promptBackdropRenderer.sortingOrder = 26;
+            }
+            promptBackdropRenderer.color = new Color(0.05f, 0.07f, 0.11f, 0.92f);
+
+            FitPromptBackdropToText();
+        }
+
+        private void FitPromptBackdropToText()
+        {
+            if (promptText == null) return;
+            promptText.ForceMeshUpdate();
+            Vector2 pref = promptText.GetPreferredValues(promptText.text);
+            float w = Mathf.Clamp(pref.x + 0.75f, 2.6f, 8.2f);
+            float h = Mathf.Clamp(pref.y + 0.42f, 0.95f, 2.2f);
+
+            if (promptBackdropRenderer != null)
+            {
+                promptBackdropRenderer.transform.localScale = new Vector3(w, h, 1f);
+            }
+            if (promptBorderRenderer != null)
+            {
+                promptBorderRenderer.transform.localScale = new Vector3(w + 0.14f, h + 0.14f, 1f);
+            }
         }
 
         private void OnDisable()
@@ -193,17 +300,33 @@ namespace Bramblelume.Level
             {
                 if (HasRequiredTorch())
                 {
-                    promptText.color = new Color(1f, 0.9f, 0.35f, 1f);
-                    promptText.text = "TAP LIGHT";
+                    promptText.color = new Color(1f, 0.95f, 0.48f, 1f);
+                    promptText.text = "TAP LIGHT TO IGNITE";
+                    if (promptBorderRenderer != null) promptBorderRenderer.color = new Color(1f, 0.85f, 0.25f, 0.95f);
                 }
                 else
                 {
+                    bool awaitingBoss = StageManager.Instance != null && StageManager.Instance.StageHasBoss && !StageManager.Instance.AllBossesDefeated;
                     int remaining = StageManager.Instance != null ? StageManager.Instance.RemainingEnemiesCount : 0;
-                    promptText.color = warnMissing ? new Color(1f, 0.35f, 0.3f, 1f) : new Color(0.95f, 0.8f, 0.55f, 1f);
-                    promptText.text = remaining > 0
-                        ? $"NEED TORCH!\n({remaining} FOES LEFT)"
-                        : "NEED TORCH!\n(PICK UP DROPPED TORCH)";
+                    promptText.color = warnMissing ? new Color(1f, 0.42f, 0.36f, 1f) : new Color(1f, 0.88f, 0.62f, 1f);
+                    if (awaitingBoss)
+                    {
+                        promptText.text = "NEED TORCH!\n(DEFEAT THE BOSS)";
+                    }
+                    else
+                    {
+                        promptText.text = remaining > 0
+                            ? $"NEED TORCH!\n({remaining} FOES LEFT)"
+                            : "NEED TORCH!\n(PICK UP DROPPED TORCH)";
+                    }
+                    if (promptBorderRenderer != null)
+                    {
+                        promptBorderRenderer.color = warnMissing
+                            ? new Color(1f, 0.32f, 0.28f, 0.96f)
+                            : new Color(0.85f, 0.65f, 0.32f, 0.90f);
+                    }
                 }
+                FitPromptBackdropToText();
             }
         }
 
@@ -256,15 +379,48 @@ namespace Bramblelume.Level
             if (isLit) return;
             isLit = true;
 
-            if (promptRoot != null) promptRoot.SetActive(false);
             if (ActiveNearbyLantern == this)
             {
                 ActiveNearbyLantern = null;
                 OnNearbyLanternChanged?.Invoke(null);
             }
 
-            // Guarantee full-brightness Global Light 2D before enabling Point Light so URP 2D never darkens the screen
-            EnsureSceneGlobalLight(globalAmbientSafetyIntensity);
+            // Show crisp, high-contrast celebration message above the igniting lantern
+            if (promptRoot != null && promptText != null)
+            {
+                EnsureReadablePromptStyling();
+                int stageNum = StageManager.Instance != null ? StageManager.ResolveStageNumber(StageManager.Instance.Data) : 0;
+                promptText.text = stageNum == 5 ? "HEARTLANTERN LIT!" : "LANTERN LIT!";
+                promptText.color = new Color(1f, 0.96f, 0.52f, 1f);
+                if (promptBorderRenderer != null) promptBorderRenderer.color = new Color(1f, 0.85f, 0.25f, 1f);
+                if (promptBackdropRenderer != null) promptBackdropRenderer.color = new Color(0.05f, 0.07f, 0.12f, 0.95f);
+                FitPromptBackdropToText();
+                promptRoot.transform.localPosition = promptOriginalLocalPos;
+                promptRoot.SetActive(true);
+                StartCoroutine(AnimateLitBannerRoutine());
+            }
+            else if (promptRoot != null)
+            {
+                promptRoot.SetActive(false);
+            }
+
+            // Smoothly bloom dim stage twilight into warm golden sanctuary light when StageAtmosphereController is present
+            if (StageAtmosphereController.Instance != null)
+            {
+                StageAtmosphereController.Instance.BloomToLitAmbient(ignitionBloomDuration);
+            }
+            else
+            {
+                // Standalone fallback: guarantee Global Light 2D exists so URP 2D never darkens unconfigured test scenes
+                EnsureSceneGlobalLight(globalAmbientSafetyIntensity);
+            }
+
+            if (unlitGuideLight != null)
+            {
+                unlitGuideLight.enabled = false;
+            }
+
+            Bramblelume.Save.SettingsManager.TriggerHaptic(Bramblelume.Save.HapticType.Victory, bypassCooldown: true);
 
             if (litVisualGroup != null)
             {
@@ -381,11 +537,40 @@ namespace Bramblelume.Level
             }
         }
 
+        private IEnumerator AnimateLitBannerRoutine()
+        {
+            if (promptRoot == null) yield break;
+
+            Transform tr = promptRoot.transform;
+            Vector3 startPos = promptOriginalLocalPos;
+            Vector3 endPos = promptOriginalLocalPos + new Vector3(0f, 0.42f, 0f);
+            float popDuration = 0.28f;
+            float elapsed = 0f;
+
+            while (elapsed < popDuration)
+            {
+                elapsed += Time.unscaledDeltaTime;
+                float t = Mathf.Clamp01(elapsed / popDuration);
+                float easeOutBack = 1f + 1.5f * Mathf.Pow(t - 1f, 3f) + 0.5f * Mathf.Pow(t - 1f, 2f);
+                tr.localScale = Vector3.one * Mathf.Lerp(0.65f, 1.08f, easeOutBack);
+                tr.localPosition = Vector3.Lerp(startPos, endPos, t);
+                yield return null;
+            }
+
+            tr.localScale = Vector3.one * 1.08f;
+            tr.localPosition = endPos;
+        }
+
         private IEnumerator CompleteStageRoutine()
         {
             if (completionDelay > 0f)
             {
                 yield return new WaitForSeconds(completionDelay);
+            }
+
+            if (promptRoot != null)
+            {
+                promptRoot.SetActive(false);
             }
 
             OnLanternLit?.Invoke();

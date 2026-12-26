@@ -48,6 +48,25 @@ namespace Bramblelume.Player
         [Tooltip("SpriteRenderer for facing flip.")]
         [SerializeField] private SpriteRenderer spriteRenderer;
 
+        [Header("Hazard Recovery & Death Feel (TUNE)")]
+        [Tooltip("Brief knockback hop duration before fading back to the last safe ledge on spike hits.")]
+        [SerializeField] private float spikeRecoveryDelay = 0.14f;
+
+        [Tooltip("Sprite fade-out duration when returning to the last safe ledge.")]
+        [SerializeField] private float hazardFadeOutDuration = 0.16f;
+
+        [Tooltip("Sprite fade-in duration after arriving at the last safe ledge.")]
+        [SerializeField] private float hazardFadeInDuration = 0.12f;
+
+        [Tooltip("Brief hit-stop duration on player death for dramatic impact.")]
+        [SerializeField] private float deathHitStopDuration = 0.08f;
+
+        [Tooltip("Camera shake amplitude on player death.")]
+        [SerializeField] private float deathCameraShakeAmplitude = 0.22f;
+
+        [Tooltip("Emergency world-Y floor failsafe used if no StageManager or HowToPlayController is present.")]
+        [SerializeField] private float emergencyKillFloorY = -18f;
+
         // Components
         private Rigidbody2D rb;
         private Collider2D mainCollider;
@@ -65,7 +84,10 @@ namespace Bramblelume.Player
         private float touchHorizontalInput;
         private bool jumpInputPressed;
         private bool jumpInputHeld;
-        private bool isAttackInputHeld;
+        private bool isTouchAttackHeld;
+        private bool isKeyboardAttackHeld;
+
+        private bool IsAttackInputHeld => isTouchAttackHeld || isKeyboardAttackHeld;
 
         // Timers
         private float coyoteTimer;
@@ -73,21 +95,41 @@ namespace Bramblelume.Player
         private float rollTimer;
         private float rollCooldownTimer;
         private float wallJumpControlTimer;
+        private float bounceGraceTimer;
         private float footstepTimer;
         private float preLandingVelocityY;
         private bool wasGroundedLastFrame = true;
         private bool isRockySurfaceScene = false;
+
+        // External speed modifiers (e.g., PoisonMireZone slowing) — zero-alloc list
+        private readonly List<(object source, float multiplier)> externalSpeedModifiers = new List<(object, float)>(4);
+        private float externalSpeedMultiplier = 1f;
 
         // Environment Detection
         private bool isGrounded;
         private bool isTouchingWall;
         private int wallDirection;
 
+        // Safe Ledge & Hazard Recovery Tracking
+        private Vector3 lastSafeGroundPosition;
+        private bool hasSafeGroundPosition;
+        private bool isRecoveringFromHazard;
+        private Coroutine hurtRecoveryCoroutine;
+        private Coroutine hazardRecoveryCoroutine;
+
         // Zero-allocation physics buffers for 60Hz/120Hz performance without GC spikes
         private readonly Collider2D[] groundOverlapResults = new Collider2D[16];
+        private readonly ContactPoint2D[] groundContactResults = new ContactPoint2D[16];
+        private readonly Collider2D[] hazardOverlapResults = new Collider2D[8];
         private readonly RaycastHit2D[] raycastResults = new RaycastHit2D[8];
         private ContactFilter2D groundFilter;
+        private ContactFilter2D hazardCheckFilter;
         private bool groundFilterInitialized;
+        private int hazardLayerIndex = -1;
+
+        private const float MinFloorContactNormalY = 0.5f;
+        private const float MaxFootContactHeightOffset = 0.14f;
+        private const float MinSurfaceRaycastDistance = 0.001f;
 
         // Concept 7.5 Hashes
         private static readonly int AnimSpeedX = Animator.StringToHash("speedX");
@@ -116,6 +158,101 @@ namespace Bramblelume.Player
         public float HorizontalInput => horizontalInput;
         public bool IsGrounded => isGrounded;
         public bool JumpInputHeld => jumpInputHeld;
+        public bool IsRecoveringFromHazard => isRecoveringFromHazard;
+        public float ExternalSpeedMultiplier => externalSpeedMultiplier;
+        public Vector3 LastSafeGroundPosition => hasSafeGroundPosition ? lastSafeGroundPosition : transform.position;
+
+        /// <summary>
+        /// Registers or updates a source-keyed movement speed multiplier (e.g., PoisonMireZone slow).
+        /// Resolves as the minimum active multiplier across all sources so effects never permanently stack or leak.
+        /// </summary>
+        public void SetExternalSpeedMultiplier(object source, float multiplier)
+        {
+            if (source == null) return;
+            float clamped = Mathf.Clamp(multiplier, 0.25f, 1.5f);
+            bool found = false;
+            for (int i = 0; i < externalSpeedModifiers.Count; i++)
+            {
+                if (ReferenceEquals(externalSpeedModifiers[i].source, source))
+                {
+                    externalSpeedModifiers[i] = (source, clamped);
+                    found = true;
+                    break;
+                }
+            }
+            if (!found)
+            {
+                externalSpeedModifiers.Add((source, clamped));
+            }
+            RecomputeExternalSpeedMultiplier();
+        }
+
+        /// <summary>
+        /// Removes any movement speed multiplier registered by the given source.
+        /// </summary>
+        public void ClearExternalSpeedMultiplier(object source)
+        {
+            if (source == null) return;
+            for (int i = externalSpeedModifiers.Count - 1; i >= 0; i--)
+            {
+                if (ReferenceEquals(externalSpeedModifiers[i].source, source))
+                {
+                    externalSpeedModifiers.RemoveAt(i);
+                }
+            }
+            RecomputeExternalSpeedMultiplier();
+        }
+
+        private void ClearAllExternalSpeedModifiers()
+        {
+            externalSpeedModifiers.Clear();
+            externalSpeedMultiplier = 1f;
+        }
+
+        private void RecomputeExternalSpeedMultiplier()
+        {
+            if (externalSpeedModifiers.Count == 0)
+            {
+                externalSpeedMultiplier = 1f;
+                return;
+            }
+
+            float minMul = float.MaxValue;
+            for (int i = 0; i < externalSpeedModifiers.Count; i++)
+            {
+                if (externalSpeedModifiers[i].multiplier < minMul)
+                {
+                    minMul = externalSpeedModifiers[i].multiplier;
+                }
+            }
+            externalSpeedMultiplier = minMul < float.MaxValue ? minMul : 1f;
+        }
+
+        /// <summary>
+        /// Launches the hero upward (e.g., Giant Glow-Cap Bounce Pad) and protects the launch arc
+        /// briefly from accidental ReleaseJump height-cutting.
+        /// </summary>
+        public void ApplyBounceImpulse(float verticalVelocity, float horizontalBoost = 0f)
+        {
+            if (currentState == PlayerState.Dead || isRecoveringFromHazard || rb == null) return;
+
+            if (currentState == PlayerState.WallSliding || currentState == PlayerState.Rolling || currentState == PlayerState.LedgeGrabbing)
+            {
+                rb.gravityScale = 2f;
+                currentState = PlayerState.Normal;
+                rollTimer = 0f;
+            }
+
+            rb.linearVelocity = new Vector2(rb.linearVelocityX + horizontalBoost, verticalVelocity);
+            coyoteTimer = 0f;
+            jumpBufferTimer = 0f;
+            jumpInputPressed = false;
+            isGrounded = false;
+            bounceGraceTimer = 0.18f;
+
+            SetTriggerIfExists(AnimJumpTrigger);
+            SetBoolIfExists(AnimGrounded, false);
+        }
 
         // Collectibles tracking on Player (Concept 2.6)
         private int coins = 0;
@@ -202,6 +339,7 @@ namespace Bramblelume.Player
             rb.collisionDetectionMode = CollisionDetectionMode2D.Continuous;
             rb.interpolation = RigidbodyInterpolation2D.Interpolate;
             rb.freezeRotation = true;
+            rb.sleepMode = RigidbodySleepMode2D.NeverSleep;
 
             // Ensure body collider is frictionless (friction = 0) so the knight never sticks to platform walls
             if (mainCollider != null)
@@ -245,6 +383,16 @@ namespace Bramblelume.Player
 
             EnsureValidGroundLayer();
             CacheAnimatorParams();
+
+            hazardLayerIndex = LayerMask.NameToLayer("Hazard");
+            hazardCheckFilter = new ContactFilter2D
+            {
+                useLayerMask = false,
+                useTriggers = true
+            };
+
+            lastSafeGroundPosition = transform.position;
+            hasSafeGroundPosition = true;
 
             string sceneName = SceneManager.GetActiveScene().name;
             isRockySurfaceScene = !string.IsNullOrEmpty(sceneName) &&
@@ -293,17 +441,27 @@ namespace Bramblelume.Player
                 health.OnDamaged -= HandleHurt;
                 health.OnDefeated -= HandleDefeated;
             }
+
+            hurtRecoveryCoroutine = null;
+            hazardRecoveryCoroutine = null;
+            isRecoveringFromHazard = false;
+            isTouchAttackHeld = false;
+            isKeyboardAttackHeld = false;
+            bounceGraceTimer = 0f;
+            ClearAllExternalSpeedModifiers();
         }
 
         private void Update()
         {
-            if (currentState == PlayerState.Dead || Time.timeScale <= 0.001f) return;
+            if (currentState == PlayerState.Dead || isRecoveringFromHazard || Time.timeScale <= 0.001f) return;
 
             ReadInputs();
             UpdateTimers();
 
-            // Hold Auto-Combo (AttackMode == 1): continuously attack while held if not already in mid-swing
-            if (isAttackInputHeld && SettingsManager.Instance != null && SettingsManager.Instance.AttackMode == 1)
+            // Tap & Hold to Attack (AttackMode == 1, default accessibility ON):
+            // Continuously chains attacks while Attack is held; stops immediately when released.
+            bool holdAttackEnabled = SettingsManager.Instance == null || SettingsManager.Instance.AttackMode == 1;
+            if (IsAttackInputHeld && holdAttackEnabled)
             {
                 if (combat != null && !combat.IsAttacking && (currentState == PlayerState.Normal || currentState == PlayerState.WallSliding))
                 {
@@ -350,7 +508,16 @@ namespace Bramblelume.Player
 
         private void FixedUpdate()
         {
-            if (currentState == PlayerState.Dead) return;
+            if (currentState == PlayerState.Dead || isRecoveringFromHazard) return;
+
+            // Emergency failsafe for standalone/test scenes without StageManager or HowToPlayController
+            if (Bramblelume.Level.StageManager.Instance == null
+                && Bramblelume.UI.HowToPlayController.Instance == null
+                && transform.position.y < emergencyKillFloorY)
+            {
+                Bramblelume.Level.Hazard.TriggerKillZoneFall(gameObject, 1);
+                return;
+            }
 
             CheckEnvironment();
 
@@ -382,18 +549,19 @@ namespace Bramblelume.Player
                 ReleaseJump();
             }
 
-            // Attack: J or Left Mouse Button
+            // Attack: J or Left Mouse Button (kept separate from touch HUD attack hold)
             if (Input.GetKeyDown(KeyCode.J) || Input.GetMouseButtonDown(0))
             {
                 // Only trigger if not clicking over UI
                 if (!UnityEngine.EventSystems.EventSystem.current || !UnityEngine.EventSystems.EventSystem.current.IsPointerOverGameObject())
                 {
-                    PressAttack();
+                    isKeyboardAttackHeld = true;
+                    TryTriggerAttack();
                 }
             }
             if (Input.GetKeyUp(KeyCode.J) || Input.GetMouseButtonUp(0))
             {
-                ReleaseAttack();
+                isKeyboardAttackHeld = false;
             }
 
             // Block: K or Right Mouse Button (Hold)
@@ -440,7 +608,7 @@ namespace Bramblelume.Player
         {
             jumpInputHeld = false;
 
-            if (rb.linearVelocityY > 0f && config != null)
+            if (bounceGraceTimer <= 0f && rb.linearVelocityY > 0f && config != null)
             {
                 rb.linearVelocity = new Vector2(rb.linearVelocityX, rb.linearVelocityY * config.JumpCutMultiplier);
             }
@@ -448,16 +616,21 @@ namespace Bramblelume.Player
 
         public void PressAttack()
         {
-            isAttackInputHeld = true;
-            if (combat != null && (currentState == PlayerState.Normal || currentState == PlayerState.WallSliding))
-            {
-                combat.TryAttack();
-            }
+            isTouchAttackHeld = true;
+            TryTriggerAttack();
         }
 
         public void ReleaseAttack()
         {
-            isAttackInputHeld = false;
+            isTouchAttackHeld = false;
+        }
+
+        private void TryTriggerAttack()
+        {
+            if (combat != null && (currentState == PlayerState.Normal || currentState == PlayerState.WallSliding))
+            {
+                combat.TryAttack();
+            }
         }
 
         public void PressBlock()
@@ -519,24 +692,30 @@ namespace Bramblelume.Player
                 ? (Vector2)groundCheckPoint.position 
                 : (Vector2)transform.position + Vector2.up * (0.05f * scaleFactor);
 
-            // 1. Box overlap check directly below feet (excludes triggers and own colliders)
-            // Calibrated tight sensor depth (reaches ~0.04u below feet) to eliminate floating gaps and hovering on edges
-            Vector2 boxCenter = feetPos + Vector2.down * (0.02f * scaleFactor);
-            Vector2 boxSize = new Vector2(0.24f * scaleFactor, 0.05f * scaleFactor);
+            // 1. Active physics floor contact check (respects PlatformEffector2D one-way rules so passing
+            //    through the underside or center of a floating platform never falsely reports grounded)
+            bool grounded = HasActiveFloorContact(feetPos, scaleFactor);
 
-            int hitCount = Physics2D.OverlapBox(boxCenter, boxSize, 0f, groundFilter, groundOverlapResults);
-            bool grounded = false;
-            for (int i = 0; i < hitCount; i++)
+            // 2. Box overlap check directly below feet for solid (non-effector) ground only
+            // Calibrated tight sensor depth (reaches ~0.04u below feet) to eliminate floating gaps and hovering on edges
+            if (!grounded)
             {
-                Collider2D col = groundOverlapResults[i];
-                if (col != null && !col.isTrigger && col.gameObject != gameObject && !col.transform.IsChildOf(transform))
+                Vector2 boxCenter = feetPos + Vector2.down * (0.02f * scaleFactor);
+                Vector2 boxSize = new Vector2(0.24f * scaleFactor, 0.05f * scaleFactor);
+
+                int hitCount = Physics2D.OverlapBox(boxCenter, boxSize, 0f, groundFilter, groundOverlapResults);
+                for (int i = 0; i < hitCount; i++)
                 {
-                    grounded = true;
-                    break;
+                    Collider2D col = groundOverlapResults[i];
+                    if (col != null && !col.isTrigger && !col.usedByEffector && !IsOwnCollider(col))
+                    {
+                        grounded = true;
+                        break;
+                    }
                 }
             }
 
-            // 2. Multi-raycast downward fallback (center, left, right) without array allocations
+            // 3. Multi-raycast downward fallback (center, left, right) for solid (non-effector) ground only
             if (!grounded)
             {
                 float rayDist = 0.06f * scaleFactor;
@@ -544,9 +723,9 @@ namespace Bramblelume.Player
                 Vector2 centerOrigin = feetPos + new Vector2(0f, 0.02f * scaleFactor);
                 Vector2 rightOrigin = feetPos + new Vector2(0.10f * scaleFactor, 0.02f * scaleFactor);
 
-                grounded = CheckRaycastForGround(leftOrigin, Vector2.down, rayDist) ||
-                           CheckRaycastForGround(centerOrigin, Vector2.down, rayDist) ||
-                           CheckRaycastForGround(rightOrigin, Vector2.down, rayDist);
+                grounded = CheckRaycastForGround(leftOrigin, Vector2.down, rayDist, ignoreOneWayPlatforms: true, requireTopSurface: true) ||
+                           CheckRaycastForGround(centerOrigin, Vector2.down, rayDist, ignoreOneWayPlatforms: true, requireTopSurface: true) ||
+                           CheckRaycastForGround(rightOrigin, Vector2.down, rayDist, ignoreOneWayPlatforms: true, requireTopSurface: true);
             }
 
             // If rising from a jump, player is ascending and cannot be grounded
@@ -559,14 +738,16 @@ namespace Bramblelume.Player
             if (isGrounded)
             {
                 wallJumpControlTimer = 0f;
+                TryRecordSafeGroundPosition(feetPos, scaleFactor);
             }
 
             // 3. Wall Check using Raycasts outward from left and right of waist/chest
+            // Ignore one-way platforms so jumping up through floating ledges never triggers a false wall slide.
             Vector2 wallPos = wallCheckPoint != null ? (Vector2)wallCheckPoint.position : (Vector2)transform.position + Vector2.up * (0.6f * scaleFactor);
             float wallDist = (config != null ? config.WallCheckDistance : 0.35f) * scaleFactor;
 
-            bool validRight = CheckRaycastForGround(wallPos, Vector2.right, wallDist);
-            bool validLeft = CheckRaycastForGround(wallPos, Vector2.left, wallDist);
+            bool validRight = CheckRaycastForGround(wallPos, Vector2.right, wallDist, ignoreOneWayPlatforms: true);
+            bool validLeft = CheckRaycastForGround(wallPos, Vector2.left, wallDist, ignoreOneWayPlatforms: true);
 
             if (validRight)
             {
@@ -585,18 +766,104 @@ namespace Bramblelume.Player
             }
         }
 
-        private bool CheckRaycastForGround(Vector2 origin, Vector2 direction, float distance)
+        private bool HasActiveFloorContact(Vector2 feetPos, float scaleFactor)
         {
-            int count = Physics2D.Raycast(origin, direction, groundFilter, raycastResults, distance);
-            for (int i = 0; i < count; i++)
+            int contactCount = mainCollider != null
+                ? mainCollider.GetContacts(groundFilter, groundContactResults)
+                : rb.GetContacts(groundFilter, groundContactResults);
+
+            float maxFootContactY = feetPos.y + (MaxFootContactHeightOffset * scaleFactor);
+
+            for (int i = 0; i < contactCount; i++)
             {
-                Collider2D col = raycastResults[i].collider;
-                if (col != null && !col.isTrigger && col.gameObject != gameObject && !col.transform.IsChildOf(transform))
+                ContactPoint2D contact = groundContactResults[i];
+                if (!contact.enabled) continue;
+
+                Collider2D hitCol = IsOwnCollider(contact.collider) ? contact.otherCollider : contact.collider;
+                if (hitCol == null || hitCol.isTrigger || IsOwnCollider(hitCol)) continue;
+
+                // Accept floor/top contacts at foot level only (excludes walls, ceilings, and one-way interiors)
+                if (Mathf.Abs(contact.normal.y) >= MinFloorContactNormalY && contact.point.y <= maxFootContactY)
                 {
                     return true;
                 }
             }
+
             return false;
+        }
+
+        private bool IsOwnCollider(Collider2D col)
+        {
+            return col != null && (col.gameObject == gameObject || col.transform.IsChildOf(transform));
+        }
+
+        private bool CheckRaycastForGround(
+            Vector2 origin,
+            Vector2 direction,
+            float distance,
+            bool ignoreOneWayPlatforms = false,
+            bool requireTopSurface = false)
+        {
+            int count = Physics2D.Raycast(origin, direction, groundFilter, raycastResults, distance);
+            for (int i = 0; i < count; i++)
+            {
+                RaycastHit2D hit = raycastResults[i];
+                Collider2D col = hit.collider;
+                if (col == null || col.isTrigger || IsOwnCollider(col)) continue;
+                if (ignoreOneWayPlatforms && col.usedByEffector) continue;
+
+                if (requireTopSurface)
+                {
+                    // Ignore rays that begin inside a collider's interior (distance ~ 0) or hit non-floor surfaces
+                    if (hit.distance <= MinSurfaceRaycastDistance || hit.normal.y < MinFloorContactNormalY)
+                    {
+                        continue;
+                    }
+                }
+
+                return true;
+            }
+            return false;
+        }
+
+        /// <summary>
+        /// Records a solid, hazard-free grounded position (both feet supported on ground)
+        /// for safe-ledge recovery after pit falls or spike hits. Zero per-frame allocations.
+        /// </summary>
+        private void TryRecordSafeGroundPosition(Vector2 feetPos, float scaleFactor)
+        {
+            if (currentState != PlayerState.Normal || isRecoveringFromHazard) return;
+            if (rb == null || Mathf.Abs(rb.linearVelocityY) > 0.15f) return;
+
+            float rayDist = 0.10f * scaleFactor;
+            Vector2 leftFoot = feetPos + new Vector2(-0.11f * scaleFactor, 0.03f * scaleFactor);
+            Vector2 rightFoot = feetPos + new Vector2(0.11f * scaleFactor, 0.03f * scaleFactor);
+
+            // Require both left and right foot support on an actual top surface so we never record a cliff lip or platform interior
+            if (!CheckRaycastForGround(leftFoot, Vector2.down, rayDist, ignoreOneWayPlatforms: false, requireTopSurface: true) ||
+                !CheckRaycastForGround(rightFoot, Vector2.down, rayDist, ignoreOneWayPlatforms: false, requireTopSurface: true))
+            {
+                return;
+            }
+
+            // Ensure no Spike / KillZone hazard collider overlaps the knight's stance
+            Vector2 probeCenter = (Vector2)transform.position + Vector2.up * (0.35f * scaleFactor);
+            float probeRadius = 0.42f * scaleFactor;
+            int overlapCount = Physics2D.OverlapCircle(probeCenter, probeRadius, hazardCheckFilter, hazardOverlapResults);
+            for (int i = 0; i < overlapCount; i++)
+            {
+                Collider2D col = hazardOverlapResults[i];
+                if (col == null || col.gameObject == gameObject || col.transform.IsChildOf(transform)) continue;
+
+                bool isHazardLayer = hazardLayerIndex != -1 && col.gameObject.layer == hazardLayerIndex;
+                if (isHazardLayer || col.GetComponent<Bramblelume.Level.Hazard>() != null)
+                {
+                    return;
+                }
+            }
+
+            lastSafeGroundPosition = transform.position;
+            hasSafeGroundPosition = true;
         }
 
         // --- Timers ---
@@ -631,6 +898,11 @@ namespace Bramblelume.Player
             {
                 rollCooldownTimer -= Time.deltaTime;
             }
+
+            if (bounceGraceTimer > 0f)
+            {
+                bounceGraceTimer -= Time.deltaTime;
+            }
         }
 
         // --- State Machine Transitions ---
@@ -657,8 +929,8 @@ namespace Bramblelume.Player
                 return;
             }
 
-            // Wall Slide Transition: in air, touching wall, falling downward, pushing into wall
-            if (!isGrounded && isTouchingWall && rb.linearVelocityY < 0.1f && Mathf.Sign(horizontalInput) == wallDirection)
+            // Wall Slide Transition: in air, touching wall, falling downward, actively pushing into wall
+            if (!isGrounded && isTouchingWall && rb.linearVelocityY < 0.1f && Mathf.Abs(horizontalInput) > 0.1f && Mathf.Sign(horizontalInput) == wallDirection)
             {
                 currentState = PlayerState.WallSliding;
                 wallJumpControlTimer = 0f;
@@ -717,7 +989,7 @@ namespace Bramblelume.Player
                         // Allow subtle steering if pressing in the facing direction
                         if (Mathf.Abs(horizontalInput) > 0.05f && Mathf.Sign(horizontalInput) == facingDirection)
                         {
-                            float runSpeed = config != null ? config.RunSpeed : 6f;
+                            float runSpeed = (config != null ? config.RunSpeed : 6f) * externalSpeedMultiplier;
                             float targetX = facingDirection * runSpeed;
                             float newX = Mathf.MoveTowards(rb.linearVelocityX, targetX, 20f * Time.fixedDeltaTime);
                             rb.linearVelocity = new Vector2(newX, rb.linearVelocityY);
@@ -725,7 +997,7 @@ namespace Bramblelume.Player
                     }
                     else
                     {
-                        float runSpeed = config != null ? config.RunSpeed : 6f;
+                        float runSpeed = (config != null ? config.RunSpeed : 6f) * externalSpeedMultiplier;
                         rb.linearVelocity = new Vector2(horizontalInput * runSpeed, rb.linearVelocityY);
                     }
                     break;
@@ -787,6 +1059,7 @@ namespace Bramblelume.Player
 
             SetTriggerIfExists(AnimJumpTrigger);
             SetBoolIfExists(AnimGrounded, false);
+            SettingsManager.TriggerHaptic(HapticType.LightImpact);
         }
 
         // --- Roll Action ---
@@ -808,6 +1081,7 @@ namespace Bramblelume.Player
 
             SetTriggerIfExists(AnimRollTrigger);
             SetTriggerIfExists(AnimRollPackTrigger);
+            SettingsManager.TriggerHaptic(HapticType.LightImpact);
 
             if (health != null)
             {
@@ -848,22 +1122,197 @@ namespace Bramblelume.Player
             SetTriggerIfExists(AnimHurtTrigger);
             SetTriggerIfExists(AnimHurtPackTrigger);
 
-            StartCoroutine(RecoverFromHurt(0.3f));
+            if (hurtRecoveryCoroutine != null)
+            {
+                StopCoroutine(hurtRecoveryCoroutine);
+            }
+            hurtRecoveryCoroutine = StartCoroutine(RecoverFromHurt(0.3f));
         }
 
         private IEnumerator RecoverFromHurt(float duration)
         {
             yield return new WaitForSeconds(duration);
-            if (currentState != PlayerState.Dead)
+            hurtRecoveryCoroutine = null;
+            if (currentState != PlayerState.Dead && !isRecoveringFromHazard)
             {
                 currentState = PlayerState.Normal;
             }
         }
 
+        /// <summary>
+        /// Smoothly recovers the knight to the last solid, hazard-free ledge after taking non-fatal
+        /// pit or spike damage. Suppresses alpha fighting with damage blink during the brief fade.
+        /// </summary>
+        public void RecoverToLastSafeGround(bool isSpikeHazard, Vector2 spikeKnockback = default)
+        {
+            if (currentState == PlayerState.Dead || isRecoveringFromHazard) return;
+
+            if (hurtRecoveryCoroutine != null)
+            {
+                StopCoroutine(hurtRecoveryCoroutine);
+                hurtRecoveryCoroutine = null;
+            }
+
+            if (hazardRecoveryCoroutine != null)
+            {
+                StopCoroutine(hazardRecoveryCoroutine);
+            }
+
+            isTouchAttackHeld = false;
+            isKeyboardAttackHeld = false;
+            combat?.ResetCombatState();
+            hazardRecoveryCoroutine = StartCoroutine(HazardRecoveryRoutine(isSpikeHazard, spikeKnockback));
+        }
+
+        private IEnumerator HazardRecoveryRoutine(bool isSpikeHazard, Vector2 spikeKnockback)
+        {
+            isRecoveringFromHazard = true;
+            currentState = PlayerState.Hurt;
+
+            float totalFadeTime = (isSpikeHazard ? spikeRecoveryDelay : 0f) + hazardFadeOutDuration + hazardFadeInDuration;
+            if (health != null)
+            {
+                // Hold silent invulnerability while fading so blink doesn't fight fade alpha
+                health.StartInvulnerability(totalFadeTime + 0.15f, blink: false);
+            }
+
+            if (isSpikeHazard && rb != null)
+            {
+                rb.gravityScale = 2f;
+                rb.linearVelocity = spikeKnockback;
+                if (spikeRecoveryDelay > 0.01f)
+                {
+                    yield return new WaitForSeconds(spikeRecoveryDelay);
+                }
+            }
+
+            if (currentState == PlayerState.Dead)
+            {
+                isRecoveringFromHazard = false;
+                hazardRecoveryCoroutine = null;
+                yield break;
+            }
+
+            // Freeze motion during brief fade-out so pit falls don't drag the camera down
+            if (rb != null)
+            {
+                rb.linearVelocity = Vector2.zero;
+                rb.gravityScale = 0f;
+            }
+
+            float elapsed = 0f;
+            float fadeOut = Mathf.Max(0.05f, hazardFadeOutDuration);
+            while (elapsed < fadeOut)
+            {
+                elapsed += Time.deltaTime;
+                if (spriteRenderer != null)
+                {
+                    Color c = spriteRenderer.color;
+                    c.a = Mathf.Lerp(1f, 0.12f, Mathf.Clamp01(elapsed / fadeOut));
+                    spriteRenderer.color = c;
+                }
+                yield return null;
+            }
+
+            // Snap cleanly to the last recorded safe solid ledge
+            Vector3 safePos = hasSafeGroundPosition
+                ? lastSafeGroundPosition
+                : (Bramblelume.Level.StageManager.Instance != null
+                    ? Bramblelume.Level.StageManager.Instance.ActiveRespawnPosition
+                    : transform.position);
+
+            Vector3 arrivalPos = new Vector3(safePos.x, safePos.y + 0.05f, 0f);
+            float teleportDistSq = (arrivalPos - transform.position).sqrMagnitude;
+
+            transform.position = arrivalPos;
+            if (rb != null)
+            {
+                rb.linearVelocity = Vector2.zero;
+                rb.gravityScale = 2f;
+            }
+
+            if (teleportDistSq > 16f && Bramblelume.Level.CameraFollow.Instance != null)
+            {
+                Bramblelume.Level.CameraFollow.Instance.SnapToTarget();
+            }
+
+            elapsed = 0f;
+            float fadeIn = Mathf.Max(0.05f, hazardFadeInDuration);
+            while (elapsed < fadeIn)
+            {
+                elapsed += Time.deltaTime;
+                if (spriteRenderer != null)
+                {
+                    Color c = spriteRenderer.color;
+                    c.a = Mathf.Lerp(0.12f, 1f, Mathf.Clamp01(elapsed / fadeIn));
+                    spriteRenderer.color = c;
+                }
+                yield return null;
+            }
+
+            if (spriteRenderer != null)
+            {
+                Color c = spriteRenderer.color;
+                c.a = 1f;
+                spriteRenderer.color = c;
+            }
+
+            isRecoveringFromHazard = false;
+            hazardRecoveryCoroutine = null;
+
+            if (currentState != PlayerState.Dead)
+            {
+                currentState = PlayerState.Normal;
+                coyoteTimer = 0f;
+                jumpBufferTimer = 0f;
+                if (health != null)
+                {
+                    float postInvuln = config != null ? config.HurtInvulnerabilityTime : 1.0f;
+                    health.StartInvulnerability(postInvuln, blink: true);
+                }
+            }
+        }
+
         private void HandleDefeated()
         {
+            if (hurtRecoveryCoroutine != null)
+            {
+                StopCoroutine(hurtRecoveryCoroutine);
+                hurtRecoveryCoroutine = null;
+            }
+
+            if (hazardRecoveryCoroutine != null)
+            {
+                StopCoroutine(hazardRecoveryCoroutine);
+                hazardRecoveryCoroutine = null;
+            }
+
+            isRecoveringFromHazard = false;
+            isTouchAttackHeld = false;
+            isKeyboardAttackHeld = false;
             currentState = PlayerState.Dead;
-            rb.linearVelocity = Vector2.zero;
+
+            if (rb != null)
+            {
+                rb.linearVelocity = Vector2.zero;
+                if (!isGrounded)
+                {
+                    rb.gravityScale = 0f;
+                }
+            }
+
+            if (spriteRenderer != null)
+            {
+                Color c = spriteRenderer.color;
+                c.a = 1f;
+                spriteRenderer.color = c;
+            }
+
+            if (Bramblelume.Level.CameraFollow.Instance != null)
+            {
+                Bramblelume.Level.CameraFollow.Instance.Shake(deathCameraShakeAmplitude, 0.28f);
+                Bramblelume.Level.CameraFollow.Instance.HitStop(deathHitStopDuration);
+            }
 
             SetTriggerIfExists(AnimDeathTrigger);
             SetTriggerIfExists(AnimDeathPackTrigger);
@@ -874,13 +1323,32 @@ namespace Bramblelume.Player
         /// </summary>
         public void Respawn(Vector3 worldPosition)
         {
+            if (hurtRecoveryCoroutine != null)
+            {
+                StopCoroutine(hurtRecoveryCoroutine);
+                hurtRecoveryCoroutine = null;
+            }
+
+            if (hazardRecoveryCoroutine != null)
+            {
+                StopCoroutine(hazardRecoveryCoroutine);
+                hazardRecoveryCoroutine = null;
+            }
+
+            isRecoveringFromHazard = false;
             Teleport(worldPosition);
+            lastSafeGroundPosition = worldPosition;
+            hasSafeGroundPosition = true;
 
             currentState = PlayerState.Normal;
             coyoteTimer = 0f;
             jumpBufferTimer = 0f;
             rollTimer = 0f;
             rollCooldownTimer = 0f;
+            bounceGraceTimer = 0f;
+            ClearAllExternalSpeedModifiers();
+            isTouchAttackHeld = false;
+            isKeyboardAttackHeld = false;
 
             if (spriteRenderer != null)
             {
@@ -895,6 +1363,11 @@ namespace Bramblelume.Player
             {
                 animator.Rebind();
                 animator.Update(0f);
+            }
+
+            if (Bramblelume.Level.CameraFollow.Instance != null)
+            {
+                Bramblelume.Level.CameraFollow.Instance.SnapToTarget();
             }
 
             UpdateAnimator();
@@ -975,6 +1448,12 @@ namespace Bramblelume.Player
             float wallDist = (config != null ? config.WallCheckDistance : 0.35f) * scaleFactor;
             Gizmos.DrawLine(wallPos, wallPos + Vector2.right * wallDist);
             Gizmos.DrawLine(wallPos, wallPos + Vector2.left * wallDist);
+
+            if (Application.isPlaying && hasSafeGroundPosition)
+            {
+                Gizmos.color = Color.cyan;
+                Gizmos.DrawWireSphere(lastSafeGroundPosition, 0.2f);
+            }
         }
     }
 }

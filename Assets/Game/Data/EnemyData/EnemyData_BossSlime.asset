@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Bramblelume.Enemies.EnemyData
   displayName: King Slime
   movement: 0
-  maxHealth: 10
+  maxHealth: 20
   knockbackResistance: 0.7
   hitInvulnerability: 0.18
   patrolSpeed: 1.4
@@ -38,6 +38,25 @@ MonoBehaviour:
   hasShield: 0
   shieldRange: 3
   shieldBrokenSeconds: 1.2
+  requireLineOfSight: 1
+  requireSameGroundElevation: 1
+  sameGroundTolerance: 0.65
+  alertReactionSeconds: 0.25
+  memorySeconds: 2.2
+  searchDuration: 1.4
+  calloutRadius: 5
+  canStepHop: 1
+  stepHopVelocityY: 5.4
+  allySeparationRadius: 1.15
+  allySeparationWeight: 0.65
+  preferredSpacingRange: 1.9
+  flankTurnDelay: 0.3
+  shieldBlocksBeforeCounter: 2
+  showIntentIndicator: 1
+  bossPhase2HealthRatio: 0.65
+  bossPhase3HealthRatio: 0.3
+  bossSkySlamJumpY: 10.5
+  bossSkySlamDamage: 2
   staggerTime: 0.33
   flashDuration: 0.1
   knockbackUp: 2

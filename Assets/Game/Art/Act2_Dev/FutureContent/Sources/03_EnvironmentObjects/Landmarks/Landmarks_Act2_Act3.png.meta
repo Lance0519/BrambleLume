@@ -1,0 +1,527 @@
+fileFormatVersion: 2
+guid: 9bedca60bf274f14aa31981ab113c61c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5278801317614752676
+    second: Landmarks_Act2_Act3_0
+  - first:
+      213: -9132493333404298317
+    second: Landmarks_Act2_Act3_1
+  - first:
+      213: 6680926383967321982
+    second: Landmarks_Act2_Act3_2
+  - first:
+      213: -6559193544929967458
+    second: Landmarks_Act2_Act3_3
+  - first:
+      213: 3309180952308205260
+    second: Landmarks_Act2_Act3_4
+  - first:
+      213: 4839635253289806299
+    second: Landmarks_Act2_Act3_5
+  - first:
+      213: 3301102105537642101
+    second: Landmarks_Act2_Act3_6
+  - first:
+      213: -3059914083622381861
+    second: Landmarks_Act2_Act3_7
+  - first:
+      213: 5949960406884154727
+    second: Landmarks_Act2_Act3_8
+  - first:
+      213: 8901686007895174321
+    second: Landmarks_Act2_Act3_9
+  - first:
+      213: 3334150868323605026
+    second: Landmarks_Act2_Act3_10
+  - first:
+      213: 3417689214333293195
+    second: Landmarks_Act2_Act3_11
+  - first:
+      213: 647877525190653814
+    second: Landmarks_Act2_Act3_12
+  - first:
+      213: -3452560555629323714
+    second: Landmarks_Act2_Act3_13
+  - first:
+      213: -3320093118513767822
+    second: Landmarks_Act2_Act3_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 220
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Landmark_R0_0
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 762
+        width: 306
+        height: 690
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9e1e3e352402f04daa6f284fe566d2c
+      internalID: 631787362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Landmark_R0_1
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 762
+        width: 368
+        height: 690
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83b50b714ce92ca4db964fdb5e13067b
+      internalID: 1309223672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Landmark_R0_2
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 762
+        width: 214
+        height: 690
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bd02d9a76964c741b6588db1e177495
+      internalID: 1665226431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Landmark_R0_3
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 762
+        width: 260
+        height: 690
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c1e6e7a7e8ac1241ad1691c3249a6f6
+      internalID: 1625895340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Landmark_R0_4
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 762
+        width: 238
+        height: 690
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d18b0dd5b3140c4e8ec933b5a2c0aef
+      internalID: -1280801887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Landmark_R0_5
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 762
+        width: 268
+        height: 690
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a19b5c437c137a045a6d727a83427d9e
+      internalID: 261774364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Landmark_R0_6
+      rect:
+        serializedVersion: 2
+        x: 2068
+        y: 762
+        width: 246
+        height: 690
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bfd0ac9575b7994b97e2f2accd25b14
+      internalID: -609634987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Landmark_R0_7
+      rect:
+        serializedVersion: 2
+        x: 2360
+        y: 762
+        width: 298
+        height: 690
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c086bcd6e9f8a8944939d25e40fc73d4
+      internalID: -1603946446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Landmark_R1_0
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 78
+        width: 306
+        height: 558
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 047211c7ca43e99408acd34bdd65e25d
+      internalID: 137320337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Landmark_R1_1
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 78
+        width: 338
+        height: 558
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b42717e02dbd88042ae5a5c11934bb7c
+      internalID: 1697076750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Landmark_R1_2
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 78
+        width: 406
+        height: 558
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 827eccd7992d14c4ebaee6f5f69613bb
+      internalID: -1702374424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Landmark_R1_3
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 78
+        width: 408
+        height: 558
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d23ec4ebc3b9e46459f6ece759f1aa5e
+      internalID: 1243156353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Landmark_R1_4
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 78
+        width: 436
+        height: 558
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 856901429878240428335e17cce40ac6
+      internalID: -1823608705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Landmark_R1_5
+      rect:
+        serializedVersion: 2
+        x: 2216
+        y: 78
+        width: 434
+        height: 558
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d448bb17242c626469ead062c5384ef0
+      internalID: 402800185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c55a6bfa5c47dd84b851b62b6f2d67f9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Landmark_R0_0: 631787362
+      Landmark_R0_1: 1309223672
+      Landmark_R0_2: 1665226431
+      Landmark_R0_3: 1625895340
+      Landmark_R0_4: -1280801887
+      Landmark_R0_5: 261774364
+      Landmark_R0_6: -609634987
+      Landmark_R0_7: -1603946446
+      Landmark_R1_0: 137320337
+      Landmark_R1_1: 1697076750
+      Landmark_R1_2: -1702374424
+      Landmark_R1_3: 1243156353
+      Landmark_R1_4: -1823608705
+      Landmark_R1_5: 402800185
+      Landmarks_Act2_Act3_0: 5278801317614752676
+      Landmarks_Act2_Act3_1: -9132493333404298317
+      Landmarks_Act2_Act3_10: 3334150868323605026
+      Landmarks_Act2_Act3_11: 3417689214333293195
+      Landmarks_Act2_Act3_12: 647877525190653814
+      Landmarks_Act2_Act3_13: -3452560555629323714
+      Landmarks_Act2_Act3_14: -3320093118513767822
+      Landmarks_Act2_Act3_2: 6680926383967321982
+      Landmarks_Act2_Act3_3: -6559193544929967458
+      Landmarks_Act2_Act3_4: 3309180952308205260
+      Landmarks_Act2_Act3_5: 4839635253289806299
+      Landmarks_Act2_Act3_6: 3301102105537642101
+      Landmarks_Act2_Act3_7: -3059914083622381861
+      Landmarks_Act2_Act3_8: 5949960406884154727
+      Landmarks_Act2_Act3_9: 8901686007895174321
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

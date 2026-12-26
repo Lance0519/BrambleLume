@@ -73,31 +73,31 @@ namespace Bramblelume.UI
             new StationLesson
             {
                 stepTitle = "MOVE & JUMP",
-                instructions = "Move with Joystick.\nTap Jump to cross gaps.",
+                instructions = "HOLD LEFT/RIGHT TO MOVE.\nTAP JUMP; RELEASE EARLY FOR A SHORT HOP.",
                 respawnPoint = new Vector3(1f, 0f, 0f)
             },
             new StationLesson
             {
                 stepTitle = "ATTACK COMBO",
-                instructions = "Tap Attack.\n3-hit combo knocks enemies back.",
+                instructions = "TAP ATTACK UP TO 3 TIMES.\nKEEP THE COMBO WITHIN 0.35 SECONDS.",
                 respawnPoint = new Vector3(23f, 0f, 0f)
             },
             new StationLesson
             {
                 stepTitle = "BLOCK & PARRY",
-                instructions = "Hold Block to guard.\nGuard right before a hit to parry.",
+                instructions = "HOLD BLOCK TO GUARD.\nPRESS JUST BEFORE A HIT TO PARRY FREE.",
                 respawnPoint = new Vector3(37f, 0f, 0f)
             },
             new StationLesson
             {
                 stepTitle = "ROLL EVASION",
-                instructions = "Tap Roll to dodge.\nRolls pass through enemies safely.",
+                instructions = "HOLD A DIRECTION, THEN TAP ROLL.\nROLL COSTS 1 ENERGY; PRACTICE REFILLS FAST.",
                 respawnPoint = new Vector3(51f, 0f, 0f)
             },
             new StationLesson
             {
                 stepTitle = "STAGE GOAL",
-                instructions = "Collect the Torch, stand by the\nLantern & tap LIGHT to clear!",
+                instructions = "DEFEAT FOES UNTIL THE TORCH DROPS.\nPICK IT UP, THEN TAP LIGHT BY THE POST.",
                 respawnPoint = new Vector3(67f, 0f, 0f)
             }
         };
@@ -151,6 +151,12 @@ namespace Bramblelume.UI
 
         private void Start()
         {
+            if (PlayerPrefs.GetInt(ScreenRouter.FirstRunDojoShownPrefKey, 0) == 0)
+            {
+                PlayerPrefs.SetInt(ScreenRouter.FirstRunDojoShownPrefKey, 1);
+                PlayerPrefs.Save();
+            }
+
             // Configure GodMode on player so hero cannot die during training
             if (playerHealth != null)
             {
@@ -246,6 +252,9 @@ namespace Bramblelume.UI
             {
                 btnMainMenu.onClick.AddListener(ReturnToMenu);
             }
+
+            // Ensure GameplayHUD TopBar/Btn_Pause stays hidden so only Canvas_HowToPlay's single Menu button shows
+            SetDojoHudVisible(true);
 
             // Initialize station 1 display
             EnterStation(0);
@@ -411,22 +420,94 @@ namespace Bramblelume.UI
             if (isCompleted) return;
             isCompleted = true;
 
-            if (panelDojoComplete != null)
-            {
-                panelDojoComplete.SetActive(true);
-            }
-
             AudioManager.Instance?.PlayStageComplete(false);
             SetDojoHudVisible(false);
+            if (bannerPanel != null) bannerPanel.SetActive(false);
 
             if (btnMenu != null)
             {
                 btnMenu.gameObject.SetActive(false);
             }
+            if (btnBack != null)
+            {
+                btnBack.gameObject.SetActive(false);
+            }
+
+            if (panelDojoComplete != null)
+            {
+                StartCoroutine(AnimateDojoCompleteModalRoutine());
+            }
+        }
+
+        private IEnumerator AnimateDojoCompleteModalRoutine()
+        {
+            yield return new WaitForSecondsRealtime(0.25f);
+            if (panelDojoComplete == null) yield break;
+
+            Image backdrop = panelDojoComplete.GetComponent<Image>();
+            float targetAlpha = backdrop != null ? backdrop.color.a : 0.78f;
+            if (targetAlpha < 0.1f) targetAlpha = 0.78f;
+
+            Transform frameT = panelDojoComplete.transform.Find("Panel_Frame") ?? panelDojoComplete.transform;
+            CanvasGroup cg = frameT.GetComponent<CanvasGroup>();
+            if (cg == null) cg = frameT.gameObject.AddComponent<CanvasGroup>();
+
+            if (backdrop != null)
+            {
+                Color c = backdrop.color;
+                c.a = 0f;
+                backdrop.color = c;
+            }
+            cg.alpha = 0f;
+            frameT.localScale = Vector3.one * 0.74f;
+            panelDojoComplete.SetActive(true);
+
+            const float duration = 0.44f;
+            float elapsed = 0f;
+            while (elapsed < duration)
+            {
+                elapsed += Time.unscaledDeltaTime;
+                float t = Mathf.Clamp01(elapsed / duration);
+                float smooth = t * t * (3f - 2f * t);
+                float easeOutBack = 1f + 1.4f * Mathf.Pow(t - 1f, 3f) + 0.4f * Mathf.Pow(t - 1f, 2f);
+
+                if (backdrop != null)
+                {
+                    Color c = backdrop.color;
+                    c.a = Mathf.Lerp(0f, targetAlpha, smooth);
+                    backdrop.color = c;
+                }
+                cg.alpha = Mathf.Clamp01(t * 1.4f);
+                float scale = Mathf.Lerp(0.74f, 1.0f, easeOutBack);
+                frameT.localScale = new Vector3(scale, scale, 1f);
+                yield return null;
+            }
+
+            if (backdrop != null)
+            {
+                Color c = backdrop.color;
+                c.a = targetAlpha;
+                backdrop.color = c;
+            }
+            cg.alpha = 1f;
+            frameT.localScale = Vector3.one;
         }
 
         public void SetPause(bool pause)
         {
+            if (pause)
+            {
+                CacheHudReferences();
+                if (cachedHudController != null)
+                {
+                    cachedHudController.ClearMovementInputs();
+                }
+                else if (cachedTouchControls != null)
+                {
+                    cachedTouchControls.ResetActiveMovementInputs();
+                }
+            }
+
             isPaused = pause;
             Time.timeScale = pause ? 0f : 1f;
             AudioManager.Instance?.SetPausedMuffle(pause);
@@ -436,11 +517,20 @@ namespace Bramblelume.UI
                 panelPause.SetActive(pause);
             }
 
+            if (bannerPanel != null)
+            {
+                bannerPanel.SetActive(!pause && !isCompleted);
+            }
+
             SetDojoHudVisible(!pause);
 
             if (btnMenu != null)
             {
                 btnMenu.gameObject.SetActive(!pause);
+            }
+            if (btnBack != null)
+            {
+                btnBack.gameObject.SetActive(!pause);
             }
         }
 

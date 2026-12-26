@@ -70,6 +70,32 @@ namespace Bramblelume.Level
         [Min(0.1f)]
         [SerializeField] private float dropCurveExponent = 2.0f;
 
+        [Header("Fall Safety Failsafe (TUNE)")]
+        [Tooltip("Hard minimum world Y coordinate. Falling below this triggers pit recovery even if the player exits all KillZone colliders.")]
+        [SerializeField] private float killFloorY = -10.5f;
+
+        [Header("Dim Light & Lantern Atmosphere (Future Act II-III: Stages 6-10)")]
+        [Tooltip("Disabled in Act I (Stages 1-5). Enable on future Stages 6-10 to activate the Dim Light & Last Ember mechanic.")]
+        [SerializeField] private bool useDimAtmosphere = false;
+
+        [Tooltip("Global Light 2D ambient tint before the stage Lantern Post is lit (Stages 6-10 dim mechanic).")]
+        [SerializeField] private Color dimAmbientColor = Color.white;
+
+        [Tooltip("Global Light 2D intensity before the Lantern Post is lit (1.0 = bright Act I default; 0.42-0.62 for Stages 6-10).")]
+        [Range(0.30f, 1.0f)]
+        [SerializeField] private float dimAmbientIntensity = 1.0f;
+
+        [Tooltip("Warm golden Global Light 2D tint that blooms across the stage once the Lantern Post is ignited.")]
+        [SerializeField] private Color litAmbientColor = new Color(1f, 0.95f, 0.84f, 1f);
+
+        [Tooltip("Global Light 2D intensity after the Lantern Post is ignited ('the forest wakes again').")]
+        [Range(0.50f, 1.2f)]
+        [SerializeField] private float litAmbientIntensity = 0.98f;
+
+        [Tooltip("Seconds for the dim stage ambient light to bloom warmly when the Lantern Post lights up.")]
+        [Min(0.1f)]
+        [SerializeField] private float lanternBloomDuration = 0.85f;
+
         // Accessors
         public int StageNumber => stageNumber;
         public string DisplayName => displayName;
@@ -87,5 +113,12 @@ namespace Bramblelume.Level
         public float FirstKillTorchDropChance => firstKillTorchDropChance;
         public float MaxNonFinalTorchDropChance => maxNonFinalTorchDropChance;
         public float DropCurveExponent => dropCurveExponent;
+        public float KillFloorY => killFloorY;
+        public bool UseDimAtmosphere => useDimAtmosphere;
+        public Color DimAmbientColor => dimAmbientColor;
+        public float DimAmbientIntensity => dimAmbientIntensity;
+        public Color LitAmbientColor => litAmbientColor;
+        public float LitAmbientIntensity => litAmbientIntensity;
+        public float LanternBloomDuration => lanternBloomDuration;
     }
 }

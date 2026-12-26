@@ -1,0 +1,925 @@
+fileFormatVersion: 2
+guid: 4f2f5d61caf741e4fb1a178c27074060
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2998248772529291881
+    second: Mob_BoneLancer_0
+  - first:
+      213: 3812177850494531887
+    second: Mob_BoneLancer_1
+  - first:
+      213: -6930773580564610947
+    second: Mob_BoneLancer_2
+  - first:
+      213: 8176113360124889444
+    second: Mob_BoneLancer_3
+  - first:
+      213: -8701550433635885602
+    second: Mob_BoneLancer_4
+  - first:
+      213: -4299793084219392539
+    second: Mob_BoneLancer_5
+  - first:
+      213: -5870332204272548982
+    second: Mob_BoneLancer_6
+  - first:
+      213: 8340838051593089810
+    second: Mob_BoneLancer_7
+  - first:
+      213: -329755387745126198
+    second: Mob_BoneLancer_8
+  - first:
+      213: -7822414004162857359
+    second: Mob_BoneLancer_9
+  - first:
+      213: -6082999379259410108
+    second: Mob_BoneLancer_10
+  - first:
+      213: -8138940422400845658
+    second: Mob_BoneLancer_11
+  - first:
+      213: -2493397809820543723
+    second: Mob_BoneLancer_12
+  - first:
+      213: 3529550187988245664
+    second: Mob_BoneLancer_13
+  - first:
+      213: 1071527448924188438
+    second: Mob_BoneLancer_14
+  - first:
+      213: 2335261297085137188
+    second: Mob_BoneLancer_15
+  - first:
+      213: -8622074446579922654
+    second: Mob_BoneLancer_16
+  - first:
+      213: 1024178231428995533
+    second: Mob_BoneLancer_17
+  - first:
+      213: 7560789386591865149
+    second: Mob_BoneLancer_18
+  - first:
+      213: -2522092187556313661
+    second: Mob_BoneLancer_19
+  - first:
+      213: -727928147413764163
+    second: Mob_BoneLancer_20
+  - first:
+      213: 6183175814526190028
+    second: Mob_BoneLancer_21
+  - first:
+      213: -5088513261448818517
+    second: Mob_BoneLancer_22
+  - first:
+      213: 2184931559034121201
+    second: Mob_BoneLancer_23
+  - first:
+      213: 4851975089661466207
+    second: Mob_BoneLancer_24
+  - first:
+      213: -5216817682310119827
+    second: Mob_BoneLancer_25
+  - first:
+      213: -1214816084163713775
+    second: Mob_BoneLancer_26
+  - first:
+      213: 9095840927536449064
+    second: Mob_BoneLancer_27
+  - first:
+      213: 703654719011738266
+    second: Mob_BoneLancer_28
+  - first:
+      213: 5271096990368155668
+    second: Mob_BoneLancer_29
+  - first:
+      213: -800653936249692813
+    second: Mob_BoneLancer_30
+  - first:
+      213: 4818485727046346736
+    second: Mob_BoneLancer_31
+  - first:
+      213: -921107093039482599
+    second: Mob_BoneLancer_32
+  - first:
+      213: 243324546477915869
+    second: Mob_BoneLancer_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 240
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1334
+        width: 160
+        height: 320
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dee2995b6fea4d4d9097d7b1b125e58
+      internalID: 1626450829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1334
+        width: 170
+        height: 320
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dd8da92f1540894f92451bf58903ae5
+      internalID: -1784528343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 1334
+        width: 168
+        height: 320
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0f9c10768a477642a01fe96ec31882f
+      internalID: 450429182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 1334
+        width: 162
+        height: 320
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 304293e5c37491045b12dad97784ade1
+      internalID: 1322773653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Walk_0
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1002
+        width: 234
+        height: 290
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16552793ac3813f43aca43917aab5339
+      internalID: -739065633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Walk_1
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 1002
+        width: 234
+        height: 290
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3ff9163cb3d11a43980df9b703b79cb
+      internalID: 993085335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Walk_2
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 1002
+        width: 236
+        height: 290
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2227430a3bf26a4183c33104e128e87
+      internalID: -581203526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Walk_3
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 1002
+        width: 236
+        height: 290
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9e03cf8d22222648bcc302b440b5ed6
+      internalID: -1381398386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Walk_4
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 1002
+        width: 236
+        height: 290
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51a2cc0b0397ffb4c9f72bd08199363e
+      internalID: -990068763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Walk_5
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 1002
+        width: 236
+        height: 290
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46d97368e82a17942ba8f4e66d7d2d7e
+      internalID: -65350346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 662
+        width: 296
+        height: 320
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a01672940a8cbb408f83610f10a5fd0
+      internalID: -1312843163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 662
+        width: 296
+        height: 320
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 726124468afa303448f7a0817334874c
+      internalID: 282686368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 662
+        width: 252
+        height: 320
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afe963991f341e34093d4dcfbb9a373f
+      internalID: -1150270672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 662
+        width: 304
+        height: 320
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71a8e7dc056415943a555cadb4fc84ac
+      internalID: 465516967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 662
+        width: 306
+        height: 320
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74ed3f10283cedb44aefa18d35b2df4d
+      internalID: 2125463998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 662
+        width: 308
+        height: 320
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a08d1cb6aa3d023428b8556776e11fba
+      internalID: 44324197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Attack_6
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 662
+        width: 282
+        height: 320
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84766fc5b072f75438ab127aff7e00f7
+      internalID: -54715509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Attack_7
+      rect:
+        serializedVersion: 2
+        x: 2264
+        y: 662
+        width: 160
+        height: 320
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d827c6ec03fb16479ebefc1cfc3ce05
+      internalID: -1612694973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 328
+        width: 218
+        height: 318
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c00af2f64139d0346ace91ab4708669b
+      internalID: -2074611838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 328
+        width: 190
+        height: 318
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea0cfba3ece57ad4c849203b25f955b2
+      internalID: -1476239242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 328
+        width: 214
+        height: 318
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8118f0786b4f70445bb3546f7f651f7e
+      internalID: -1195917616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 328
+        width: 242
+        height: 318
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58819157e6c670a4eb91c1566ce872a4
+      internalID: 881175039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Death_0
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 6
+        width: 246
+        height: 252
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c87a9024ec0e4c743bef56bcd8ae2615
+      internalID: -1265026232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Death_1
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 6
+        width: 182
+        height: 252
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4d90593d7132684eb3d83773066d3f2
+      internalID: 1463765418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Death_2
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 6
+        width: 250
+        height: 252
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fee9ed57ee60f441bd1ca40d8b4fbf4
+      internalID: -2078682391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Death_3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 6
+        width: 266
+        height: 252
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89c262cdfbcbeb549b65e2db3be2f019
+      internalID: -1256037303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Death_4
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 6
+        width: 294
+        height: 252
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d898f9fc98d0c1c4386e89742947a63e
+      internalID: 339299285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mob_BoneLancer_Death_5
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 6
+        width: 284
+        height: 252
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af1f235544fa6224ca2dc1e7c4c69ac8
+      internalID: 602334182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b7fc72789e713654aa0143afb296ded6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mob_BoneLancer_0: -2998248772529291881
+      Mob_BoneLancer_1: 3812177850494531887
+      Mob_BoneLancer_10: -6082999379259410108
+      Mob_BoneLancer_11: -8138940422400845658
+      Mob_BoneLancer_12: -2493397809820543723
+      Mob_BoneLancer_13: 3529550187988245664
+      Mob_BoneLancer_14: 1071527448924188438
+      Mob_BoneLancer_15: 2335261297085137188
+      Mob_BoneLancer_16: -8622074446579922654
+      Mob_BoneLancer_17: 1024178231428995533
+      Mob_BoneLancer_18: 7560789386591865149
+      Mob_BoneLancer_19: -2522092187556313661
+      Mob_BoneLancer_2: -6930773580564610947
+      Mob_BoneLancer_20: -727928147413764163
+      Mob_BoneLancer_21: 6183175814526190028
+      Mob_BoneLancer_22: -5088513261448818517
+      Mob_BoneLancer_23: 2184931559034121201
+      Mob_BoneLancer_24: 4851975089661466207
+      Mob_BoneLancer_25: -5216817682310119827
+      Mob_BoneLancer_26: -1214816084163713775
+      Mob_BoneLancer_27: 9095840927536449064
+      Mob_BoneLancer_28: 703654719011738266
+      Mob_BoneLancer_29: 5271096990368155668
+      Mob_BoneLancer_3: 8176113360124889444
+      Mob_BoneLancer_30: -800653936249692813
+      Mob_BoneLancer_31: 4818485727046346736
+      Mob_BoneLancer_32: -921107093039482599
+      Mob_BoneLancer_33: 243324546477915869
+      Mob_BoneLancer_4: -8701550433635885602
+      Mob_BoneLancer_5: -4299793084219392539
+      Mob_BoneLancer_6: -5870332204272548982
+      Mob_BoneLancer_7: 8340838051593089810
+      Mob_BoneLancer_8: -329755387745126198
+      Mob_BoneLancer_9: -7822414004162857359
+      Mob_BoneLancer_Attack_0: -1312843163
+      Mob_BoneLancer_Attack_1: 282686368
+      Mob_BoneLancer_Attack_2: -1150270672
+      Mob_BoneLancer_Attack_3: 465516967
+      Mob_BoneLancer_Attack_4: 2125463998
+      Mob_BoneLancer_Attack_5: 44324197
+      Mob_BoneLancer_Attack_6: -54715509
+      Mob_BoneLancer_Attack_7: -1612694973
+      Mob_BoneLancer_Death_0: -1265026232
+      Mob_BoneLancer_Death_1: 1463765418
+      Mob_BoneLancer_Death_2: -2078682391
+      Mob_BoneLancer_Death_3: -1256037303
+      Mob_BoneLancer_Death_4: 339299285
+      Mob_BoneLancer_Death_5: 602334182
+      Mob_BoneLancer_Hurt_0: -2074611838
+      Mob_BoneLancer_Hurt_1: -1476239242
+      Mob_BoneLancer_Hurt_2: -1195917616
+      Mob_BoneLancer_Hurt_3: 881175039
+      Mob_BoneLancer_Idle_0: 1626450829
+      Mob_BoneLancer_Idle_1: -1784528343
+      Mob_BoneLancer_Idle_2: 450429182
+      Mob_BoneLancer_Idle_3: 1322773653
+      Mob_BoneLancer_Walk_0: -739065633
+      Mob_BoneLancer_Walk_1: 993085335
+      Mob_BoneLancer_Walk_2: -581203526
+      Mob_BoneLancer_Walk_3: -1381398386
+      Mob_BoneLancer_Walk_4: -990068763
+      Mob_BoneLancer_Walk_5: -65350346
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -519,7 +519,7 @@ namespace Bramblelume.Editor
             cam.orthographic = true;
             cam.orthographicSize = 4.5f;
             cam.clearFlags = CameraClearFlags.SolidColor;
-            cam.backgroundColor = new Color(0.35f, 0.55f, 0.65f); // Soft sky blue
+            cam.backgroundColor = BramblelumeBackgroundHelper.SkyTopColor; // Seamless sky blue matching Background5 top
             cameraObj.transform.position = new Vector3(3.5f, 4.5f, -10f);
 
             CameraFollow camFollow = cameraObj.AddComponent<CameraFollow>();
@@ -743,44 +743,7 @@ namespace Bramblelume.Editor
 
         private static void CreateParallaxBackgrounds(GameObject parent, int totalWidth = 144)
         {
-            Sprite bg1 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background1.png"); // Sky
-            Sprite bg2 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background2.png"); // Far Mountains
-            Sprite bg3 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background3.png"); // Mid Trees
-            Sprite bg4 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background4.png"); // Near Trees
-            Sprite bg5 = AssetDatabase.LoadAssetAtPath<Sprite>($"{GrasslandsBgPath}/Background5.png"); // Foreground Canopy
-
-            var layers = new (string name, Sprite sprite, string sortingLayer, int order, float yOffset)[]
-            {
-                ("Layer_01_Sky", bg1, "BackgroundFar", 0, 11.0f),
-                ("Layer_02_FarMountains", bg2, "BackgroundFar", 1, 10.5f),
-                ("Layer_03_MidTrees", bg3, "BackgroundMid", 0, 10.0f),
-                ("Layer_04_NearTrees", bg4, "BackgroundNear", 0, 9.5f),
-                ("Layer_05_ForegroundCanopy", bg5, "BackgroundNear", 1, 9.5f)
-            };
-
-            foreach (var layer in layers)
-            {
-                if (layer.sprite == null) continue;
-
-                GameObject layerObj = new GameObject(layer.name);
-                layerObj.transform.SetParent(parent.transform);
-
-                // Cover stage from X = -40 to X = 180 with repeated 40-unit panels
-                int startSeg = -1;
-                int endSeg = Mathf.CeilToInt((totalWidth + 40f) / 40f);
-                for (int i = startSeg; i <= endSeg; i++)
-                {
-                    float posX = (i * 40f) + 20f;
-                    GameObject segment = new GameObject($"{layer.name}_Seg_{i + 1}");
-                    segment.transform.SetParent(layerObj.transform);
-                    segment.transform.position = new Vector3(posX, layer.yOffset, 5f);
-
-                    SpriteRenderer sr = segment.AddComponent<SpriteRenderer>();
-                    sr.sprite = layer.sprite;
-                    sr.sortingLayerName = layer.sortingLayer;
-                    sr.sortingOrder = layer.order;
-                }
-            }
+            BramblelumeBackgroundHelper.BuildStageBackgrounds(parent, totalWidth, baseY: 9.0f, tintOverride: Color.white);
         }
 
         private static void CreateDecor(GameObject parent)
@@ -815,10 +778,10 @@ namespace Bramblelume.Editor
             PlaceProp(parent, stumpPrefab, "Decor_SanctuaryStump", new Vector3(139.5f, 5.0f, 0f));
 
             // Trees
-            PlaceProp(parent, tree1Prefab, "Tree_01", new Vector3(5f, 3f, 0f));
+            PlaceProp(parent, tree1Prefab, "Tree_01", new Vector3(9.5f, 3f, 0f)); // Clear of PlayerStart at x=3.5
             PlaceProp(parent, tree2Prefab, "Tree_02", new Vector3(16f, 3f, 0f));
             PlaceProp(parent, tree1Prefab, "Tree_03", new Vector3(26f, 3f, 0f));
-            PlaceProp(parent, tree2Prefab, "Tree_04", new Vector3(39f, 3f, 0f));
+            PlaceProp(parent, tree2Prefab, "Tree_04", new Vector3(34f, 3f, 0f)); // Clear of Rock_03 (x=32) and Platform_Detour_04 (x=38)
             PlaceProp(parent, tree1Prefab, "Tree_05", new Vector3(52f, 3f, 0f));
             PlaceProp(parent, tree2Prefab, "Tree_06", new Vector3(70f, 3f, 0f));
             PlaceProp(parent, tree1Prefab, "Tree_07", new Vector3(74f, 3f, 0f));

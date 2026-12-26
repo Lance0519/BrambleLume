@@ -17,7 +17,10 @@ namespace Bramblelume.Editor
     /// </summary>
     public static class BramblelumeStageValidator
     {
-        private const float MaxSafeHorizontalJumpGapTiles = 5.5f;
+        // PlayerConfig: jumpHeight 3.2, runSpeed 6; Player prefab: gravityScale 2.
+        // Full-jump airtime = 2 * sqrt(2 * height / effectiveGravity) ~= 1.143s.
+        // Maximum horizontal travel ~= 6 * 1.143 = 6.86 tiles; 80% ~= 5.49.
+        private const float MaxSafeHorizontalJumpGapTiles = 5.49f;
 
         [MenuItem("Tools/Bramblelume/Validate Stage", false, 50)]
         public static void ValidateActiveStage()
@@ -157,27 +160,50 @@ namespace Bramblelume.Editor
                 passes.Add($"Exactly 3 Gems verified ({offPathGemCount}/3 on off-path detours or rewards; indices [{string.Join(", ", foundGemIndices)}]).");
             }
 
-            // 7. KillZone Hazard
+            // 7. KillZone Hazard & Infinite-Fall Coverage Check
             Hazard[] hazards = Object.FindObjectsByType<Hazard>(FindObjectsInactive.Include);
-            bool hasKillZone = false;
+            Collider2D killZoneCol = null;
             foreach (var h in hazards)
             {
                 var so = new SerializedObject(h);
                 var prop = so.FindProperty("hazardType");
                 if (prop != null && prop.enumValueIndex == (int)Hazard.HazardType.KillZonePit)
                 {
-                    hasKillZone = true;
+                    killZoneCol = h.GetComponent<Collider2D>();
                     break;
                 }
             }
 
-            if (!hasKillZone)
+            if (killZoneCol == null)
             {
                 issues.Add("Missing bottom KillZone pit hazard (HazardType.KillZonePit)!");
             }
             else
             {
-                passes.Add("KillZone pit hazard verified.");
+                Bounds kzBounds = killZoneCol.bounds;
+                float stageMinX = float.MaxValue;
+                float stageMaxX = float.MinValue;
+                int groundLayerIdx = LayerMask.NameToLayer("Ground");
+                if (groundLayerIdx == -1) groundLayerIdx = 8;
+                Collider2D[] allCols = Object.FindObjectsByType<Collider2D>(FindObjectsInactive.Exclude);
+                for (int i = 0; i < allCols.Length; i++)
+                {
+                    if (allCols[i] == null || allCols[i].isTrigger || allCols[i].gameObject.layer != groundLayerIdx) continue;
+                    Bounds gb = allCols[i].bounds;
+                    if (gb.min.x < stageMinX) stageMinX = gb.min.x;
+                    if (gb.max.x > stageMaxX) stageMaxX = gb.max.x;
+                }
+
+                bool wideEnough = stageMinX > stageMaxX || (kzBounds.min.x <= stageMinX - 10f && kzBounds.max.x >= stageMaxX + 10f);
+                bool thickEnough = kzBounds.size.y >= 8f;
+                if (!wideEnough || !thickEnough)
+                {
+                    warnings.Add($"KillZone pit coverage is narrow/thin (x={kzBounds.min.x:F0}..{kzBounds.max.x:F0}, h={kzBounds.size.y:F1}). Run Tools > Bramblelume > Upgrade All Scenes (Fall Safety, UI, Lantern, Boss & Guide) to widen & thicken it.");
+                }
+                else
+                {
+                    passes.Add($"KillZone pit hazard verified (x={kzBounds.min.x:F0}..{kzBounds.max.x:F0}, height={kzBounds.size.y:F1}).");
+                }
             }
 
             // 8. HUD & Intro Banner

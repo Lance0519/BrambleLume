@@ -1,0 +1,1347 @@
+fileFormatVersion: 2
+guid: 20a5fcca402be5344b62d0872c76d9aa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2967996445857605503
+    second: Boss_CinderforgeGolem_0
+  - first:
+      213: 5598665729397504915
+    second: Boss_CinderforgeGolem_1
+  - first:
+      213: 1608307680749696502
+    second: Boss_CinderforgeGolem_2
+  - first:
+      213: -6571559285257486427
+    second: Boss_CinderforgeGolem_3
+  - first:
+      213: 8588378570071895106
+    second: Boss_CinderforgeGolem_4
+  - first:
+      213: 3138468202206785838
+    second: Boss_CinderforgeGolem_5
+  - first:
+      213: -1555774338979001540
+    second: Boss_CinderforgeGolem_6
+  - first:
+      213: 7589133006249371857
+    second: Boss_CinderforgeGolem_7
+  - first:
+      213: 810625556565459277
+    second: Boss_CinderforgeGolem_8
+  - first:
+      213: 4974587654505847423
+    second: Boss_CinderforgeGolem_9
+  - first:
+      213: -6803513295195126827
+    second: Boss_CinderforgeGolem_10
+  - first:
+      213: -5729762971068201532
+    second: Boss_CinderforgeGolem_11
+  - first:
+      213: -7925559199092210139
+    second: Boss_CinderforgeGolem_12
+  - first:
+      213: -612631289990322504
+    second: Boss_CinderforgeGolem_13
+  - first:
+      213: -8799684956983594308
+    second: Boss_CinderforgeGolem_14
+  - first:
+      213: 8478108501242096392
+    second: Boss_CinderforgeGolem_15
+  - first:
+      213: 4245329539380835924
+    second: Boss_CinderforgeGolem_16
+  - first:
+      213: -3955389659889417847
+    second: Boss_CinderforgeGolem_17
+  - first:
+      213: 2234607536893728633
+    second: Boss_CinderforgeGolem_18
+  - first:
+      213: 3297373928563119144
+    second: Boss_CinderforgeGolem_19
+  - first:
+      213: -5461753773123932873
+    second: Boss_CinderforgeGolem_20
+  - first:
+      213: -6789540042231687263
+    second: Boss_CinderforgeGolem_21
+  - first:
+      213: -1021301785546295664
+    second: Boss_CinderforgeGolem_22
+  - first:
+      213: -4189378002726154906
+    second: Boss_CinderforgeGolem_23
+  - first:
+      213: 4343663116871939198
+    second: Boss_CinderforgeGolem_24
+  - first:
+      213: 322688128763734596
+    second: Boss_CinderforgeGolem_25
+  - first:
+      213: 664347981669229045
+    second: Boss_CinderforgeGolem_26
+  - first:
+      213: -1804696533810569090
+    second: Boss_CinderforgeGolem_27
+  - first:
+      213: -9167107256244719845
+    second: Boss_CinderforgeGolem_28
+  - first:
+      213: 3304843382201444026
+    second: Boss_CinderforgeGolem_29
+  - first:
+      213: -1990117112429906241
+    second: Boss_CinderforgeGolem_30
+  - first:
+      213: 2447724044692059974
+    second: Boss_CinderforgeGolem_31
+  - first:
+      213: -3701966847134407952
+    second: Boss_CinderforgeGolem_32
+  - first:
+      213: 6178922033923113128
+    second: Boss_CinderforgeGolem_33
+  - first:
+      213: 8228856131739208348
+    second: Boss_CinderforgeGolem_34
+  - first:
+      213: 4800681098496398718
+    second: Boss_CinderforgeGolem_35
+  - first:
+      213: 6122852541536502308
+    second: Boss_CinderforgeGolem_36
+  - first:
+      213: -7817544815508614693
+    second: Boss_CinderforgeGolem_37
+  - first:
+      213: -3074668167811123506
+    second: Boss_CinderforgeGolem_38
+  - first:
+      213: -3222018519658071749
+    second: Boss_CinderforgeGolem_39
+  - first:
+      213: 6584740803241522272
+    second: Boss_CinderforgeGolem_40
+  - first:
+      213: 1529319495798215483
+    second: Boss_CinderforgeGolem_41
+  - first:
+      213: -2374555087596238908
+    second: Boss_CinderforgeGolem_42
+  - first:
+      213: 4191176769428251184
+    second: Boss_CinderforgeGolem_43
+  - first:
+      213: -5954038004337317232
+    second: Boss_CinderforgeGolem_44
+  - first:
+      213: -3311636369481048368
+    second: Boss_CinderforgeGolem_45
+  - first:
+      213: 6509388344136207382
+    second: Boss_CinderforgeGolem_46
+  - first:
+      213: -8223116146936063690
+    second: Boss_CinderforgeGolem_47
+  - first:
+      213: -4734061466763839755
+    second: Boss_CinderforgeGolem_48
+  - first:
+      213: 7872396057651866692
+    second: Boss_CinderforgeGolem_49
+  - first:
+      213: -8905287694670831297
+    second: Boss_CinderforgeGolem_50
+  - first:
+      213: 202375210247041533
+    second: Boss_CinderforgeGolem_51
+  - first:
+      213: -1301772738902699425
+    second: Boss_CinderforgeGolem_52
+  - first:
+      213: 3268210169410915952
+    second: Boss_CinderforgeGolem_53
+  - first:
+      213: -3582353029892196146
+    second: Boss_CinderforgeGolem_54
+  - first:
+      213: 8471264878906329843
+    second: Boss_CinderforgeGolem_55
+  - first:
+      213: -2746954861786487253
+    second: Boss_CinderforgeGolem_56
+  - first:
+      213: 638358654120541448
+    second: Boss_CinderforgeGolem_57
+  - first:
+      213: 3355709791548333763
+    second: Boss_CinderforgeGolem_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 190
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1282
+        width: 224
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ca390259f80a0f4ab3fb738de8ef3ae
+      internalID: -260427423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1282
+        width: 236
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3fa2ad32ffc0064f91d5227d9a0d09f
+      internalID: 1147249965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 1282
+        width: 240
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccb9f1aa2677a7946830e66013d3e249
+      internalID: -450333167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1282
+        width: 216
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e96c21ccfd66d4045bfa8fb7cb457a49
+      internalID: 283722956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Idle_4
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 1282
+        width: 220
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e9ba97db06baea4ead0479bb74f1f52
+      internalID: -1851517455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Idle_5
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 1282
+        width: 222
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb676455965dfde43ac6627dda47af99
+      internalID: 646682676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_March_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1028
+        width: 232
+        height: 206
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0002d8e14c392d49a7c3fe99627a0e6
+      internalID: 1823293523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_March_1
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1028
+        width: 238
+        height: 206
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 625b77279e218ec438ec4ec1b9f503b0
+      internalID: 1824402147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_March_2
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 1028
+        width: 224
+        height: 206
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82eee74955e5327448462f5f950e09c6
+      internalID: 337036096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_March_3
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 1028
+        width: 230
+        height: 206
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45935741910dbf04fb321ae2c607300b
+      internalID: -1058793566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_March_4
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1028
+        width: 236
+        height: 206
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a83690b3c089f44396ad9151431ac50
+      internalID: -93380583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_March_5
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 1028
+        width: 236
+        height: 206
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7886c4b5d77ec7f43a2f1c0a342a8bef
+      internalID: 627016490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_March_6
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 1028
+        width: 236
+        height: 206
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3e9a1b608b37624981399c2b72fbbfc
+      internalID: 717145469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_March_7
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 1028
+        width: 234
+        height: 206
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44915492e9a88994fb858d25fc291da2
+      internalID: 1885449462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Slam_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 766
+        width: 254
+        height: 246
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4056a54b3dc1de479d417818cf35315
+      internalID: -397966398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Slam_1
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 766
+        width: 250
+        height: 246
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 655813ee7622ea849a254dfb58780a42
+      internalID: 1688561113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Slam_2
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 766
+        width: 242
+        height: 246
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c11af96430c34384896b7a8eace99a3f
+      internalID: 584974645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Slam_3
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 766
+        width: 226
+        height: 246
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 924cef217541ef34888a22a3bda91f80
+      internalID: -1604101903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Slam_4
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 766
+        width: 228
+        height: 246
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeba316026401ee4781186366f7f5967
+      internalID: 692492077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Slam_5
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 766
+        width: 238
+        height: 246
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 441ec7e134a381b4192a334d5290d188
+      internalID: 1799594039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Slam_6
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 766
+        width: 268
+        height: 246
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93849fd538523e9468b319a9f5652f28
+      internalID: -462589353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Slam_7
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 766
+        width: 236
+        height: 246
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3166cbd9cc6322c47a20d8a3b959718f
+      internalID: 745256419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Slam_8
+      rect:
+        serializedVersion: 2
+        x: 2204
+        y: 766
+        width: 226
+        height: 246
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afabd0384670e0945945e38b37774b27
+      internalID: -1084115396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Slam_9
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 766
+        width: 224
+        height: 246
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6568ae6e7c585d342bfafce144a16cf2
+      internalID: -805140145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Overheat_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 516
+        width: 242
+        height: 240
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46b5c8a788ef9a541b41adc63ca4cf02
+      internalID: -1016887302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Overheat_1
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 516
+        width: 242
+        height: 240
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 940cf0798a92e724699e80ece9690c5f
+      internalID: 167762493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Overheat_2
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 516
+        width: 258
+        height: 240
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b015c9d061417ed4183f619656d03e7b
+      internalID: 973427985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Overheat_3
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 516
+        width: 246
+        height: 240
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26028f558a9f3764cb8bb4492edea8ff
+      internalID: 1162364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Overheat_4
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 516
+        width: 202
+        height: 240
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38b7ac4822100da40b86edc3f40b29c6
+      internalID: -96590478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Overheat_5
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 516
+        width: 214
+        height: 240
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8825abe66c595ad4baba550146087821
+      internalID: 547410749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 260
+        width: 250
+        height: 228
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcf45c3e0fcdf3d4683d57ce53b3953e
+      internalID: -917737468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 260
+        width: 244
+        height: 228
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7cd9a6a58ed9154b8c82090ca3a75e2
+      internalID: -1852184852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 260
+        width: 226
+        height: 228
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f3d78276086b6442839042a706c2a34
+      internalID: -1825093154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 260
+        width: 240
+        height: 228
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c62bbdcd8e5130459b89227cc897ed8
+      internalID: -32580154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Death_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 6
+        width: 216
+        height: 204
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1f7f55727424f040a8bf2c23de33092
+      internalID: -1970025411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Death_1
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 6
+        width: 254
+        height: 204
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 235eed0a7b2581e42b57e2a1416d394b
+      internalID: 554140603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Death_2
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 6
+        width: 254
+        height: 204
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a5e5a851b4db1b42a40a9727504750a
+      internalID: 1407111628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Death_3
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 6
+        width: 260
+        height: 204
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79f59870aa5b0fa4abdd1f7183c304af
+      internalID: -1344333581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Death_4
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 6
+        width: 248
+        height: 204
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 301764a2177a01b4ab9a81483351b39a
+      internalID: 771866151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Death_5
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 6
+        width: 250
+        height: 204
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcc46f717eef17f4b886b3dd4c3bd3cf
+      internalID: -1950775971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Death_6
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 6
+        width: 252
+        height: 204
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8b53f9884e2dea4cb3af05f89cf2a78
+      internalID: -411028994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_CinderforgeGolem_Death_7
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 6
+        width: 260
+        height: 204
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44bd98d3cd58a44408a3992dad661d6a
+      internalID: 1536709042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2e3e3b913903cb447891248f9616004c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_CinderforgeGolem_0: 2967996445857605503
+      Boss_CinderforgeGolem_1: 5598665729397504915
+      Boss_CinderforgeGolem_10: -6803513295195126827
+      Boss_CinderforgeGolem_11: -5729762971068201532
+      Boss_CinderforgeGolem_12: -7925559199092210139
+      Boss_CinderforgeGolem_13: -612631289990322504
+      Boss_CinderforgeGolem_14: -8799684956983594308
+      Boss_CinderforgeGolem_15: 8478108501242096392
+      Boss_CinderforgeGolem_16: 4245329539380835924
+      Boss_CinderforgeGolem_17: -3955389659889417847
+      Boss_CinderforgeGolem_18: 2234607536893728633
+      Boss_CinderforgeGolem_19: 3297373928563119144
+      Boss_CinderforgeGolem_2: 1608307680749696502
+      Boss_CinderforgeGolem_20: -5461753773123932873
+      Boss_CinderforgeGolem_21: -6789540042231687263
+      Boss_CinderforgeGolem_22: -1021301785546295664
+      Boss_CinderforgeGolem_23: -4189378002726154906
+      Boss_CinderforgeGolem_24: 4343663116871939198
+      Boss_CinderforgeGolem_25: 322688128763734596
+      Boss_CinderforgeGolem_26: 664347981669229045
+      Boss_CinderforgeGolem_27: -1804696533810569090
+      Boss_CinderforgeGolem_28: -9167107256244719845
+      Boss_CinderforgeGolem_29: 3304843382201444026
+      Boss_CinderforgeGolem_3: -6571559285257486427
+      Boss_CinderforgeGolem_30: -1990117112429906241
+      Boss_CinderforgeGolem_31: 2447724044692059974
+      Boss_CinderforgeGolem_32: -3701966847134407952
+      Boss_CinderforgeGolem_33: 6178922033923113128
+      Boss_CinderforgeGolem_34: 8228856131739208348
+      Boss_CinderforgeGolem_35: 4800681098496398718
+      Boss_CinderforgeGolem_36: 6122852541536502308
+      Boss_CinderforgeGolem_37: -7817544815508614693
+      Boss_CinderforgeGolem_38: -3074668167811123506
+      Boss_CinderforgeGolem_39: -3222018519658071749
+      Boss_CinderforgeGolem_4: 8588378570071895106
+      Boss_CinderforgeGolem_40: 6584740803241522272
+      Boss_CinderforgeGolem_41: 1529319495798215483
+      Boss_CinderforgeGolem_42: -2374555087596238908
+      Boss_CinderforgeGolem_43: 4191176769428251184
+      Boss_CinderforgeGolem_44: -5954038004337317232
+      Boss_CinderforgeGolem_45: -3311636369481048368
+      Boss_CinderforgeGolem_46: 6509388344136207382
+      Boss_CinderforgeGolem_47: -8223116146936063690
+      Boss_CinderforgeGolem_48: -4734061466763839755
+      Boss_CinderforgeGolem_49: 7872396057651866692
+      Boss_CinderforgeGolem_5: 3138468202206785838
+      Boss_CinderforgeGolem_50: -8905287694670831297
+      Boss_CinderforgeGolem_51: 202375210247041533
+      Boss_CinderforgeGolem_52: -1301772738902699425
+      Boss_CinderforgeGolem_53: 3268210169410915952
+      Boss_CinderforgeGolem_54: -3582353029892196146
+      Boss_CinderforgeGolem_55: 8471264878906329843
+      Boss_CinderforgeGolem_56: -2746954861786487253
+      Boss_CinderforgeGolem_57: 638358654120541448
+      Boss_CinderforgeGolem_58: 3355709791548333763
+      Boss_CinderforgeGolem_6: -1555774338979001540
+      Boss_CinderforgeGolem_7: 7589133006249371857
+      Boss_CinderforgeGolem_8: 810625556565459277
+      Boss_CinderforgeGolem_9: 4974587654505847423
+      Boss_CinderforgeGolem_Death_0: -1970025411
+      Boss_CinderforgeGolem_Death_1: 554140603
+      Boss_CinderforgeGolem_Death_2: 1407111628
+      Boss_CinderforgeGolem_Death_3: -1344333581
+      Boss_CinderforgeGolem_Death_4: 771866151
+      Boss_CinderforgeGolem_Death_5: -1950775971
+      Boss_CinderforgeGolem_Death_6: -411028994
+      Boss_CinderforgeGolem_Death_7: 1536709042
+      Boss_CinderforgeGolem_Hurt_0: -917737468
+      Boss_CinderforgeGolem_Hurt_1: -1852184852
+      Boss_CinderforgeGolem_Hurt_2: -1825093154
+      Boss_CinderforgeGolem_Hurt_3: -32580154
+      Boss_CinderforgeGolem_Idle_0: -260427423
+      Boss_CinderforgeGolem_Idle_1: 1147249965
+      Boss_CinderforgeGolem_Idle_2: -450333167
+      Boss_CinderforgeGolem_Idle_3: 283722956
+      Boss_CinderforgeGolem_Idle_4: -1851517455
+      Boss_CinderforgeGolem_Idle_5: 646682676
+      Boss_CinderforgeGolem_March_0: 1823293523
+      Boss_CinderforgeGolem_March_1: 1824402147
+      Boss_CinderforgeGolem_March_2: 337036096
+      Boss_CinderforgeGolem_March_3: -1058793566
+      Boss_CinderforgeGolem_March_4: -93380583
+      Boss_CinderforgeGolem_March_5: 627016490
+      Boss_CinderforgeGolem_March_6: 717145469
+      Boss_CinderforgeGolem_March_7: 1885449462
+      Boss_CinderforgeGolem_Overheat_0: -1016887302
+      Boss_CinderforgeGolem_Overheat_1: 167762493
+      Boss_CinderforgeGolem_Overheat_2: 973427985
+      Boss_CinderforgeGolem_Overheat_3: 1162364
+      Boss_CinderforgeGolem_Overheat_4: -96590478
+      Boss_CinderforgeGolem_Overheat_5: 547410749
+      Boss_CinderforgeGolem_Slam_0: -397966398
+      Boss_CinderforgeGolem_Slam_1: 1688561113
+      Boss_CinderforgeGolem_Slam_2: 584974645
+      Boss_CinderforgeGolem_Slam_3: -1604101903
+      Boss_CinderforgeGolem_Slam_4: 692492077
+      Boss_CinderforgeGolem_Slam_5: 1799594039
+      Boss_CinderforgeGolem_Slam_6: -462589353
+      Boss_CinderforgeGolem_Slam_7: 745256419
+      Boss_CinderforgeGolem_Slam_8: -1084115396
+      Boss_CinderforgeGolem_Slam_9: -805140145
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

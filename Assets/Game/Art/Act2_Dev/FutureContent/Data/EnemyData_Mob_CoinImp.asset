@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 419e13e31a51561458937064ee35f08a, type: 3}
+  m_Name: EnemyData_Mob_CoinImp
+  m_EditorClassIdentifier: Assembly-CSharp::Bramblelume.Enemies.EnemyData
+  displayName: Cursed Coin-Imp
+  movement: 0
+  maxHealth: 2
+  knockbackResistance: 0.1
+  hitInvulnerability: 0.15
+  patrolSpeed: 2
+  chaseSpeed: 4.6
+  patrolDistance: 4
+  detectRange: 7
+  loseRange: 10.5
+  verticalDetect: 2.5
+  attackDamage: 0
+  attackRange: 0
+  attackCooldown: 1.4
+  attackWindup: 0
+  attackTimeout: 1.2
+  attackKnockback: 0
+  hoverAmplitude: 0.4
+  hoverFrequency: 1.5
+  swoopSpeed: 7
+  swoopDuration: 0.5
+  recoverTime: 0.6
+  swoopHeight: 2.5
+  hasShield: 0
+  shieldRange: 3
+  shieldBrokenSeconds: 1.2
+  requireLineOfSight: 1
+  requireSameGroundElevation: 1
+  sameGroundTolerance: 0.65
+  alertReactionSeconds: 0.25
+  memorySeconds: 2.2
+  searchDuration: 1.4
+  calloutRadius: 5
+  canStepHop: 1
+  stepHopVelocityY: 5.4
+  allySeparationRadius: 1.15
+  allySeparationWeight: 0.65
+  preferredSpacingRange: 1.9
+  flankTurnDelay: 0.3
+  shieldBlocksBeforeCounter: 2
+  showIntentIndicator: 1
+  bossPhase2HealthRatio: 0.65
+  bossPhase3HealthRatio: 0.3
+  bossSkySlamJumpY: 10.5
+  bossSkySlamDamage: 2
+  staggerTime: 0.33
+  flashDuration: 0.1
+  knockbackUp: 2
+  hitStop: 0.05
+  hitStopFinisher: 0.08
+  hitStopKill: 0.09
+  shakeAmplitude: 0.04
+  shakeSeconds: 0.08
+  shakeKillAmplitude: 0.1
+  shakeKillSeconds: 0.14
+  deathFadeDelay: 0.4
+  deathFadeTime: 0.35
+  scoreValue: 80
+  coinDrop: {x: 8, y: 12}
+  appleChance: 0.1
+  potionChance: 0.02
+  isBoss: 0
+  dropPrefab: {fileID: 0}
+  secondaryDropPrefab: {fileID: 0}
+  secondaryDropChance: 0.25

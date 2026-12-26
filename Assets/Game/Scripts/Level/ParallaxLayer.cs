@@ -38,31 +38,36 @@ namespace Bramblelume.Level
 
         private void Start()
         {
-            if (Camera.main != null)
-            {
-                cameraTransform = Camera.main.transform;
-                lastCameraPosition = cameraTransform.position;
-            }
+            CacheMainCamera();
         }
 
         private void LateUpdate()
         {
             if (cameraTransform == null)
             {
-                if (Camera.main != null)
-                {
-                    cameraTransform = Camera.main.transform;
-                    lastCameraPosition = cameraTransform.position;
-                }
+                CacheMainCamera();
                 return;
             }
 
-            Vector3 delta = cameraTransform.position - lastCameraPosition;
-            float moveX = delta.x * (1f - horizontalSpeed);
-            float moveY = followVertical ? delta.y * (1f - verticalSpeed) : 0f;
+            Vector3 camPos = cameraTransform.position;
+            float moveX = (camPos.x - lastCameraPosition.x) * (1f - horizontalSpeed);
+            float moveY = followVertical ? (camPos.y - lastCameraPosition.y) * (1f - verticalSpeed) : 0f;
 
-            transform.position += new Vector3(moveX, moveY, 0f);
-            lastCameraPosition = cameraTransform.position;
+            Vector3 pos = transform.position;
+            pos.x += moveX;
+            pos.y += moveY;
+            transform.position = pos;
+            lastCameraPosition = camPos;
+        }
+
+        private void CacheMainCamera()
+        {
+            Camera mainCam = Camera.main;
+            if (mainCam != null)
+            {
+                cameraTransform = mainCam.transform;
+                lastCameraPosition = cameraTransform.position;
+            }
         }
     }
 }

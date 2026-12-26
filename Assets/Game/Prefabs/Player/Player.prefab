@@ -331,6 +331,9 @@ MonoBehaviour:
   config: {fileID: 11400000, guid: ecac7af31d151fb4397c89ddd10905f1, type: 2}
   hurtbox: {fileID: 7084108379291998343}
   spriteRenderer: {fileID: 94442497665812467}
+  playerCombat: {fileID: 0}
+  playerController: {fileID: 0}
+  isGodMode: 0
 --- !u!114 &7636076775080649127
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -381,6 +384,12 @@ MonoBehaviour:
   wallCheckPoint: {fileID: 1596230075336214062}
   animator: {fileID: 1062691061965714466}
   spriteRenderer: {fileID: 94442497665812467}
+  spikeRecoveryDelay: 0.14
+  hazardFadeOutDuration: 0.16
+  hazardFadeInDuration: 0.12
+  deathHitStopDuration: 0.08
+  deathCameraShakeAmplitude: 0.22
+  emergencyKillFloorY: -18
 --- !u!1 &4479952845140652417
 GameObject:
   m_ObjectHideFlags: 0
